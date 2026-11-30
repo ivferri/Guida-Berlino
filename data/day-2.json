@@ -1,12 +1,12 @@
 {
   "id": 2,
   "date": "03 gennaio",
-  "title": "",
-  "subtitle": "",
+  "title": "DDR, Alexanderplatz e il Muro",
+  "subtitle": "DDR Museum, Alexanderplatz, Rotes Rathaus, Marx-Engels-Forum, Memoriale del Muro e Mauerpark",
   "coverImage": "",
   "map": {
-    "centerLat": 52.5200,
-    "centerLng": 13.4050,
+    "centerLat": 52.525,
+    "centerLng": 13.405,
     "zoom": 13
   },
   "pois": []
