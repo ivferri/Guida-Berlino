@@ -6,8 +6,8 @@
     {
       "id": 1,
       "date": "02 gennaio",
-      "title": "",
-      "subtitle": "",
+      "title": "Mitte e Friedrichshain",
+      "subtitle": "Centro storico e passeggiata esplorativa a Friedrichshain",
       "description": "",
       "coverImage": "",
       "dataFile": "data/day-1.json",
@@ -16,8 +16,8 @@
     {
       "id": 2,
       "date": "03 gennaio",
-      "title": "",
-      "subtitle": "",
+      "title": "DDR, Alexanderplatz e il Muro",
+      "subtitle": "DDR Museum, Alexanderplatz, Rotes Rathaus, Marx-Engels-Forum, Memoriale del Muro e Mauerpark",
       "description": "",
       "coverImage": "",
       "dataFile": "data/day-2.json",
@@ -26,8 +26,8 @@
     {
       "id": 3,
       "date": "04 gennaio",
-      "title": "",
-      "subtitle": "",
+      "title": "Futurium e City West",
+      "subtitle": "Futurium, Arminiusmarkthalle, Moabit e passeggiata nella City West fino a Savignyplatz",
       "description": "",
       "coverImage": "",
       "dataFile": "data/day-3.json",
@@ -36,8 +36,8 @@
     {
       "id": 4,
       "date": "05 gennaio",
-      "title": "",
-      "subtitle": "",
+      "title": "Potsdamer Platz, Mitte e Kreuzberg",
+      "subtitle": "Potsdamer Platz, Memoriale degli Ebrei d’Europa, Porta di Brandeburgo, Reichstag, Maybachufer e Oberbaumbrücke",
       "description": "",
       "coverImage": "",
       "dataFile": "data/day-4.json",
