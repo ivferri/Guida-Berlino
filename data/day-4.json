@@ -1,13 +1,13 @@
 {
   "id": 4,
   "date": "05 gennaio",
-  "title": "",
-  "subtitle": "",
+  "title": "Potsdamer Platz, Mitte e Kreuzberg",
+  "subtitle": "Potsdamer Platz, Memoriale degli Ebrei d’Europa, Porta di Brandeburgo, Reichstag, Maybachufer e Oberbaumbrücke",
   "coverImage": "",
   "map": {
-    "centerLat": 52.5200,
-    "centerLng": 13.4050,
-    "zoom": 13
+    "centerLat": 52.505,
+    "centerLng": 13.405,
+    "zoom": 12
   },
   "pois": []
 }
