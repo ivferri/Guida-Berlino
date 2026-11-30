@@ -275,44 +275,6 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": ""
-    },
-    {
-      "id": "oberbaumbruecke",
-      "name": "Oberbaumbrücke",
-      "category": "Ponte storico",
-      "area": "Friedrichshain",
-      "shortDescription": "",
-      "lat": 52.50186,
-      "lng": 13.445708,
-      "description": "",
-      "audioText": "",
-      "audio": "",
-      "audioLanguage": "it-IT",
-      "audioSpeed": 1,
-      "curiosities": "",
-      "childrenCuriosity": "",
-      "childrenText": "",
-      "visitDuration": "",
-      "notes": ""
-    },
-    {
-      "id": "east-side-gallery",
-      "name": "East Side Gallery",
-      "category": "Memoriale · Galleria all'aperto",
-      "area": "Friedrichshain",
-      "shortDescription": "",
-      "lat": 52.505,
-      "lng": 13.439706,
-      "description": "",
-      "audioText": "",
-      "audio": "",
-      "audioLanguage": "it-IT",
-      "audioSpeed": 1,
-      "curiosities": "",
-      "childrenCuriosity": "",
-      "childrenText": "",
-      "visitDuration": "",
-      "notes": ""
     }
   ]
 }
