@@ -1,13 +1,13 @@
 {
   "id": 3,
   "date": "04 gennaio",
-  "title": "",
-  "subtitle": "",
+  "title": "Futurium e City West",
+  "subtitle": "Futurium, Arminiusmarkthalle, Moabit e passeggiata nella City West fino a Savignyplatz",
   "coverImage": "",
   "map": {
-    "centerLat": 52.5200,
-    "centerLng": 13.4050,
-    "zoom": 13
+    "centerLat": 52.515,
+    "centerLng": 13.365,
+    "zoom": 12
   },
   "pois": []
 }
