@@ -111,6 +111,7 @@ function openPOI(index) {
   setOptionalText('poiChildrenCuriosity', currentPOI.childrenCuriosity, true);
   setOptionalText('poiChildrenText', currentPOI.childrenText, true);
   setOptionalText('poiNotes', currentPOI.notes, true);
+  if (typeof renderPOITreasureLinks === 'function') renderPOITreasureLinks(currentDay.id, currentPOI.id);
 
   const audioFile = getPOIAudioFile(currentPOI);
   document.getElementById('playRecordingButton').hidden = !(typeof audioFile === 'string' && audioFile.trim());
