@@ -351,25 +351,6 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": ""
-    },
-    {
-      "id": "fuga-fogne-gleimstrasse",
-      "name": "Fuga attraverso le fogne – Gleimstraße",
-      "category": "Luogo della memoria · Fuga attraverso il Muro",
-      "area": "Prenzlauer Berg – Gleimstraße",
-      "shortDescription": "",
-      "lat": 52.5452,
-      "lng": 13.414,
-      "description": "",
-      "audioText": "",
-      "audio": "",
-      "audioLanguage": "it-IT",
-      "audioSpeed": 1,
-      "curiosities": "",
-      "childrenCuriosity": "",
-      "childrenText": "",
-      "visitDuration": "",
-      "notes": ""
     }
   ]
 }
