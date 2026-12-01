@@ -92,53 +92,89 @@
     },
     {
       "dayId": 2,
-      "title": "Operazione Berlino",
-      "status": "draft",
+      "title": "Tracce della Berlino divisa",
+      "status": "ready",
       "challenges": [
         {
-          "id": "d2-trabant",
-          "title": "A caccia di una Trabant",
-          "area": "Giornata DDR / Muro",
-          "task": "Trova una Trabant.",
-          "poiId": null,
-          "lat": null,
-          "lng": null
+          "id": "d2-palasthotel",
+          "title": "Un hotel scomparso",
+          "area": "Palasthotel",
+          "task": "Immagina l'hotel che sorgeva qui: quale dettaglio della vecchia Berlino Est ti piacerebbe vedere in una fotografia?",
+          "poiId": "palasthotel",
+          "lat": 52.519772,
+          "lng": 13.403059
         },
         {
-          "id": "d2-ddr-object",
-          "title": "Un oggetto della DDR",
-          "area": "Giornata DDR",
-          "task": "Individua un oggetto della vita quotidiana legato alla Germania Est.",
-          "poiId": null,
-          "lat": null,
-          "lng": null
+          "id": "d2-marx-engels",
+          "title": "Due pensatori di bronzo",
+          "area": "Marx-Engels-Forum",
+          "task": "Osserva il monumento: trova Marx ed Engels e nota che cosa stanno facendo le figure nella composizione.",
+          "poiId": "marx-engels-monument",
+          "lat": 52.5177,
+          "lng": 13.4081
         },
         {
-          "id": "d2-wall-trace",
-          "title": "Una traccia del Muro",
+          "id": "d2-television-tower",
+          "title": "La torre che buca il cielo",
+          "area": "Alexanderplatz",
+          "task": "Guarda la torre della televisione e individua la grande sfera: a quale oggetto ti fa pensare?",
+          "poiId": "berliner-fernsehturm",
+          "lat": 52.5208,
+          "lng": 13.4094
+        },
+        {
+          "id": "d2-fountain",
+          "title": "La fontana colorata",
+          "area": "Alexanderplatz",
+          "task": "Cerca i colori e le forme della fontana dell'amicizia: scegli il dettaglio che ti piace di più.",
+          "poiId": "brunnen-volkerfreundschaft",
+          "lat": 52.5215,
+          "lng": 13.4122
+        },
+        {
+          "id": "d2-centrum",
+          "title": "Il grande magazzino della DDR",
+          "area": "Alexanderplatz",
+          "task": "Osserva l'edificio dell'ex Centrum: riesci a individuare le tracce della sua storia e immaginare com'era la facciata originale?",
+          "poiId": "centrum-warenhaus",
+          "lat": 52.5211,
+          "lng": 13.4132
+        },
+        {
+          "id": "d2-wall-line",
+          "title": "Segui la traccia del Muro",
           "area": "Memoriale del Muro",
-          "task": "Trova una traccia che racconti dove passava il Muro.",
-          "poiId": null,
-          "lat": null,
-          "lng": null
+          "task": "Trova una traccia a terra che indica il percorso del Muro e seguila con lo sguardo per un tratto.",
+          "poiId": "normalita-muro",
+          "lat": 52.533,
+          "lng": 13.3914
         },
         {
-          "id": "d2-wall-ground",
-          "title": "Il terreno racconta",
+          "id": "d2-tunnel-57",
+          "title": "Il tunnel segreto",
+          "area": "Bernauer Straße 97",
+          "task": "Trova la targa che racconta il Tunnel 57 e scopri quante persone riuscirono a fuggire attraverso il secondo tunnel.",
+          "poiId": "tunnel-57-bernauer-97",
+          "lat": 52.5324,
+          "lng": 13.3917
+        },
+        {
+          "id": "d2-conrad-schumann",
+          "title": "Il salto verso la libertà",
+          "area": "Bernauer Straße 74",
+          "task": "Osserva il luogo ricordato dalla targa di Conrad Schumann e prova a immaginare il coraggio necessario per compiere quel salto.",
+          "poiId": "conrad-schumann",
+          "lat": 52.5323,
+          "lng": 13.3912
+        },
+        {
+          "id": "d2-wall-memorial",
+          "title": "I nomi da ricordare",
           "area": "Memoriale del Muro",
-          "task": "Osserva come cambia il terreno o la pavimentazione lungo il percorso del Muro.",
-          "poiId": null,
-          "lat": null,
-          "lng": null
-        },
-        {
-          "id": "d2-kulturbrauerei-detail",
-          "title": "Un dettaglio industriale",
-          "area": "Kulturbrauerei",
-          "task": "Trova un dettaglio architettonico che ricordi il passato industriale della Kulturbrauerei.",
-          "poiId": null,
-          "lat": null,
-          "lng": null
+          "task": "Fermati davanti al monumento e scegli un nome da leggere insieme: ogni nome racconta una storia vera.",
+          "poiId": "monumento-caduti-muro",
+          "lat": 52.5352,
+          "lng": 13.3939
         }
       ]
     },
