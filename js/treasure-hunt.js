@@ -56,6 +56,12 @@ async function renderTreasureHunt(dayId) {
         '<div class="treasure-card-top"><h4>' + escapeHTML(challenge.title || 'Sfida') + '</h4></div>' +
         (challenge.area ? '<p class="treasure-area">' + escapeHTML(challenge.area) + '</p>' : '') +
         '<p class="treasure-task">' + escapeHTML(challenge.task || '') + '</p>' +
+        '<div class="treasure-audio-controls">' +
+        '<button type="button" onclick="playTreasureText(\'' + escapeHTML(challenge.id) + '\')">▶ Leggi il testo</button>' +
+        '<button type="button" class="secondary-button" onclick="pauseTreasureAudio()">Pausa</button>' +
+        '<button type="button" class="secondary-button" onclick="resumeTreasureAudio()">Riprendi</button>' +
+        '<button type="button" class="secondary-button" onclick="stopTreasureAudio()">■ Ferma</button>' +
+        '</div><p class="treasure-audio-status" id="treasure-audio-status-' + escapeHTML(challenge.id) + '" aria-live="polite">Audio pronto</p>' +
         '<div class="treasure-card-actions">' +
         '<label class="treasure-check"><input type="checkbox" ' + (isComplete ? 'checked ' : '') +
         "onchange=\"toggleTreasureChallenge('" + escapeHTML(challenge.id) + "')\"> <span>Completata</span></label></div></article>";
