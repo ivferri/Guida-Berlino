@@ -52,15 +52,11 @@ async function renderTreasureHunt(dayId) {
     summary.textContent = completed + ' di ' + day.challenges.length + ' sfide completate. Puoi svolgerle nell’ordine che preferisci.';
     list.innerHTML = day.challenges.map(challenge => {
       const isComplete = progress[challenge.id] === true;
-      const poiIndex = challenge.poiId ? currentPOIs.findIndex(poi => poi && poi.id === challenge.poiId) : -1;
-      const placeButton = poiIndex >= 0
-        ? '<button type="button" class="secondary-button treasure-place-button" onclick="openPOI(' + poiIndex + ')">Apri luogo collegato</button>'
-        : '';
       return '<article id="treasure-challenge-' + escapeHTML(challenge.id) + '" class="treasure-card' + (isComplete ? ' is-complete' : '') + '">' +
         '<div class="treasure-card-top"><h4>' + escapeHTML(challenge.title || 'Sfida') + '</h4></div>' +
         (challenge.area ? '<p class="treasure-area">' + escapeHTML(challenge.area) + '</p>' : '') +
         '<p class="treasure-task">' + escapeHTML(challenge.task || '') + '</p>' +
-        '<div class="treasure-card-actions">' + placeButton +
+        '<div class="treasure-card-actions">' +
         '<label class="treasure-check"><input type="checkbox" ' + (isComplete ? 'checked ' : '') +
         "onchange=\"toggleTreasureChallenge('" + escapeHTML(challenge.id) + "')\"> <span>Completata</span></label></div></article>";
     }).join('');
@@ -91,6 +87,36 @@ function toggleTreasureChallenge(challengeId) {
   progress[challengeId] = progress[challengeId] !== true;
   if (!saveTreasureProgress(progress)) alert('Non è stato possibile salvare il progresso su questo dispositivo.');
   if (currentDay) renderTreasureHunt(currentDay.id);
+}
+
+
+async function renderPOITreasureLinks(dayId, poiId) {
+  const section = document.getElementById('poiTreasureSection');
+  const container = document.getElementById('poiTreasureLinks');
+  if (!section || !container) return;
+  section.hidden = true;
+  container.innerHTML = '';
+  if (!dayId || !poiId) return;
+  try {
+    const data = await loadTreasureHuntData();
+    const day = (data.days || []).find(item => Number(item.dayId) === Number(dayId));
+    const challenges = day && Array.isArray(day.challenges)
+      ? day.challenges.filter(challenge => challenge.poiId === poiId)
+      : [];
+    if (!challenges.length) return;
+    container.innerHTML = challenges.map(challenge =>
+      '<button type="button" class="secondary-button treasure-poi-link" onclick="openTreasureChallengeFromPOI(\'' +
+      escapeHTML(challenge.id) + '\')">Apri la sfida: ' + escapeHTML(challenge.title || 'Caccia al tesoro') + ' →</button>'
+    ).join('');
+    section.hidden = false;
+  } catch (error) {
+    console.warn('Collegamento alla caccia al tesoro non disponibile:', error);
+  }
+}
+
+async function openTreasureChallengeFromPOI(challengeId) {
+  if (typeof backToDay === 'function') backToDay();
+  await openTreasureChallenge(challengeId);
 }
 
 
