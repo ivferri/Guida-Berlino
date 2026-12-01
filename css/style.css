@@ -110,3 +110,8 @@ footer { text-align: center; padding: 25px; color: var(--muted); font-size: 13px
 .treasure-map-icon-wrap { background:transparent; border:0; }
 .treasure-map-icon { display:flex; align-items:center; justify-content:center; width:32px; height:32px; border:2px solid #fff; border-radius:50%; background:var(--gold); color:#fff; font-size:20px; font-weight:800; box-shadow:0 2px 7px #0005; }
 .treasure-card-highlight { outline:3px solid var(--gold); outline-offset:2px; }
+
+
+.treasure-audio-controls { display:flex; flex-wrap:wrap; gap:5px; margin:10px 0 2px; }
+.treasure-audio-controls button { margin:0; }
+.treasure-audio-status { color:var(--muted); font-size:12px; min-height:18px; margin:4px 0 8px; }

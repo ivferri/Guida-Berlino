@@ -6,9 +6,11 @@ const BerlinAudio = {
   queue: [],
   queueIndex: 0,
   queueTimer: null,
+  statusTargetId: 'audioStatus',
 
-  readText(text, language = 'it-IT', speed = 1) {
+  readText(text, language = 'it-IT', speed = 1, statusTargetId = 'audioStatus') {
     this.stop();
+    this.statusTargetId = statusTargetId || 'audioStatus';
     const cleanText = String(text || '').replace(/\r\n?/g, '\n').trim();
     if (!cleanText) {
       this.updateStatus('Nessun testo disponibile');
@@ -154,6 +156,7 @@ const BerlinAudio = {
       return;
     }
     this.stop();
+    this.statusTargetId = 'audioStatus';
     this.currentMode = 'file';
     this.player.onended = () => {
       this.currentMode = null;
@@ -201,7 +204,7 @@ const BerlinAudio = {
     this.updateStatus('Audio fermato');
   },
   updateStatus(message) {
-    const element = document.getElementById('audioStatus');
+    const element = document.getElementById(this.statusTargetId || 'audioStatus');
     if (element) element.textContent = message;
   }
 };
@@ -223,3 +226,19 @@ function playPOIRecording() {
 function pausePOIAudio() { BerlinAudio.pauseText(); }
 function resumePOIAudio() { BerlinAudio.resumeText(); }
 function stopPOIAudio() { BerlinAudio.stop(); }
+
+
+function playTreasureText(challengeId) {
+  if (!currentDay || !challengeId || typeof BerlinAudio === 'undefined') return;
+  loadTreasureHuntData().then(data => {
+    const day = (data.days || []).find(item => Number(item.dayId) === Number(currentDay.id));
+    const challenge = day && (day.challenges || []).find(item => item.id === challengeId);
+    if (!challenge) return;
+    const text = challenge.audioText || [challenge.title, challenge.area, challenge.task]
+      .filter(value => typeof value === 'string' && value.trim()).join('. ');
+    BerlinAudio.readText(text, challenge.audioLanguage || 'it-IT', Number(challenge.audioSpeed ?? 1), 'treasure-audio-status-' + challenge.id);
+  }).catch(error => console.error('Impossibile leggere la prova della caccia al tesoro:', error));
+}
+function pauseTreasureAudio() { BerlinAudio.pauseText(); }
+function resumeTreasureAudio() { BerlinAudio.resumeText(); }
+function stopTreasureAudio() { BerlinAudio.stop(); }
