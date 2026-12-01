@@ -4,134 +4,89 @@
   "days": [
     {
       "dayId": 1,
-      "title": "Esploratore di Berlino",
-      "status": "draft",
+      "title": "Piccoli esploratori di Berlino",
+      "status": "ready",
       "challenges": [
         {
-          "id": "d1-architecture",
-          "title": "Occhio ai dettagli",
-          "area": "Boxhagener Kiez",
-          "task": "Trova un dettaglio architettonico curioso.",
-          "poiId": null,
-          "lat": null,
-          "lng": null
+          "id": "d1-linden-details",
+          "title": "Occhio da esploratore",
+          "area": "Unter den Linden",
+          "task": "Guarda le facciate e trova un dettaglio decorativo che rischia di passare inosservato.",
+          "poiId": "unter-den-linden",
+          "lat": 52.51742,
+          "lng": 13.3927
         },
         {
-          "id": "d1-sign",
-          "title": "Un'insegna speciale",
-          "area": "Boxhagener Kiez",
-          "task": "Individua un'insegna particolarmente curiosa.",
-          "poiId": null,
-          "lat": null,
-          "lng": null
+          "id": "d1-twin-domes",
+          "title": "Le due torri gemelle",
+          "area": "Gendarmenmarkt",
+          "task": "Individua le due chiese ai lati della piazza: che cosa hanno di simile e che cosa cambia?",
+          "poiId": "gendarmenmarkt",
+          "lat": 52.5132,
+          "lng": 13.3923
         },
         {
-          "id": "d1-building",
-          "title": "L'edificio misterioso",
-          "area": "Boxhagener Kiez",
-          "task": "Trova un edificio che ti sembra misterioso o insolito.",
-          "poiId": null,
-          "lat": null,
-          "lng": null
+          "id": "d1-book-memory",
+          "title": "Il libro scomparso",
+          "area": "Bebelplatz",
+          "task": "Cerca la finestra di vetro nella pavimentazione e prova a capire che cosa si vede sotto.",
+          "poiId": "bebelplatz",
+          "lat": 52.51653,
+          "lng": 13.39382
         },
         {
-          "id": "d1-sternenwaechter",
-          "title": "Il guardiano delle stelle",
-          "area": "Caroline-Herschel-Platz · Sternenwächter",
-          "task": "Osserva la scultura del Guardiano delle stelle e prova a capire che cosa protegge.",
-          "poiId": null,
-          "lat": null,
-          "lng": null
+          "id": "d1-hidden-courtyards",
+          "title": "Il labirinto dei cortili",
+          "area": "Hackesche Höfe",
+          "task": "Entra nei cortili aperti al pubblico e conta quanti spazi diversi riesci a esplorare.",
+          "poiId": "hackesche-hoefe",
+          "lat": 52.52407,
+          "lng": 13.40191
         },
         {
-          "id": "d1-hidden-place",
-          "title": "Un luogo nascosto",
-          "area": "Boxhagener Kiez",
-          "task": "Cerca un luogo interessante che non si vede subito dalla strada.",
-          "poiId": null,
-          "lat": null,
-          "lng": null
+          "id": "d1-street-art",
+          "title": "La galleria a cielo aperto",
+          "area": "Haus Schwarzenberg",
+          "task": "Trova tre opere di street art diverse: scegli quella più buffa, quella più colorata e quella più misteriosa.",
+          "poiId": "haus-schwarzenberg",
+          "lat": 52.524336,
+          "lng": 13.402142
         },
         {
-          "id": "d1-mural",
-          "title": "Un disegno fuori dal comune",
-          "area": "Boxhagener Kiez",
-          "task": "Trova un murale o un disegno davvero strano.",
-          "poiId": null,
-          "lat": null,
-          "lng": null
+          "id": "d1-boxi-detail",
+          "title": "Un indizio nella piazza",
+          "area": "Boxhagener Platz",
+          "task": "Osserva bene la piazza e trova un particolare curioso: può essere una scritta, una scultura, una fontana o un dettaglio insolito.",
+          "poiId": "boxhagener-platz",
+          "lat": 52.51082,
+          "lng": 13.4597
         },
         {
-          "id": "d1-foreign-sign",
-          "title": "Una lingua diversa",
-          "area": "Boxhagener Kiez",
-          "task": "Trova un'insegna scritta in una lingua diversa dal tedesco.",
-          "poiId": null,
-          "lat": null,
-          "lng": null
+          "id": "d1-cinema-sign",
+          "title": "L'insegna del cinema",
+          "area": "Kino Intimes",
+          "task": "Individua l'insegna del cinema: che cosa la rende diversa da quella di un cinema moderno?",
+          "poiId": "kino-intimes",
+          "lat": 52.512877,
+          "lng": 13.458
         },
         {
-          "id": "d1-door",
-          "title": "Il portone decorato",
-          "area": "Boxhagener Kiez",
-          "task": "Individua un portone con decorazioni particolari.",
-          "poiId": null,
-          "lat": null,
-          "lng": null
+          "id": "d1-neighborhood-creature",
+          "title": "Un animale nascosto",
+          "area": "Krossener Straße / Simon-Dach-Straße",
+          "task": "Durante la passeggiata cerca un animale, un volto o un personaggio disegnato su un muro o su una vetrina.",
+          "poiId": "krossener-simon-dach",
+          "lat": 52.51024,
+          "lng": 13.45769
         },
         {
-          "id": "d1-bike",
-          "title": "La bicicletta insolita",
-          "area": "Boxhagener Kiez",
-          "task": "Trova una bicicletta insolita o personalizzata.",
-          "poiId": null,
-          "lat": null,
-          "lng": null
-        },
-        {
-          "id": "d1-character",
-          "title": "Un personaggio nascosto",
-          "area": "Boxhagener Kiez",
-          "task": "Cerca un animale, un volto, un personaggio fantastico o un piccolo graffito.",
-          "poiId": null,
-          "lat": null,
-          "lng": null
-        },
-        {
-          "id": "d1-biggest-mural",
-          "title": "Il murale più grande e strano",
-          "area": "RAW-Gelände / Urban Spree",
-          "task": "Scegli il murale più grande e quello più strano che riesci a trovare.",
-          "poiId": "raw-gelaende",
-          "lat": null,
-          "lng": null
-        },
-        {
-          "id": "d1-railway",
-          "title": "Tracce della ferrovia",
+          "id": "d1-raw-industrial",
+          "title": "Esploratori del RAW",
           "area": "RAW-Gelände",
-          "task": "Individua un elemento che ricordi il passato ferroviario dell'area.",
+          "task": "Trova una traccia del passato industriale o ferroviario e scegli il murale che ti colpisce di più.",
           "poiId": "raw-gelaende",
-          "lat": null,
-          "lng": null
-        },
-        {
-          "id": "d1-recycled",
-          "title": "Una seconda vita",
-          "area": "RAW-Gelände / Urban Spree",
-          "task": "Trova un esempio di materiale recuperato o riutilizzato.",
-          "poiId": "raw-gelaende",
-          "lat": null,
-          "lng": null
-        },
-        {
-          "id": "d1-teledisko",
-          "title": "La Teledisko",
-          "area": "Friedrichshain",
-          "task": "Individua una Teledisko.",
-          "poiId": null,
-          "lat": null,
-          "lng": null
+          "lat": 52.50766,
+          "lng": 13.45454
         }
       ]
     },
