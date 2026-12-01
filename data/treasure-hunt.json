@@ -123,6 +123,14 @@
           "lng": 13.4094
         },
         {
+          "id": "d2-world-clock",
+          "title": "Il giro del mondo in una piazza",
+          "area": "Weltzeituhr, Alexanderplatz",
+          "task": "Osserva l'orologio mondiale e trova sul cilindro il nome di una città lontana. Cerca poi di capire in quale parte del mondo si trova.",
+          "lat": 52.52117,
+          "lng": 13.41332
+        },
+        {
           "id": "d2-fountain",
           "title": "La fontana colorata",
           "area": "Alexanderplatz",
