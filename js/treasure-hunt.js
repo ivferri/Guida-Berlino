@@ -62,7 +62,7 @@ async function renderTreasureHunt(dayId) {
         '<p class="treasure-task">' + escapeHTML(challenge.task || '') + '</p>' +
         '<div class="treasure-card-actions">' + placeButton +
         '<label class="treasure-check"><input type="checkbox" ' + (isComplete ? 'checked ' : '') +
-        'onchange="toggleTreasureChallenge(\\'' + escapeHTML(challenge.id) + '\\')"> <span>Completata</span></label></div></article>';
+        "onchange=\"toggleTreasureChallenge('" + escapeHTML(challenge.id) + "')\"> <span>Completata</span></label></div></article>";
     }).join('');
     panel.hidden = false;
   } catch (error) {
