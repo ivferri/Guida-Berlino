@@ -2,6 +2,7 @@ let itineraryDays = [];
 let currentDay = null;
 let currentPOI = null;
 let currentPOIs = [];
+let currentDayData = null;
 
 document.addEventListener('DOMContentLoaded', loadItineraries);
 
@@ -46,6 +47,7 @@ async function openDay(id) {
     if (!response.ok) throw new Error('File itinerario non trovato: ' + day.dataFile);
     const data = await response.json();
     currentDay = day;
+    currentDayData = data;
     currentPOIs = Array.isArray(data.pois)
       ? data.pois.filter(poi => poi && typeof poi === 'object' && !Array.isArray(poi))
       : [];
@@ -59,6 +61,7 @@ async function openDay(id) {
     document.getElementById('dayDescription').textContent = data.description || data.subtitle || day.description || day.subtitle || '';
     document.getElementById('gpsStatus').textContent = 'GPS non attivo';
     document.getElementById('offlineStatus').textContent = 'Scarica testi e audioguide per consultarli senza connessione.';
+    renderDayIntroductions();
     renderPOIs();
     const treasurePanel = document.getElementById('treasureHuntPanel');
     if (treasurePanel) treasurePanel.hidden = true;
@@ -70,6 +73,42 @@ async function openDay(id) {
     alert('Non riesco a caricare questo itinerario. Verifica il file dati associato.');
   }
 }
+
+
+function renderDayIntroductions() {
+  const section = document.getElementById('dayIntroductions');
+  const container = document.getElementById('dayIntroductionList');
+  if (!section || !container) return;
+  const introductions = currentDayData && Array.isArray(currentDayData.introductions)
+    ? currentDayData.introductions.filter(item => item && typeof item === 'object')
+    : [];
+  section.hidden = introductions.length === 0;
+  container.innerHTML = introductions.map((item, index) =>
+    '<article class="day-card day-introduction-card">' +
+      '<span class="day-card-title">' + escapeHTML(item.title || 'Introduzione') + '</span>' +
+      '<p class="day-card-description introduction-text">' + escapeHTML(item.text || item.audioText || '') + '</p>' +
+      '<div class="introduction-audio-controls">' +
+        '<button type="button" onclick="playDayIntroduction(' + index + ')">▶ Ascolta introduzione</button>' +
+        '<button type="button" class="secondary-button" onclick="pauseDayIntroduction()">Pausa</button>' +
+        '<button type="button" class="secondary-button" onclick="resumeDayIntroduction()">Riprendi</button>' +
+        '<button type="button" class="secondary-button" onclick="stopDayIntroduction()">■ Ferma</button>' +
+      '</div>' +
+      '<p id="day-introduction-status-' + index + '" class="audio-status" aria-live="polite">Introduzione pronta</p>' +
+    '</article>'
+  ).join('');
+}
+
+function playDayIntroduction(index) {
+  if (!currentDayData || typeof BerlinAudio === 'undefined') return;
+  const introductions = Array.isArray(currentDayData.introductions) ? currentDayData.introductions : [];
+  const item = introductions[index];
+  if (!item) return;
+  BerlinAudio.readText(item.audioText || item.text || '', item.audioLanguage || 'it-IT',
+    Number(item.audioSpeed ?? 1), 'day-introduction-status-' + index);
+}
+function pauseDayIntroduction() { if (typeof BerlinAudio !== 'undefined') BerlinAudio.pauseText(); }
+function resumeDayIntroduction() { if (typeof BerlinAudio !== 'undefined') BerlinAudio.resumeText(); }
+function stopDayIntroduction() { if (typeof BerlinAudio !== 'undefined') BerlinAudio.stop(); }
 
 function renderPOIs() {
   const container = document.getElementById('poiList');
@@ -169,6 +208,7 @@ async function downloadDayOffline() {
   };
 
   addResource(currentDay.dataFile);
+  (currentDayData && Array.isArray(currentDayData.introductions) ? currentDayData.introductions : []).forEach(item => addResource(item && (item.audio || item.audioFile)));
   currentPOIs.forEach(poi => addResource(getPOIAudioFile(poi)));
 
   button.disabled = true;
@@ -225,6 +265,7 @@ function showHome() {
   stopPOIAudio();
   currentPOI = null;
   currentDay = null;
+  currentDayData = null;
   document.getElementById('dayPage').hidden = true;
   document.getElementById('poiPage').hidden = true;
   document.getElementById('home').hidden = false;
