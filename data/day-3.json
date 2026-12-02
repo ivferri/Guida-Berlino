@@ -9,5 +9,12 @@
     "centerLng": 13.365,
     "zoom": 12
   },
-  "pois": []
+  "pois": [],
+  "introductions": [
+    {
+      "id": "city-west-intro",
+      "title": "Pomeriggio – City West e la storia del Kurfürstendamm",
+      "text": "Il pomeriggio è dedicato alla City West, la parte occidentale di Berlino che durante la divisione della città diventò il centro commerciale, culturale e mondano di Berlino Ovest. La passeggiata ci farà attraversare luoghi legati a epoche diverse. Negli anni Venti il Kurfürstendamm era uno dei simboli della metropoli moderna: cinema, teatri, cabaret, caffè e artisti internazionali contribuivano a fare di Berlino una capitale cosmopolita e all'avanguardia. Il nazismo, le persecuzioni e la guerra spezzarono quella stagione. Nel dopoguerra, mentre il centro storico si trovava a Est, questa zona divenne la vetrina dell'Occidente: grandi magazzini, architetture moderne, cinema e luoghi di consumo mostravano un modello di vita alternativo a quello della DDR. Oggi, dopo la riunificazione, la City West conserva quell'identità ma convive con nuovi centri urbani. Tra Savignyplatz, il Ku'damm e Breitscheidplatz seguiremo questa trasformazione, osservando come ogni epoca abbia lasciato un segno."
+    }
+  ]
 }
