@@ -99,16 +99,21 @@ function renderDayIntroductions() {
 }
 
 function playDayIntroduction(index) {
-  if (!currentDayData || typeof BerlinAudio === 'undefined') return;
-  const introductions = Array.isArray(currentDayData.introductions) ? currentDayData.introductions : [];
+  const audio = window.BerlinAudio;
+  const introductions = currentDayData && Array.isArray(currentDayData.introductions) ? currentDayData.introductions : [];
   const item = introductions[index];
   if (!item) return;
-  BerlinAudio.readText(item.audioText || item.text || '', item.audioLanguage || 'it-IT',
+  if (!audio || typeof audio.readText !== 'function') {
+    const status = document.getElementById('day-introduction-status-' + index);
+    if (status) status.textContent = 'Motore audio non disponibile: aggiorna la guida e riprova.';
+    return;
+  }
+  audio.readText(item.audioText || item.text || '', item.audioLanguage || 'it-IT',
     Number(item.audioSpeed ?? 1), 'day-introduction-status-' + index);
 }
-function pauseDayIntroduction() { if (typeof BerlinAudio !== 'undefined') BerlinAudio.pauseText(); }
-function resumeDayIntroduction() { if (typeof BerlinAudio !== 'undefined') BerlinAudio.resumeText(); }
-function stopDayIntroduction() { if (typeof BerlinAudio !== 'undefined') BerlinAudio.stop(); }
+function pauseDayIntroduction() { if (window.BerlinAudio) window.BerlinAudio.pauseText(); }
+function resumeDayIntroduction() { if (window.BerlinAudio) window.BerlinAudio.resumeText(); }
+function stopDayIntroduction() { if (window.BerlinAudio) window.BerlinAudio.stop(); }
 
 function renderPOIs() {
   const container = document.getElementById('poiList');
