@@ -2,6 +2,7 @@
   "id": "poi-001",
   "name": "",
   "category": "",
+  "area": "",
   "shortDescription": "",
   "lat": null,
   "lng": null,
@@ -14,6 +15,5 @@
   "childrenCuriosity": "",
   "childrenText": "",
   "visitDuration": "",
-  "notes": "",
-  "area": ""
+  "notes": ""
 }
