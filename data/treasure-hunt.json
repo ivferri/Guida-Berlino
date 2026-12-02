@@ -195,9 +195,127 @@
     },
     {
       "dayId": 4,
-      "title": "",
-      "status": "not-started",
-      "challenges": []
+      "title": "Esploratori tra potere e controcultura",
+      "status": "ready",
+      "challenges": [
+        {
+          "id": "d4-parliament-symbol",
+          "title": "Il palazzo della democrazia",
+          "area": "Reichstag",
+          "task": "Osserva il Reichstag dall'esterno: trova un elemento che ti faccia capire che questo edificio ospita il Parlamento. Quale dettaglio hai scelto?",
+          "poiId": "reichstag",
+          "lat": 52.5186,
+          "lng": 13.3762
+        },
+        {
+          "id": "d4-brandenburg-gate",
+          "title": "La porta monumentale",
+          "area": "Porta di Brandeburgo",
+          "task": "Guarda la Porta di Brandeburgo e cerca la quadriga in cima. Riesci a distinguere il carro e i cavalli? Prova a contarli.",
+          "poiId": "brandenburger-tor",
+          "lat": 52.5163,
+          "lng": 13.3777
+        },
+        {
+          "id": "d4-pariser-platz",
+          "title": "Una piazza internazionale",
+          "area": "Pariser Platz",
+          "task": "Sulla piazza si affacciano edifici di paesi e istituzioni diverse. Cerca le bandiere e individua quella di un paese diverso dalla Germania.",
+          "poiId": "pariser-platz",
+          "lat": 52.5163,
+          "lng": 13.3788
+        },
+        {
+          "id": "d4-diplomacy",
+          "title": "Le case degli ambasciatori",
+          "area": "Ambasciata britannica",
+          "task": "Qui ha sede l'ambasciata britannica. Osserva l'edificio e cerca un indizio che ti faccia capire che non è una casa o un normale ufficio.",
+          "poiId": "uk-embassy",
+          "lat": 52.5116,
+          "lng": 13.3817
+        },
+        {
+          "id": "d4-wilhelmplatz",
+          "title": "Le tracce del passato",
+          "area": "Wilhelmplatz",
+          "task": "In questa zona sorgevano edifici legati al governo nazista. Osserva lo spazio urbano di oggi e prova a immaginare quanto può cambiare una piazza nel corso del tempo.",
+          "poiId": "wilhelmplatz",
+          "lat": 52.5122,
+          "lng": 13.386
+        },
+        {
+          "id": "d4-memory-stelae",
+          "title": "Il labirinto della memoria",
+          "area": "Memoriale per gli ebrei assassinati d’Europa",
+          "task": "Cammina tra le stele senza correre. Cerca un punto da cui sembrano tutte uguali e poi spostati: come cambia la loro altezza rispetto a te?",
+          "poiId": "holocaust-memorial",
+          "lat": 52.5139,
+          "lng": 13.3786
+        },
+        {
+          "id": "d4-wall-trace",
+          "title": "La frontiera sotto i piedi",
+          "area": "Tracciato del Muro – Potsdamer Platz",
+          "task": "Cerca la doppia fila di mattoni o la striscia che segna il percorso del Muro. Seguila con lo sguardo e immagina dove passava il confine.",
+          "poiId": "berlin-wall-potsdamer",
+          "lat": 52.509,
+          "lng": 13.3769
+        },
+        {
+          "id": "d4-traffic-light",
+          "title": "Il semaforo del passato",
+          "area": "Verkehrsturm – Potsdamer Platz",
+          "task": "Trova il semaforo storico. In che cosa è diverso dai semafori che incontri oggi per strada?",
+          "poiId": "verkehrsturm",
+          "lat": 52.50923,
+          "lng": 13.37626
+        },
+        {
+          "id": "d4-watchtower",
+          "title": "La torre di guardia",
+          "area": "Torre di guardia – Erna-Berger-Straße",
+          "task": "Osserva la torre di guardia da fuori e cerca di capire perché chi controllava il confine aveva bisogno di un punto così alto.",
+          "poiId": "erna-berger-watchtower",
+          "lat": 52.5076,
+          "lng": 13.3816
+        },
+        {
+          "id": "d4-kreuzberg-architecture",
+          "title": "Un quartiere costruito per cambiare",
+          "area": "Neues Kreuzberger Zentrum – NKZ",
+          "task": "Guarda il grande complesso di edifici intorno a Kottbusser Tor. Trova un passaggio, un balcone o un dettaglio architettonico che ti incuriosisce.",
+          "poiId": "neues-kreuzberger-zentrum",
+          "lat": 52.500153,
+          "lng": 13.418175
+        },
+        {
+          "id": "d4-so36-alternative",
+          "title": "Il cuore della Berlino alternativa",
+          "area": "SO36 e la controcultura di Kreuzberg",
+          "task": "Cerca l'insegna del SO36 e osserva la facciata. Quale dettaglio ti fa pensare a un luogo di musica e cultura alternativa?",
+          "poiId": "so36",
+          "lat": 52.502,
+          "lng": 13.419
+        },
+        {
+          "id": "d4-baumhaus",
+          "title": "La casetta tra i confini",
+          "area": "Baumhaus an der Mauer",
+          "task": "Trova la piccola casa sull'albero di Osman Kalin. Guarda come è stata costruita e prova a immaginare perché qualcuno abbia scelto proprio questo angolo di città.",
+          "poiId": "baumhaus-an-der-mauer",
+          "lat": 52.5025,
+          "lng": 13.4237
+        },
+        {
+          "id": "d4-east-side-art",
+          "title": "Un muro diventato tela",
+          "area": "East Side Gallery",
+          "task": "Scegli un dipinto del Muro che ti colpisce. Racconta che cosa rappresenta o inventa un titolo per quest'opera.",
+          "poiId": "east-side-gallery",
+          "lat": 52.5053,
+          "lng": 13.4397
+        }
+      ]
     }
   ]
 }
