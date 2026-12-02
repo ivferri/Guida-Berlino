@@ -125,3 +125,10 @@ footer { text-align: center; padding: 25px; color: var(--muted); font-size: 13px
 .introduction-audio-controls { display: flex; flex-wrap: wrap; gap: 8px; }
 .introduction-audio-controls button { margin: 0; }
 .audio-status { color: var(--muted); font-size: .9rem; margin: 8px 0 0; }
+
+
+/* Memo pranzo: sezione separata dai POI e dalla mappa */
+.lunch-memo { margin: 18px 0; padding: 16px; background: #fff; border: 1px dashed var(--gold); border-radius: 14px; }
+.lunch-memo h3 { margin-top: 0; }
+.lunch-memo p, .lunch-memo li { color: var(--muted); font-size: 14px; line-height: 1.5; }
+.lunch-memo ul { margin-bottom: 0; padding-left: 22px; }
