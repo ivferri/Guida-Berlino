@@ -54,7 +54,7 @@ La sintesi vocale del telefono resta disponibile quando supportata dal browser, 
 
 ## Mappa e navigazione
 
-- La mappa usa \`lat\` e \`lng\` per i marcatori e per tracciare il collegamento tra le tappe.
+- La mappa usa \`lat\` e \`lng\` per i marcatori e per mostrare i marcatori dei POI. Non disegna un percorso o una linea tra le tappe.
 - Google Maps e Locus Map usano le stesse coordinate.
 - La cartografia OpenStreetMap e il caricamento iniziale della libreria Leaflet richiedono connessione Internet. Il download offline riguarda testi e audioguide, non le mappe.
 
