@@ -189,9 +189,118 @@
     },
     {
       "dayId": 3,
-      "title": "",
-      "status": "not-started",
-      "challenges": []
+      "title": "Alla scoperta della City West",
+      "status": "ready",
+      "challenges": [
+        {
+          "id": "d3-arminius-architecture",
+          "title": "Un mercato o una cattedrale?",
+          "area": "Arminiusmarkthalle",
+          "task": "Osserva l'interno e cerca gli archi, le colonne e le decorazioni in ferro. Quale dettaglio ti fa pensare a una chiesa?",
+          "poiId": "arminiusmarkthalle",
+          "lat": 52.52783,
+          "lng": 13.33859
+        },
+        {
+          "id": "d3-zoo-palast-cinema",
+          "title": "La casa dei grandi film",
+          "area": "Zoo Palast",
+          "task": "Guarda l'ingresso del cinema e cerca un particolare che racconti la sua lunga storia cinematografica.",
+          "poiId": "zoo-palast",
+          "lat": 52.50608,
+          "lng": 13.33421
+        },
+        {
+          "id": "d3-theater-curtain",
+          "title": "Un teatro da favola",
+          "area": "Theater des Westens",
+          "task": "Osserva la facciata del teatro: individua un elemento decorativo che ti aspetteresti di trovare in un luogo dedicato agli spettacoli.",
+          "poiId": "theater-des-westens",
+          "lat": 52.50592,
+          "lng": 13.32898
+        },
+        {
+          "id": "d3-delphi-cinema",
+          "title": "Un altro schermo, un'altra storia",
+          "area": "Delphi Film Palast",
+          "task": "Cerca l'ingresso del cinema e confrontalo con quello dello Zoo Palast: quale dei due ti sembra più antico?",
+          "poiId": "delphi-film-palast",
+          "lat": 52.50605,
+          "lng": 13.32851
+        },
+        {
+          "id": "d3-savignyplatz",
+          "title": "La piazza da osservare",
+          "area": "Savignyplatz",
+          "task": "Fai un giro con lo sguardo intorno alla piazza: trova un elemento verde, uno costruito e uno che racconti la vita quotidiana del quartiere.",
+          "poiId": "savignyplatz",
+          "lat": 52.50579,
+          "lng": 13.32239
+        },
+        {
+          "id": "d3-kudamm-shopfronts",
+          "title": "La vetrina più sorprendente",
+          "area": "Kurfürstendamm",
+          "task": "Durante la passeggiata scegli una vetrina che ti colpisce. Che cosa racconta del Kurfürstendamm di oggi?",
+          "poiId": "kurfuerstendamm",
+          "lat": 52.50437,
+          "lng": 13.32996
+        },
+        {
+          "id": "d3-nelson-astor",
+          "title": "Dalle riviste al cinema",
+          "area": "Nelson Theater – ex Astor-Kino",
+          "task": "Osserva l'edificio al numero 217: immagina il pubblico che arrivava qui per assistere a uno spettacolo o a un film. Quale dei due avresti voluto vedere?",
+          "poiId": "nelson-theater-astor",
+          "lat": 52.5039,
+          "lng": 13.3289
+        },
+        {
+          "id": "d3-kranzler",
+          "title": "Vecchio e nuovo",
+          "area": "Kranzler Eck",
+          "task": "Cerca il Café Kranzler e gli edifici più moderni intorno: individua un contrasto tra architettura del passato e architettura contemporanea.",
+          "poiId": "kranzler-eck",
+          "lat": 52.50437,
+          "lng": 13.32996
+        },
+        {
+          "id": "d3-europa-center",
+          "title": "Una torre e un orologio",
+          "area": "Europa-Center",
+          "task": "Cerca l'orologio ad acqua all'interno del complesso e osserva come il movimento dell'acqua misura il tempo.",
+          "poiId": "europa-center",
+          "lat": 52.5046,
+          "lng": 13.3369
+        },
+        {
+          "id": "d3-gedaechtniskirche",
+          "title": "La chiesa ferita",
+          "area": "Kaiser-Wilhelm-Gedächtniskirche",
+          "task": "Osserva la torre danneggiata e quella moderna accanto: quali differenze noti? Perché secondo te la parte rovinata è stata conservata?",
+          "poiId": "kaiser-wilhelm-gedaechtniskirche",
+          "lat": 52.50491,
+          "lng": 13.33462
+        },
+        {
+          "id": "d3-madonna-stalingrad",
+          "title": "Un messaggio di pace",
+          "area": "Madonna di Stalingrado",
+          "task": "Se la chiesa è aperta, cerca il disegno della Madonna di Stalingrado. Individua le tre parole associate all'opera: luce, vita e amore.",
+          "poiId": "madonna-stalingrado",
+          "lat": 52.50491,
+          "lng": 13.33462
+        },
+        {
+          "id": "d3-kadewe",
+          "title": "Il grande magazzino dell'Ovest",
+          "area": "KaDeWe",
+          "task": "Guarda la facciata del grande magazzino e trova il nome KaDeWe. Prova a indovinare che cosa significano queste lettere.",
+          "poiId": "kadewe",
+          "lat": 52.50159,
+          "lng": 13.34095
+        }
+      ]
     },
     {
       "dayId": 4,
