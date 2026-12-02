@@ -72,7 +72,7 @@ La mappa mostra i segnaposto dei POI senza numerazione e senza tracciare una lin
 
 ## Caccia al tesoro
 
-- La sezione **Caccia al tesoro** è facoltativa e separata da mappa e itinerario: non impone un ordine di visita e non aggiunge numeri o linee alla cartografia.
+- La sezione **Caccia al tesoro** è facoltativa e separata dalla mappa: le sfide sono mostrate come checklist con audio e si aprono anche dalla scheda del POI collegato. Sulla mappa compaiono soltanto i marcatori dei POI.
 - Le missioni sono definite in `data/treasure-hunt.json`; la logica dell'interfaccia è in `js/treasure-hunt.js`.
 - I progressi delle sfide completate vengono salvati sul dispositivo tramite `localStorage`, senza richiedere un account o una connessione.
 - Le sfide possono collegarsi a un POI tramite il suo identificativo `poiId`; il collegamento compare solo se quel POI è presente nella giornata.
