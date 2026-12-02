@@ -126,17 +126,6 @@ async function openTreasureChallengeFromPOI(challengeId) {
 }
 
 
-async function loadTreasureMarkersForDay(dayId) {
-  try {
-    const data = await loadTreasureHuntData();
-    const day = (data.days || []).find(item => Number(item.dayId) === Number(dayId));
-    if (typeof setTreasureChallengesOnMap === 'function') setTreasureChallengesOnMap(day && Array.isArray(day.challenges) ? day.challenges : []);
-  } catch (error) {
-    console.warn('Marker della caccia al tesoro non caricati:', error);
-    if (typeof setTreasureChallengesOnMap === 'function') setTreasureChallengesOnMap([]);
-  }
-}
-
 async function openTreasureChallenge(challengeId) {
   if (!currentDay || !challengeId) return;
   const panel = document.getElementById('treasureHuntPanel');
