@@ -371,5 +371,12 @@
       "visitDuration": "",
       "notes": ""
     }
+  ],
+  "introductions": [
+    {
+      "id": "day-intro",
+      "title": "Alexanderplatz e il Muro – la città divisa",
+      "text": "Questa giornata ci porta nel cuore della Berlino orientale e poi lungo uno dei luoghi più importanti della memoria europea: il percorso del Muro in Bernauer Straße. Ad Alexanderplatz leggeremo i segni lasciati dalla Repubblica Democratica Tedesca: grandi edifici, monumenti, fontane e spazi pubblici progettati per rappresentare una capitale socialista moderna. Qui si intrecciano anche storie di protesta e cambiamento, come la rivolta del 17 giugno 1953. Lasciata la piazza, ci sposteremo verso il confine che per quasi trent'anni ha separato famiglie, strade e quartieri. A Bernauer Straße il Muro non sarà soltanto una linea su una mappa: incontreremo luoghi di fuga, testimonianze, installazioni e nomi di persone che persero la vita tentando di attraversarlo. Il filo conduttore sarà capire come una città possa essere divisa da una frontiera e come quella frontiera continui a essere raccontata attraverso le tracce rimaste nello spazio urbano."
+    }
   ]
 }
