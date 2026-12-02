@@ -1,4 +1,4 @@
-const CACHE_NAME = 'berlin-guida-v2-14';
+const CACHE_NAME = 'berlin-guida-v2-15';
 const APP_FILES = [
   './', './index.html', './manifest.json', './icon.svg', './css/style.css',
   './js/app.js', './js/treasure-hunt.js', './js/map.js', './js/audio.js', './js/navigation.js',
@@ -93,7 +93,7 @@ self.addEventListener('fetch', event => {
 
     // Downloaded audio stays cache-first; app shell files are network-first
     // so an installed PWA receives fixes as soon as it is opened online.
-    const isAudio = /\\.(mp3|m4a|ogg|wav)$/i.test(requestUrl.pathname);
+    const isAudio = /\.(mp3|m4a|ogg|wav)$/i.test(requestUrl.pathname);
     if (isAudio) {
       const cachedAudio = await cache.match(request);
       if (cachedAudio) return cachedAudio;
