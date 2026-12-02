@@ -242,3 +242,7 @@ function playTreasureText(challengeId) {
 function pauseTreasureAudio() { BerlinAudio.pauseText(); }
 function resumeTreasureAudio() { BerlinAudio.resumeText(); }
 function stopTreasureAudio() { BerlinAudio.stop(); }
+
+
+// Espone il motore audio anche alle funzioni delle introduzioni.
+window.BerlinAudio = BerlinAudio;
