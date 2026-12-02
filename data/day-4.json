@@ -9,5 +9,17 @@
     "centerLng": 13.405,
     "zoom": 12
   },
-  "pois": []
+  "pois": [],
+  "introductions": [
+    {
+      "id": "morning-intro",
+      "title": "Mattina – Potsdamer Platz e i luoghi della memoria",
+      "text": "La mattina attraverseremo alcuni luoghi che permettono di raccontare la storia di Berlino nel Novecento. Potsdamer Platz è un punto di partenza ideale: prima della guerra era uno degli incroci più trafficati e moderni d'Europa; dopo il 1945 si ritrovò ai margini del confine tra i settori della città e, durante la Guerra fredda, diventò una vasta area vuota attraversata dal Muro. Dopo il 1989 è stata ricostruita con grattacieli, uffici e spazi contemporanei, diventando il simbolo della nuova Berlino. Da qui ci avvicineremo al Memoriale degli Ebrei d'Europa, uno spazio di memoria che invita a riflettere sulle vittime della Shoah, e raggiungeremo la Porta di Brandeburgo, per secoli simbolo della città e poi immagine della divisione e della riunificazione. Concluderemo nell'area del Reichstag, osservandone l'esterno e il suo ruolo nella storia politica tedesca."
+    },
+    {
+      "id": "turkish-market-east-side-intro",
+      "title": "Dal mercato turco a East Side Gallery – Kreuzberg e la Sprea",
+      "text": "La seconda parte della giornata ci porta in una Berlino più quotidiana e multiculturale. Lungo Maybachufer il mercato turco è una finestra sulla vita dei quartieri vicini al canale: bancarelle, colori, profumi e prodotti che raccontano la presenza e il contributo delle comunità di origine turca alla città. Da Kreuzberg ci muoveremo verso la Sprea, attraversando un paesaggio urbano fatto di canali, ponti, vecchi edifici industriali e spazi riconvertiti. Il percorso ci condurrà verso Oberbaumbrücke, uno dei ponti più riconoscibili di Berlino, che durante la divisione collegava due settori separati della città. Da lì potremo raggiungere East Side Gallery, il lungo tratto del Muro trasformato in una galleria d'arte all'aperto dopo la caduta della frontiera. Il passaggio dal mercato al Muro racconta bene la Berlino di oggi: una città internazionale, creativa e in continua trasformazione, dove luoghi di vita quotidiana convivono con i grandi simboli della storia."
+    }
+  ]
 }
