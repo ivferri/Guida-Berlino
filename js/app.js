@@ -62,6 +62,7 @@ async function openDay(id) {
     document.getElementById('gpsStatus').textContent = 'GPS non attivo';
     document.getElementById('offlineStatus').textContent = 'Scarica testi e audioguide per consultarli senza connessione.';
     renderDayIntroductions();
+    renderLunchMemo();
     renderPOIs();
     const treasurePanel = document.getElementById('treasureHuntPanel');
     if (treasurePanel) treasurePanel.hidden = true;
@@ -114,6 +115,19 @@ function playDayIntroduction(index) {
 function pauseDayIntroduction() { if (window.BerlinAudio) window.BerlinAudio.pauseText(); }
 function resumeDayIntroduction() { if (window.BerlinAudio) window.BerlinAudio.resumeText(); }
 function stopDayIntroduction() { if (window.BerlinAudio) window.BerlinAudio.stop(); }
+
+function renderLunchMemo() {
+  const section = document.getElementById("lunchMemo");
+  const list = document.getElementById("lunchOptions");
+  if (!section || !list) return;
+  const options = currentDayData && Array.isArray(currentDayData.lunchOptions)
+    ? currentDayData.lunchOptions.filter(item => typeof item === "string" && item.trim())
+    : [];
+  list.innerHTML = options.length
+    ? options.map(item => "<li>" + escapeHTML(item) + "</li>").join("")
+    : "<li>Nessun posto aggiunto per ora.</li>";
+  section.hidden = false;
+}
 
 function renderPOIs() {
   const container = document.getElementById('poiList');
