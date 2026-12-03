@@ -166,7 +166,11 @@ const BerlinAudio = {
       this.currentMode = null;
       this.updateStatus('File audio non disponibile');
     };
-    this.player.src = file;
+    // Risolve sempre il percorso rispetto alla radice effettiva della PWA,
+    // evitando che una navigazione interna lo trasformi in un URL relativo errato.
+    const audioUrl = new URL(file.trim(), document.baseURI).href;
+    this.player.preload = 'auto';
+    this.player.src = audioUrl;
     this.player.load();
     this.updateStatus('Caricamento registrazione...');
     try {
@@ -174,8 +178,15 @@ const BerlinAudio = {
       if (this.currentMode === 'file') this.updateStatus('Riproduzione audio in corso');
     } catch (error) {
       this.currentMode = null;
-      this.updateStatus('Impossibile riprodurre il file');
-      console.error(error);
+      const reason = error && error.name ? error.name : 'errore sconosciuto';
+      this.updateStatus('Riproduzione non riuscita (' + reason + ').');
+      console.error('Errore riproduzione audio:', {
+        error,
+        url: audioUrl,
+        mediaError: this.player.error ? this.player.error.code : null,
+        readyState: this.player.readyState,
+        networkState: this.player.networkState
+      });
     }
   },
   pauseFile() {
