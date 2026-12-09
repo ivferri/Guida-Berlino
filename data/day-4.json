@@ -27,7 +27,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "morning"
     },
     {
       "id": "platz-der-republik",
@@ -46,7 +47,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "morning"
     },
     {
       "id": "brandenburger-tor",
@@ -65,7 +67,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "morning"
     },
     {
       "id": "pariser-platz",
@@ -84,7 +87,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "morning"
     },
     {
       "id": "us-embassy",
@@ -103,7 +107,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "morning"
     },
     {
       "id": "hotel-adlon",
@@ -122,7 +127,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "morning"
     },
     {
       "id": "akademie-der-kuenste",
@@ -141,7 +147,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "morning"
     },
     {
       "id": "uk-embassy",
@@ -160,7 +167,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "morning"
     },
     {
       "id": "soviet-embassy",
@@ -179,7 +187,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "morning"
     },
     {
       "id": "reich-chancellery",
@@ -198,7 +207,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "morning"
     },
     {
       "id": "wilhelmplatz",
@@ -217,7 +227,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "morning"
     },
     {
       "id": "hotel-kaiserhof",
@@ -236,7 +247,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "morning"
     },
     {
       "id": "holocaust-memorial",
@@ -255,7 +267,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "morning"
     },
     {
       "id": "potsdamer-platz",
@@ -274,7 +287,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "morning"
     },
     {
       "id": "verkehrsturm",
@@ -293,7 +307,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "morning"
     },
     {
       "id": "weinhaus-huth",
@@ -312,7 +327,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "morning"
     },
     {
       "id": "hotel-esplanade-facade",
@@ -331,7 +347,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "morning"
     },
     {
       "id": "berlin-wall-potsdamer",
@@ -350,7 +367,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "morning"
     },
     {
       "id": "erna-berger-watchtower",
@@ -369,7 +387,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "morning"
     },
     {
       "id": "kollhoff-tower",
@@ -388,7 +407,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "morning"
     },
     {
       "id": "sony-center",
@@ -407,7 +427,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "morning"
     },
     {
       "id": "neues-kreuzberger-zentrum",
@@ -426,7 +447,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "afternoon"
     },
     {
       "id": "baumhaus-an-der-mauer",
@@ -445,7 +467,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "afternoon"
     },
     {
       "id": "kottbusser-tor",
@@ -464,7 +487,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "afternoon"
     },
     {
       "id": "so36",
@@ -483,7 +507,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "afternoon"
     },
     {
       "id": "east-side-gallery",
@@ -502,7 +527,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "afternoon"
     }
   ],
   "introductions": [
