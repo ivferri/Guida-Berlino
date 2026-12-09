@@ -1,10 +1,11 @@
 let map = null;
 let poiMarkers = [];
+let mapStopMarkers = [];
 let userMarker = null;
 let gpsCircle = null;
 let gpsWatchId = null;
 
-function initializeMap(pois = [], mapSettings = {}) {
+function initializeMap(pois = [], mapSettings = {}, mapStops = []) {
   if (typeof L === 'undefined') {
     updateGPSStatus('Cartografia non disponibile: controlla la connessione.');
     return;
@@ -22,7 +23,9 @@ function initializeMap(pois = [], mapSettings = {}) {
     }).addTo(map);
   }
   poiMarkers.forEach(marker => map.removeLayer(marker));
+  mapStopMarkers.forEach(marker => map.removeLayer(marker));
   poiMarkers = [];
+  mapStopMarkers = [];
   const validPOIs = [];
   (Array.isArray(pois) ? pois : []).forEach((poi, poiIndex) => {
     const lat = Number(poi.lat);
@@ -42,11 +45,30 @@ function initializeMap(pois = [], mapSettings = {}) {
     poiMarkers.push(marker);
   });
 
-  if (validPOIs.length > 1) {
-    const markerBounds = L.latLngBounds(validPOIs);
+  const validMapStops = [];
+  (Array.isArray(mapStops) ? mapStops : []).forEach(stop => {
+    const lat = Number(stop.lat);
+    const lng = Number(stop.lng);
+    const hasCoordinates = stop.lat !== null && stop.lat !== '' &&
+      stop.lng !== null && stop.lng !== '' &&
+      Number.isFinite(lat) && Number.isFinite(lng) &&
+      lat >= -90 && lat <= 90 && lng >= -180 && lng <= 180;
+    if (!hasCoordinates) return;
+
+    validMapStops.push([lat, lng]);
+    const marker = L.circleMarker([lat, lng], {
+      radius: 7, color: '#ffffff', weight: 2, fillColor: '#64748b', fillOpacity: 1
+    }).addTo(map);
+    marker.bindTooltip(escapeHTML(stop.name || 'Tappa senza scheda'));
+    mapStopMarkers.push(marker);
+  });
+
+  const allMapPoints = validPOIs.concat(validMapStops);
+  if (allMapPoints.length > 1) {
+    const markerBounds = L.latLngBounds(allMapPoints);
     map.fitBounds(markerBounds, { padding: [30, 30], maxZoom: 16 });
-  } else if (validPOIs.length === 1) {
-    map.setView(validPOIs[0], 15);
+  } else if (allMapPoints.length === 1) {
+    map.setView(allMapPoints[0], 15);
   } else {
     map.setView(center, Number.isFinite(zoom) ? zoom : 13);
   }
