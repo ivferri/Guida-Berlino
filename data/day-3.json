@@ -2,7 +2,7 @@
   "id": 3,
   "date": "04 gennaio",
   "title": "Futurium e City West",
-  "subtitle": "Futurium, Arminiusmarkthalle, Moabit e passeggiata nella City West fino a Savignyplatz",
+  "subtitle": "Mattina al Futurium e pranzo all’Arminiusmarkthalle; pomeriggio dedicato ai POI della City West",
   "coverImage": "",
   "map": {
     "centerLat": 52.514,
@@ -28,7 +28,7 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "morning"
+      "period": "afternoon"
     },
     {
       "id": "waldorf-astoria",
@@ -48,7 +48,7 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "morning"
+      "period": "afternoon"
     },
     {
       "id": "theater-des-westens",
@@ -68,7 +68,7 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "morning"
+      "period": "afternoon"
     },
     {
       "id": "delphi-film-palast",
@@ -88,7 +88,7 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "morning"
+      "period": "afternoon"
     },
     {
       "id": "savignyplatz",
@@ -108,7 +108,7 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "morning"
+      "period": "afternoon"
     },
     {
       "id": "kurfuerstendamm",
