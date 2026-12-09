@@ -160,6 +160,7 @@ function renderPOIs() {
 function openPOI(index) {
   currentPOI = currentPOIs[index];
   if (!currentPOI) return;
+  const poiAtOpen = currentPOI;
   stopPOIAudio();
   document.getElementById('dayPage').hidden = true;
   document.getElementById('poiPage').hidden = false;
@@ -169,7 +170,24 @@ function openPOI(index) {
   const descriptionText = typeof description === 'string'
     ? description : (description && description.text) || '';
   setOptionalText('poiCategory', currentPOI.category);
-  setOptionalText('poiDescription', descriptionText || currentPOI.shortDescription);
+  const fallbackDescription = descriptionText || currentPOI.shortDescription || '';
+  if (currentPOI.textFile) {
+    setOptionalText('poiDescription', 'Caricamento testo…');
+    fetch(currentPOI.textFile)
+      .then(response => {
+        if (!response.ok) throw new Error('Testo POI non trovato');
+        return response.text();
+      })
+      .then(text => {
+        if (currentPOI !== poiAtOpen) return;
+        setOptionalText('poiDescription', text || fallbackDescription);
+      })
+      .catch(() => {
+        if (currentPOI === poiAtOpen) setOptionalText('poiDescription', fallbackDescription);
+      });
+  } else {
+    setOptionalText('poiDescription', fallbackDescription);
+  }
   setOptionalText('poiVisitDuration', currentPOI.visitDuration);
   setOptionalText('poiCuriosities', currentPOI.curiosities, true);
   setOptionalText('poiChildrenCuriosity', currentPOI.childrenCuriosity, true);
@@ -180,7 +198,6 @@ function openPOI(index) {
   const audioFile = getPOIAudioFile(currentPOI);
   document.getElementById('playRecordingButton').hidden = !(typeof audioFile === 'string' && audioFile.trim());
   const audioText = currentPOI.audioText || (description && description.audioText) || descriptionText;
-  document.getElementById('playTextButton').hidden = !(typeof audioText === 'string' && audioText.trim());
   document.getElementById('audioStatus').textContent = 'Audioguida pronta';
   window.scrollTo(0, 0);
 }
@@ -234,7 +251,7 @@ async function downloadDayOffline() {
 
   addResource(currentDay.dataFile);
   (currentDayData && Array.isArray(currentDayData.introductions) ? currentDayData.introductions : []).forEach(item => addResource(item && (item.audio || item.audioFile)));
-  currentPOIs.forEach(poi => addResource(getPOIAudioFile(poi)));
+  currentPOIs.forEach(poi => { addResource(getPOIAudioFile(poi)); addResource(poi.textFile); });
 
   button.disabled = true;
   button.textContent = 'Download in corso…';
