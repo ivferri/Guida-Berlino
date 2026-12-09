@@ -371,26 +371,6 @@
       "period": "afternoon"
     },
     {
-      "id": "palazzo-warschauer-bruecke",
-      "name": "Palazzo a Warschauer Brücke – Marchlewskistraße 111",
-      "category": "Edificio",
-      "area": "Friedrichshain",
-      "shortDescription": "",
-      "lat": 52.50835,
-      "lng": 13.4503,
-      "description": "",
-      "audioText": "",
-      "audio": "",
-      "audioLanguage": "it-IT",
-      "audioSpeed": 1,
-      "curiosities": "",
-      "childrenCuriosity": "",
-      "childrenText": "",
-      "visitDuration": "",
-      "notes": "",
-      "period": "afternoon"
-    },
-    {
       "id": "oberbaumbruecke",
       "name": "Oberbaumbrücke",
       "category": "Ponte storico",
