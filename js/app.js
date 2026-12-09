@@ -136,13 +136,19 @@ function renderPOIs() {
     return;
   }
   let previousArea = '';
+  let previousPeriod = '';
   container.innerHTML = currentPOIs.map((poi, index) => {
     const area = typeof poi.area === 'string' ? poi.area.trim() : '';
-    const heading = area && area !== previousArea
+    const period = poi.period === 'afternoon' ? 'Pomeriggio' : 'Mattina';
+    const periodHeading = period !== previousPeriod
+      ? '<h2 class="poi-period-heading">' + period + '</h2>'
+      : '';
+    const areaHeading = area && area !== previousArea
       ? '<h3 class="poi-area-heading">' + escapeHTML(area) + '</h3>'
       : '';
+    previousPeriod = period;
     previousArea = area;
-    return heading +
+    return periodHeading + areaHeading +
       '<article class="day-card poi-card">' +
         '<span class="day-card-title">' + escapeHTML(poi.name || 'Luogo') + '</span>' +
         '<span class="day-card-description">' + escapeHTML(poi.category || '') + '</span>' +
