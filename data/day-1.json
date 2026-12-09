@@ -27,7 +27,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "morning"
     },
     {
       "id": "friedrichstrasse-unter-den-linden",
@@ -46,7 +47,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "morning"
     },
     {
       "id": "gendarmenmarkt",
@@ -65,7 +67,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "morning"
     },
     {
       "id": "house-of-democracy-friedrichstrasse",
@@ -84,7 +87,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "morning"
     },
     {
       "id": "bebelplatz",
@@ -103,7 +107,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "morning"
     },
     {
       "id": "berlin-state-opera",
@@ -122,7 +127,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "morning"
     },
     {
       "id": "kroneprinzenpalais",
@@ -141,7 +147,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "morning"
     },
     {
       "id": "zeughaus",
@@ -160,7 +167,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "morning"
     },
     {
       "id": "neue-wache",
@@ -179,7 +187,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "morning"
     },
     {
       "id": "berliner-dom",
@@ -198,7 +207,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "morning"
     },
     {
       "id": "schlossplatz",
@@ -217,7 +227,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "morning"
     },
     {
       "id": "burgstrasse-28",
@@ -236,7 +247,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "morning"
     },
     {
       "id": "hackesche-hoefe",
@@ -255,7 +267,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "morning"
     },
     {
       "id": "haus-schwarzenberg",
@@ -274,7 +287,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "morning"
     },
     {
       "id": "boxhagener-platz",
@@ -293,7 +307,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "afternoon"
     },
     {
       "id": "kino-intimes",
@@ -312,7 +327,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "afternoon"
     },
     {
       "id": "krossener-simon-dach",
@@ -331,7 +347,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "afternoon"
     },
     {
       "id": "raw-gelaende",
@@ -350,7 +367,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "afternoon"
     },
     {
       "id": "palazzo-warschauer-bruecke",
@@ -369,7 +387,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "afternoon"
     },
     {
       "id": "oberbaumbruecke",
@@ -388,7 +407,8 @@
       "childrenCuriosity": "",
       "childrenText": "",
       "visitDuration": "",
-      "notes": ""
+      "notes": "",
+      "period": "afternoon"
     }
   ],
   "introductions": [
