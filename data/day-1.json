@@ -28,7 +28,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "morning"
+      "period": "morning",
+      "textFile": "testi/02-gennaio/Unter den linden.txt"
     },
     {
       "id": "friedrichstrasse-unter-den-linden",
@@ -48,7 +49,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "morning"
+      "period": "morning",
+      "textFile": "testi/02-gennaio/Friedrichstrasse.txt"
     },
     {
       "id": "gendarmenmarkt",
@@ -68,7 +70,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "morning"
+      "period": "morning",
+      "textFile": "testi/02-gennaio/Gendarmenmarkt.txt"
     },
     {
       "id": "house-of-democracy-friedrichstrasse",
@@ -88,7 +91,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "morning"
+      "period": "morning",
+      "textFile": "testi/02-gennaio/House of democracy.txt"
     },
     {
       "id": "bebelplatz",
@@ -108,7 +112,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "morning"
+      "period": "morning",
+      "textFile": "testi/02-gennaio/Bebelplatz.txt"
     },
     {
       "id": "berlin-state-opera",
@@ -128,7 +133,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "morning"
+      "period": "morning",
+      "textFile": "testi/02-gennaio/Berlin state opera.txt"
     },
     {
       "id": "kroneprinzenpalais",
@@ -148,7 +154,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "morning"
+      "period": "morning",
+      "textFile": "testi/02-gennaio/Kronprinzenpalais.txt"
     },
     {
       "id": "zeughaus",
@@ -168,7 +175,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "morning"
+      "period": "morning",
+      "textFile": "testi/02-gennaio/Zeughaus.txt"
     },
     {
       "id": "neue-wache",
@@ -188,7 +196,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "morning"
+      "period": "morning",
+      "textFile": "testi/02-gennaio/Neue Wache.txt"
     },
     {
       "id": "berliner-dom",
@@ -208,7 +217,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "morning"
+      "period": "morning",
+      "textFile": "testi/02-gennaio/Berliner dom.txt"
     },
     {
       "id": "schlossplatz",
@@ -228,7 +238,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "morning"
+      "period": "morning",
+      "textFile": "testi/02-gennaio/Schlossplatz.txt"
     },
     {
       "id": "burgstrasse-28",
@@ -248,7 +259,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "morning"
+      "period": "morning",
+      "textFile": "testi/02-gennaio/Burgstrasse.txt"
     },
     {
       "id": "hackesche-hoefe",
@@ -268,7 +280,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "morning"
+      "period": "morning",
+      "textFile": "testi/02-gennaio/Hackesche hoefe.txt"
     },
     {
       "id": "haus-schwarzenberg",
@@ -288,7 +301,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "morning"
+      "period": "morning",
+      "textFile": "testi/02-gennaio/HAUS SCHWARZENBERG.txt"
     },
     {
       "id": "boxhagener-platz",
@@ -308,7 +322,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "afternoon"
+      "period": "afternoon",
+      "textFile": "testi/02-gennaio/Boxhagener platz.txt"
     },
     {
       "id": "kino-intimes",
@@ -328,7 +343,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "afternoon"
+      "period": "afternoon",
+      "textFile": "testi/02-gennaio/Kino intimes.txt"
     },
     {
       "id": "krossener-simon-dach",
@@ -348,7 +364,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "afternoon"
+      "period": "afternoon",
+      "textFile": "testi/02-gennaio/Krossener strasse.txt"
     },
     {
       "id": "raw-gelaende",
@@ -368,7 +385,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "afternoon"
+      "period": "afternoon",
+      "textFile": "testi/02-gennaio/Raw gelande.txt"
     },
     {
       "id": "oberbaumbruecke",
@@ -388,7 +406,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "afternoon"
+      "period": "afternoon",
+      "textFile": "testi/02-gennaio/Oberbaumbruecke.txt"
     }
   ],
   "introductions": [
