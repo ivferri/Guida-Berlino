@@ -104,13 +104,13 @@ function playDayIntroduction(index) {
   const introductions = currentDayData && Array.isArray(currentDayData.introductions) ? currentDayData.introductions : [];
   const item = introductions[index];
   if (!item) return;
-  if (!audio || typeof audio.readText !== 'function') {
+  if (!audio || typeof audio.playFile !== 'function') {
     const status = document.getElementById('day-introduction-status-' + index);
     if (status) status.textContent = 'Motore audio non disponibile: aggiorna la guida e riprova.';
     return;
   }
-  audio.readText(item.audioText || item.text || '', item.audioLanguage || 'it-IT',
-    Number(item.audioSpeed ?? 1), 'day-introduction-status-' + index);
+  audio.statusTargetId = 'day-introduction-status-' + index;
+  audio.playFile(item.audio || item.audioFile);
 }
 function pauseDayIntroduction() { if (window.BerlinAudio) window.BerlinAudio.pauseText(); }
 function resumeDayIntroduction() { if (window.BerlinAudio) window.BerlinAudio.resumeText(); }
