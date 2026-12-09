@@ -66,7 +66,7 @@ async function openDay(id) {
     renderPOIs();
     const treasurePanel = document.getElementById('treasureHuntPanel');
     if (treasurePanel) treasurePanel.hidden = true;
-    if (typeof initializeMap === 'function') initializeMap(currentPOIs, data.map || {});
+    if (typeof initializeMap === 'function') initializeMap(currentPOIs, data.map || {}, data.mapStops || []);
 
     window.scrollTo(0, 0);
   } catch (error) {
