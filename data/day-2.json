@@ -20,7 +20,7 @@
       "lng": 13.403059,
       "description": "",
       "audioText": "",
-      "audio": "",
+      "audio": "audio/Palasthotel.mp3",
       "audioLanguage": "it-IT",
       "audioSpeed": 1,
       "curiosities": "",
@@ -28,7 +28,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "morning"
+      "period": "morning",
+      "textFile": "testi/03-gennaio/Palasthotel.txt"
     },
     {
       "id": "marx-engels-monument",
@@ -40,7 +41,7 @@
       "lng": 13.4081,
       "description": "",
       "audioText": "",
-      "audio": "",
+      "audio": "audio/Marx Engels Forum.mp3",
       "audioLanguage": "it-IT",
       "audioSpeed": 1,
       "curiosities": "",
@@ -48,7 +49,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "morning"
+      "period": "morning",
+      "textFile": "testi/03-gennaio/Marx-Engels-Forum.txt"
     },
     {
       "id": "st-marienkirche",
@@ -60,7 +62,7 @@
       "lng": 13.4078,
       "description": "",
       "audioText": "",
-      "audio": "",
+      "audio": "audio/Marienkircke.mp3",
       "audioLanguage": "it-IT",
       "audioSpeed": 1,
       "curiosities": "",
@@ -68,7 +70,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "morning"
+      "period": "morning",
+      "textFile": "testi/03-gennaio/Marienkirche.txt"
     },
     {
       "id": "berliner-fernsehturm",
@@ -80,7 +83,7 @@
       "lng": 13.4094,
       "description": "",
       "audioText": "",
-      "audio": "",
+      "audio": "audio/Torre della televisione.mp3",
       "audioLanguage": "it-IT",
       "audioSpeed": 1,
       "curiosities": "",
@@ -88,7 +91,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "morning"
+      "period": "morning",
+      "textFile": "testi/03-gennaio/Torre della televisione.txt"
     },
     {
       "id": "weltzeituhr",
@@ -100,7 +104,7 @@
       "lng": 13.4132,
       "description": "",
       "audioText": "",
-      "audio": "",
+      "audio": "audio/Weltzeituhr.mp3",
       "audioLanguage": "it-IT",
       "audioSpeed": 1,
       "curiosities": "",
@@ -108,7 +112,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "morning"
+      "period": "morning",
+      "textFile": "testi/03-gennaio/Weltzeituhr.txt"
     },
     {
       "id": "brunnen-volkerfreundschaft",
@@ -120,7 +125,7 @@
       "lng": 13.4122,
       "description": "",
       "audioText": "",
-      "audio": "",
+      "audio": "audio/Fontana internazionale dellamicizia.mp3",
       "audioLanguage": "it-IT",
       "audioSpeed": 1,
       "curiosities": "",
@@ -128,7 +133,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "morning"
+      "period": "morning",
+      "textFile": "testi/03-gennaio/Fontana internazionale dell’amicizia.txt"
     },
     {
       "id": "centrum-warenhaus",
@@ -140,7 +146,7 @@
       "lng": 13.4132,
       "description": "",
       "audioText": "",
-      "audio": "",
+      "audio": "audio/Centrum Warehaus.mp3",
       "audioLanguage": "it-IT",
       "audioSpeed": 1,
       "curiosities": "",
@@ -148,7 +154,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "morning"
+      "period": "morning",
+      "textFile": "testi/03-gennaio/Centrum Warenhaus.txt"
     },
     {
       "id": "17-juni-1953",
@@ -160,7 +167,7 @@
       "lng": 13.4124,
       "description": "",
       "audioText": "",
-      "audio": "",
+      "audio": "audio/17 giugno 1953.mp3",
       "audioLanguage": "it-IT",
       "audioSpeed": 1,
       "curiosities": "",
@@ -168,7 +175,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "morning"
+      "period": "morning",
+      "textFile": "testi/03-gennaio/17 giugno 1953.txt"
     },
     {
       "id": "rotes-rathaus",
@@ -180,7 +188,7 @@
       "lng": 13.4083,
       "description": "",
       "audioText": "",
-      "audio": "",
+      "audio": "audio/Rotes Rathaus.mp3",
       "audioLanguage": "it-IT",
       "audioSpeed": 1,
       "curiosities": "",
@@ -188,7 +196,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "morning"
+      "period": "morning",
+      "textFile": "testi/03-gennaio/Rotes Rathaus.txt"
     },
     {
       "id": "nordbahnhof-watchtower",
@@ -200,7 +209,7 @@
       "lng": 13.3888,
       "description": "",
       "audioText": "",
-      "audio": "",
+      "audio": "audio/Torre di guardia Nordbahnhof.mp3",
       "audioLanguage": "it-IT",
       "audioSpeed": 1,
       "curiosities": "",
@@ -208,7 +217,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "afternoon"
+      "period": "afternoon",
+      "textFile": "testi/03-gennaio/Torre di guardia Nordbahnhof.txt"
     },
     {
       "id": "ernst-mundt",
@@ -220,7 +230,7 @@
       "lng": 13.3913,
       "description": "",
       "audioText": "",
-      "audio": "",
+      "audio": "audio/Victim Ernst Mundt.mp3",
       "audioLanguage": "it-IT",
       "audioSpeed": 1,
       "curiosities": "",
@@ -228,7 +238,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "afternoon"
+      "period": "afternoon",
+      "textFile": "testi/03-gennaio/Victim Ernst Mundt.txt"
     },
     {
       "id": "karl-heinz-schirmer",
@@ -240,7 +251,7 @@
       "lng": 13.394,
       "description": "",
       "audioText": "",
-      "audio": "",
+      "audio": "audio/Karl-Heinze Schirmer.mp3",
       "audioLanguage": "it-IT",
       "audioSpeed": 1,
       "curiosities": "",
@@ -248,27 +259,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "afternoon"
-    },
-    {
-      "id": "kapelle-versoehnung",
-      "name": "Kapelle der Versöhnung",
-      "category": "Memoriale e luogo della memoria",
-      "area": "Mitte – Bernauer Straße",
-      "shortDescription": "",
-      "lat": 52.53591,
-      "lng": 13.39142,
-      "description": "",
-      "audioText": "",
-      "audio": "",
-      "audioLanguage": "it-IT",
-      "audioSpeed": 1,
-      "curiosities": "",
-      "childrenCuriosity": "",
-      "childrenText": "",
-      "visitDuration": "",
-      "notes": "",
-      "period": "afternoon"
+      "period": "afternoon",
+      "textFile": "testi/03-gennaio/Karl-Heinze Schirmer.txt"
     },
     {
       "id": "tunnel-57-bernauer-97",
@@ -280,7 +272,7 @@
       "lng": 13.3917,
       "description": "",
       "audioText": "",
-      "audio": "",
+      "audio": "audio/Tunnel Bernauer Strasse 97.mp3",
       "audioLanguage": "it-IT",
       "audioSpeed": 1,
       "curiosities": "",
@@ -288,7 +280,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "afternoon"
+      "period": "afternoon",
+      "textFile": "testi/03-gennaio/Tunnel Bernauer Straße 97.txt"
     },
     {
       "id": "olga-segler",
@@ -300,7 +293,7 @@
       "lng": 13.3918,
       "description": "",
       "audioText": "",
-      "audio": "",
+      "audio": "audio/Victim Olga Segler.mp3",
       "audioLanguage": "it-IT",
       "audioSpeed": 1,
       "curiosities": "",
@@ -308,7 +301,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "afternoon"
+      "period": "afternoon",
+      "textFile": "testi/03-gennaio/Victim Olga Segler.txt"
     },
     {
       "id": "conrad-schumann",
@@ -320,7 +314,7 @@
       "lng": 13.3912,
       "description": "",
       "audioText": "",
-      "audio": "",
+      "audio": "audio/Fuga di Conrad Schumann.mp3",
       "audioLanguage": "it-IT",
       "audioSpeed": 1,
       "curiosities": "",
@@ -328,74 +322,16 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "afternoon"
-    },
-    {
-      "id": "normalita-muro",
-      "name": "Normalità con il Muro – installazione commemorativa",
-      "category": "Luogo della memoria",
-      "area": "Mitte – Bernauer Straße",
-      "shortDescription": "",
-      "lat": 52.533,
-      "lng": 13.3914,
-      "description": "",
-      "audioText": "",
-      "audio": "",
-      "audioLanguage": "it-IT",
-      "audioSpeed": 1,
-      "curiosities": "",
-      "childrenCuriosity": "",
-      "childrenText": "",
-      "visitDuration": "",
-      "notes": "",
-      "period": "afternoon"
-    },
-    {
-      "id": "ida-siekmann",
-      "name": "Ida Siekmann – luogo commemorativo",
-      "category": "Luogo della memoria",
-      "area": "Mitte – Bernauer Straße",
-      "shortDescription": "",
-      "lat": 52.5329,
-      "lng": 13.3921,
-      "description": "",
-      "audioText": "",
-      "audio": "",
-      "audioLanguage": "it-IT",
-      "audioSpeed": 1,
-      "curiosities": "",
-      "childrenCuriosity": "",
-      "childrenText": "",
-      "visitDuration": "",
-      "notes": "",
-      "period": "afternoon"
-    },
-    {
-      "id": "monumento-caduti-muro",
-      "name": "Monumento ai caduti del Muro – Gedenkstein für die Opfer der Berliner Mauer",
-      "category": "Monumento commemorativo",
-      "area": "Mitte – Bernauer Straße / Swinemünder Straße",
-      "shortDescription": "",
-      "lat": 52.5352,
-      "lng": 13.3939,
-      "description": "",
-      "audioText": "",
-      "audio": "",
-      "audioLanguage": "it-IT",
-      "audioSpeed": 1,
-      "curiosities": "",
-      "childrenCuriosity": "",
-      "childrenText": "",
-      "visitDuration": "",
-      "notes": "",
-      "period": "afternoon"
+      "period": "afternoon",
+      "textFile": "testi/03-gennaio/Fuga di Conrad Schumann.txt"
     }
   ],
   "introductions": [
     {
       "id": "day-intro",
       "title": "Alexanderplatz e il Muro – la città divisa",
-      "text": "Questa giornata ci porta nel cuore della Berlino orientale e poi lungo uno dei luoghi più importanti della memoria europea: il percorso del Muro in Bernauer Straße. Ad Alexanderplatz leggeremo i segni lasciati dalla Repubblica Democratica Tedesca: grandi edifici, monumenti, fontane e spazi pubblici progettati per rappresentare una capitale socialista moderna. Qui si intrecciano anche storie di protesta e cambiamento, come la rivolta del 17 giugno 1953. Lasciata la piazza, ci sposteremo verso il confine che per quasi trent'anni ha separato famiglie, strade e quartieri. A Bernauer Straße il Muro non sarà soltanto una linea su una mappa: incontreremo luoghi di fuga, testimonianze, installazioni e nomi di persone che persero la vita tentando di attraversarlo. Il filo conduttore sarà capire come una città possa essere divisa da una frontiera e come quella frontiera continui a essere raccontata attraverso le tracce rimaste nello spazio urbano."
+      "text": "Questa giornata ci porta nel cuore della Berlino orientale e poi lungo uno dei luoghi più importanti della memoria europea: il percorso del Muro in Bernauer Straße. Ad Alexanderplatz leggeremo i segni lasciati dalla Repubblica Democratica Tedesca: grandi edifici, monumenti, fontane e spazi pubblici progettati per rappresentare una capitale socialista moderna. Qui si intrecciano anche storie di protesta e cambiamento, come la rivolta del 17 giugno 1953. Lasciata la piazza, ci sposteremo verso il confine che per quasi trent'anni ha separato famiglie, strade e quartieri. A Bernauer Straße il Muro non sarà soltanto una linea su una mappa: incontreremo luoghi di fuga, testimonianze, installazioni e nomi di persone che persero la vita tentando di attraversarlo. Il filo conduttore sarà capire come una città possa essere divisa da una frontiera e come quella frontiera continui a essere raccontata attraverso le tracce rimaste nello spazio urbano.",
+      "audio": "audio/Introduzione 3 gennaio.mp3"
     }
   ],
   "lunchOptions": [],
