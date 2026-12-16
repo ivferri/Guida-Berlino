@@ -137,26 +137,6 @@
       "textFile": "testi/04-gennaio/Kurfürstendamm.txt"
     },
     {
-      "id": "marmorhaus",
-      "name": "Marmorhaus",
-      "category": "Ex cinema storico",
-      "area": "City West – Kurfürstendamm",
-      "shortDescription": "",
-      "lat": 52.50406,
-      "lng": 13.33435,
-      "description": "",
-      "audioText": "",
-      "audio": "",
-      "audioLanguage": "it-IT",
-      "audioSpeed": 1,
-      "curiosities": "",
-      "childrenCuriosity": "",
-      "childrenText": "",
-      "visitDuration": "",
-      "notes": "",
-      "period": "afternoon"
-    },
-    {
       "id": "nelson-theater-astor",
       "name": "Nelson Theater – ex Astor-Kino",
       "category": "Luogo dello spettacolo e del cinema",
