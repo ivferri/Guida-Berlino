@@ -20,7 +20,7 @@
       "lng": 13.33421,
       "description": "",
       "audioText": "",
-      "audio": "",
+      "audio": "audio/Zoo Palast.mp3",
       "audioLanguage": "it-IT",
       "audioSpeed": 1,
       "curiosities": "",
@@ -28,7 +28,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "afternoon"
+      "period": "afternoon",
+      "textFile": "testi/04-gennaio/Zoo Palast.txt"
     },
     {
       "id": "waldorf-astoria",
@@ -40,7 +41,7 @@
       "lng": 13.333033,
       "description": "",
       "audioText": "",
-      "audio": "",
+      "audio": "audio/Waldorf Astoria.mp3",
       "audioLanguage": "it-IT",
       "audioSpeed": 1,
       "curiosities": "",
@@ -48,7 +49,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "afternoon"
+      "period": "afternoon",
+      "textFile": "testi/04-gennaio/Waldorf Astoria.txt"
     },
     {
       "id": "theater-des-westens",
@@ -60,7 +62,7 @@
       "lng": 13.32898,
       "description": "",
       "audioText": "",
-      "audio": "",
+      "audio": "audio/Theater des Westens.mp3",
       "audioLanguage": "it-IT",
       "audioSpeed": 1,
       "curiosities": "",
@@ -68,7 +70,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "afternoon"
+      "period": "afternoon",
+      "textFile": "testi/04-gennaio/Theater des Westens.txt"
     },
     {
       "id": "delphi-film-palast",
@@ -80,7 +83,7 @@
       "lng": 13.32851,
       "description": "",
       "audioText": "",
-      "audio": "",
+      "audio": "audio/Delphi Film Palast.mp3",
       "audioLanguage": "it-IT",
       "audioSpeed": 1,
       "curiosities": "",
@@ -88,7 +91,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "afternoon"
+      "period": "afternoon",
+      "textFile": "testi/04-gennaio/Delphi Film Palast.txt"
     },
     {
       "id": "savignyplatz",
@@ -100,7 +104,7 @@
       "lng": 13.32239,
       "description": "",
       "audioText": "",
-      "audio": "",
+      "audio": "audio/Savignyplatz.mp3",
       "audioLanguage": "it-IT",
       "audioSpeed": 1,
       "curiosities": "",
@@ -108,7 +112,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "afternoon"
+      "period": "afternoon",
+      "textFile": "testi/04-gennaio/Savignyplatz.txt"
     },
     {
       "id": "kurfuerstendamm",
@@ -120,7 +125,7 @@
       "lng": 13.3315,
       "description": "",
       "audioText": "",
-      "audio": "",
+      "audio": "audio/Kurfürstendamm.mp3",
       "audioLanguage": "it-IT",
       "audioSpeed": 1,
       "curiosities": "",
@@ -128,7 +133,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "afternoon"
+      "period": "afternoon",
+      "textFile": "testi/04-gennaio/Kurfürstendamm.txt"
     },
     {
       "id": "marmorhaus",
@@ -160,7 +166,7 @@
       "lng": 13.3289,
       "description": "",
       "audioText": "",
-      "audio": "",
+      "audio": "audio/Nelson Theatre - Ex Astor Kino.mp3",
       "audioLanguage": "it-IT",
       "audioSpeed": 1,
       "curiosities": "",
@@ -168,7 +174,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "afternoon"
+      "period": "afternoon",
+      "textFile": "testi/04-gennaio/Nelson Theatre - Ex Astor Kino.txt"
     },
     {
       "id": "kgb-meeting-point",
@@ -180,7 +187,7 @@
       "lng": 13.328554,
       "description": "",
       "audioText": "",
-      "audio": "",
+      "audio": "audio/KGB Meeting Point.mp3",
       "audioLanguage": "it-IT",
       "audioSpeed": 1,
       "curiosities": "",
@@ -188,7 +195,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "afternoon"
+      "period": "afternoon",
+      "textFile": "testi/04-gennaio/KGB Meeting Point.txt"
     },
     {
       "id": "kranzler-eck",
@@ -200,7 +208,7 @@
       "lng": 13.32996,
       "description": "",
       "audioText": "",
-      "audio": "",
+      "audio": "audio/Kranzler Eck.mp3",
       "audioLanguage": "it-IT",
       "audioSpeed": 1,
       "curiosities": "",
@@ -208,7 +216,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "afternoon"
+      "period": "afternoon",
+      "textFile": "testi/04-gennaio/Kranzler Eck.txt"
     },
     {
       "id": "europa-center",
@@ -220,7 +229,7 @@
       "lng": 13.3369,
       "description": "",
       "audioText": "",
-      "audio": "",
+      "audio": "audio/Europa Center.mp3",
       "audioLanguage": "it-IT",
       "audioSpeed": 1,
       "curiosities": "",
@@ -228,7 +237,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "afternoon"
+      "period": "afternoon",
+      "textFile": "testi/04-gennaio/Europa-Center.txt"
     },
     {
       "id": "breitscheidplatz",
@@ -240,7 +250,7 @@
       "lng": 13.33524,
       "description": "",
       "audioText": "",
-      "audio": "",
+      "audio": "audio/Breitscheidplatz.mp3",
       "audioLanguage": "it-IT",
       "audioSpeed": 1,
       "curiosities": "",
@@ -248,7 +258,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "afternoon"
+      "period": "afternoon",
+      "textFile": "testi/04-gennaio/Breitscheidplatz.txt"
     },
     {
       "id": "bikini-berlin",
@@ -260,7 +271,7 @@
       "lng": 13.33604,
       "description": "",
       "audioText": "",
-      "audio": "",
+      "audio": "audio/Bikini Berlin.mp3",
       "audioLanguage": "it-IT",
       "audioSpeed": 1,
       "curiosities": "",
@@ -268,7 +279,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "afternoon"
+      "period": "afternoon",
+      "textFile": "testi/04-gennaio/Bikini Berlin.txt"
     },
     {
       "id": "kaiser-wilhelm-gedaechtniskirche",
@@ -280,7 +292,7 @@
       "lng": 13.33462,
       "description": "",
       "audioText": "",
-      "audio": "",
+      "audio": "audio/Gedächtniskirche.mp3",
       "audioLanguage": "it-IT",
       "audioSpeed": 1,
       "curiosities": "",
@@ -288,7 +300,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "afternoon"
+      "period": "afternoon",
+      "textFile": "testi/04-gennaio/Gedächtniskirche.txt"
     },
     {
       "id": "madonna-stalingrado",
@@ -300,7 +313,7 @@
       "lng": 13.33462,
       "description": "",
       "audioText": "",
-      "audio": "",
+      "audio": "audio/Madonna di Stalingrado.mp3",
       "audioLanguage": "it-IT",
       "audioSpeed": 1,
       "curiosities": "",
@@ -308,7 +321,8 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "afternoon"
+      "period": "afternoon",
+      "textFile": "testi/04-gennaio/Madonna di Stalingrado.txt"
     },
     {
       "id": "kadewe",
@@ -320,7 +334,7 @@
       "lng": 13.34095,
       "description": "",
       "audioText": "",
-      "audio": "",
+      "audio": "audio/KaDeWe.mp3",
       "audioLanguage": "it-IT",
       "audioSpeed": 1,
       "curiosities": "",
@@ -328,14 +342,16 @@
       "childrenText": "",
       "visitDuration": "",
       "notes": "",
-      "period": "afternoon"
+      "period": "afternoon",
+      "textFile": "testi/04-gennaio/KaDeWe.txt"
     }
   ],
   "introductions": [
     {
       "id": "city-west-intro",
       "title": "Pomeriggio – City West e la storia del Kurfürstendamm",
-      "text": "Il pomeriggio è dedicato alla City West, la parte occidentale di Berlino che durante la divisione della città diventò il centro commerciale, culturale e mondano di Berlino Ovest. La passeggiata ci farà attraversare luoghi legati a epoche diverse. Negli anni Venti il Kurfürstendamm era uno dei simboli della metropoli moderna: cinema, teatri, cabaret, caffè e artisti internazionali contribuivano a fare di Berlino una capitale cosmopolita e all'avanguardia. Il nazismo, le persecuzioni e la guerra spezzarono quella stagione. Nel dopoguerra, mentre il centro storico si trovava a Est, questa zona divenne la vetrina dell'Occidente: grandi magazzini, architetture moderne, cinema e luoghi di consumo mostravano un modello di vita alternativo a quello della DDR. Oggi, dopo la riunificazione, la City West conserva quell'identità ma convive con nuovi centri urbani. Tra Savignyplatz, il Ku'damm e Breitscheidplatz seguiremo questa trasformazione, osservando come ogni epoca abbia lasciato un segno."
+      "text": "Il pomeriggio di oggi è dedicato alla City West, la parte occidentale di Berlino che durante la divisione della città diventò il centro commerciale, culturale e mondano di Berlino Ovest. La passeggiata ci farà attraversare luoghi legati a epoche diverse. Negli anni Venti il Kurfürstendamm era uno dei simboli della metropoli moderna: cinema, teatri, cabaret, caffè e artisti internazionali contribuivano a fare di Berlino una capitale cosmopolita e all'avanguardia. Oggi, dopo la riunificazione, la City West conserva quell'identità ma convive con nuovi centri urbani. Tra Savignyplatz, il Ku'damm e Breitscheidplatz seguiremo questa trasformazione, osservando come ogni epoca abbia lasciato un segno.",
+      "audio": "audio/Introduzione 4 gennaio.mp3"
     }
   ],
   "lunchOptions": [],
