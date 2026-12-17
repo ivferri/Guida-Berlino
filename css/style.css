@@ -133,3 +133,30 @@ footer { text-align: center; padding: 25px; color: var(--muted); font-size: 13px
 .lunch-memo h3 { margin-top: 0; }
 .lunch-memo p, .lunch-memo li { color: var(--muted); font-size: 14px; line-height: 1.5; }
 .lunch-memo ul { margin-bottom: 0; padding-left: 22px; }
+
+
+/* Documenti di viaggio: collegamento alla cartella privata Google Drive */
+.travel-documents {
+  margin: 24px 0 10px;
+  padding: 18px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  box-shadow: 0 3px 12px #0000000b;
+}
+.travel-documents h2 { margin-top: 0; }
+.travel-documents p { color: var(--muted); font-size: 14px; }
+.drive-folder-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin: 7px 0;
+  padding: 12px 16px;
+  border-radius: 9px;
+  background: var(--teal);
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none;
+}
+.drive-folder-link:hover { filter: brightness(1.08); }
+.documents-note { margin-bottom: 0; font-size: 13px !important; }
