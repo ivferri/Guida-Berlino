@@ -424,5 +424,68 @@
       "audio": "audio/Introduzione pomeriggio.mp3"
     }
   ],
-  "lunchOptions": []
+  "lunchOptions": [
+    {
+      "id": "sabor-a-mi",
+      "name": "Sabor a Mi",
+      "address": "Grünberger Straße 83, 10245 Berlin",
+      "lat": 52.51115,
+      "lng": 13.46141,
+      "website": "https://saboramiberlin.com/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gr%C3%BCnberger%20Stra%C3%9Fe%2083%2C%2010245%20Berlin",
+      "cuisine": "Messicana"
+    },
+    {
+      "id": "volkskammer",
+      "name": "Volkskammer",
+      "address": "Straße der Pariser Kommune 18b, 10243 Berlin",
+      "lat": 52.5112,
+      "lng": 13.4382,
+      "website": "https://www.volkskammer.de/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Stra%C3%9Fe%20der%20Pariser%20Kommune%2018b%2C%2010243%20Berlin",
+      "cuisine": "Cucina tedesca della DDR"
+    },
+    {
+      "id": "kurhaus-korsakow",
+      "name": "Kurhaus Korsakow",
+      "address": "Grünberger Straße 81, 10245 Berlin",
+      "lat": 52.51123,
+      "lng": 13.46089,
+      "website": "https://www.kurhaus-korsakow.de/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gr%C3%BCnberger%20Stra%C3%9Fe%2081%2C%2010245%20Berlin",
+      "cuisine": "Tedesca / berlinese"
+    }
+  ],
+  "mapStops": [
+    {
+      "id": "sabor-a-mi",
+      "name": "Sabor a Mi",
+      "lat": 52.51115,
+      "lng": 13.46141,
+      "type": "lunch",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gr%C3%BCnberger%20Stra%C3%9Fe%2083%2C%2010245%20Berlin",
+      "website": "https://saboramiberlin.com/",
+      "address": "Grünberger Straße 83, 10245 Berlin"
+    },
+    {
+      "id": "volkskammer",
+      "name": "Volkskammer",
+      "lat": 52.5112,
+      "lng": 13.4382,
+      "type": "lunch",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Stra%C3%9Fe%20der%20Pariser%20Kommune%2018b%2C%2010243%20Berlin",
+      "website": "https://www.volkskammer.de/",
+      "address": "Straße der Pariser Kommune 18b, 10243 Berlin"
+    },
+    {
+      "id": "kurhaus-korsakow",
+      "name": "Kurhaus Korsakow",
+      "lat": 52.51123,
+      "lng": 13.46089,
+      "type": "lunch",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gr%C3%BCnberger%20Stra%C3%9Fe%2081%2C%2010245%20Berlin",
+      "website": "https://www.kurhaus-korsakow.de/",
+      "address": "Grünberger Straße 81, 10245 Berlin"
+    }
+  ]
 }
