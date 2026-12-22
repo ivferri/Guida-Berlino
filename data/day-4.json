@@ -298,7 +298,32 @@
       "audio": "audio/Introduzione 5 gennaio pomeriggio.mp3"
     }
   ],
-  "lunchOptions": [],
+  "lunchOptions": [
+    {
+      "name": "Rivan Restaurant",
+      "cuisine": "Kreuzberg · Levantino, mezze, griglia e piatti di riso. Pranzo feriale speciale segnalato a €12,90 a persona (da riconfermare); menu à la carte sensibilmente più caro. Stima per 3: €45–60 con bevande, se il menu pranzo è disponibile. Ristorante con servizio al tavolo. Leitungswasser: non verificata.",
+      "address": "Kottbusser Straße 1, 10999 Berlin, Germany",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rivan+Restaurant%2C+Kottbusser+Stra%C3%9Fe+1%2C+10999+Berlin"
+    },
+    {
+      "name": "Hana's Craft by the hummusapiens",
+      "cuisine": "Kreuzberg · Libanese, hummus, mezze, pollo, verdure e piatti da condividere. Prezzi menu online: mezze mix €18,50; versione per 2 €33,50. Stima per 3: €45–60 con bevande. Informale, raccolto; segnalato pagamento in contanti. Leitungswasser: non verificata.",
+      "address": "Reichenberger Straße 27, 10999 Berlin, Germany",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hana%27s+Craft%2C+Reichenberger+Stra%C3%9Fe+27%2C+10999+Berlin"
+    },
+    {
+      "name": "Taste of Samarkand",
+      "cuisine": "Kreuzberg · Cucina uzbeka: plov, manti e samsa. Prezzi rilevati: plov €15, manti €14, samsa €6; piatto Samarkand €18. Due piatti Samarkand + insalata circa €42 prima delle bevande; stima per 3 €48–58. Piatti sostanziosi e condivisibili. Martedì 12:00–22:00. Leitungswasser: non verificata.",
+      "address": "Oranienstraße 187, 10999 Berlin, Germany",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Taste+of+Samarkand%2C+Oranienstra%C3%9Fe+187%2C+10999+Berlin"
+    },
+    {
+      "name": "Weinblatt",
+      "cuisine": "Graefekiez · Cucina mediterranea/turca, meze, hummus, falafel, manti e köfte. Antipasti da €11,90–13,80; piatto Weinblatt €13,80; manti €14,50. Due piatti da condividere circa €25,70; stima per 3 €40–50 con bevande. Locale piccolo; pagamento in contanti segnalato. Leitungswasser: non verificata.",
+      "address": "Dieffenbachstraße 59, 10967 Berlin, Germany",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Weinblatt%2C+Dieffenbachstra%C3%9Fe+59%2C+10967+Berlin"
+    }
+  ],
   "mapStops": [
     {
       "id": "maybachufer",
