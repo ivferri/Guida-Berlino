@@ -167,3 +167,12 @@ footer { text-align: center; padding: 25px; color: var(--muted); font-size: 13px
 .accommodation-card { margin-top: 18px; }
 .accommodation-card h3 { margin-top: 0; }
 .accommodation-link { margin-top: 4px; }
+
+/* Indirizzi per il pranzo e relativi collegamenti */
+.lunch-memo ul { list-style: none; padding: 0; }
+.lunch-option { padding: 12px 0; border-top: 1px solid var(--border); }
+.lunch-option:first-child { border-top: 0; }
+.lunch-option strong { color: var(--navy); font-size: 16px; }
+.lunch-option a { display: inline-block; margin-top: 5px; color: var(--teal); font-weight: 600; }
+.lunch-cuisine { color: var(--muted); font-size: 13px; }
+.map-legend-lunch { width: 11px; height: 11px; border-radius: 50%; background: var(--gold); border: 2px solid #fff; box-shadow: 0 0 0 1px var(--gold); }
