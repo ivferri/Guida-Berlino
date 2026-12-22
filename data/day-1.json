@@ -334,7 +334,66 @@
       "audio": "audio/Introduzione 2 gennaio.mp3"
     }
   ],
-  "lunchOptions": [],
+  "lunchOptions": [
+    {
+      "name": "Arminiusmarkthalle",
+      "cuisine": "Mercato coperto · sabato 08:00–22:00 (orari dei singoli stand variabili)",
+      "address": "Arminiusstraße 2–4, 10551 Berlin, Germany",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Arminiusmarkthalle%2C+Arminiusstra%C3%9Fe+2-4%2C+10551+Berlin",
+      "website": "https://www.die-zunft.com/arminiusmarkthalle/",
+      "websiteLabel": "Sito ufficiale e mappa degli stand",
+      "vendors": [
+        {
+          "name": "Drei Damen vom Grill – Hallenimbiss",
+          "description": "Classico banco berlinese: currywurst, schnitzel, boulette e piatti sostanziosi. Sabato 09:00–16:00."
+        },
+        {
+          "name": "Hanoi One",
+          "description": "Cucina vietnamita: pho, noodles e piatti di riso, con antipasti e involtini. Sabato 09:00–22:00 secondo le directory consultate; orario da riconfermare."
+        },
+        {
+          "name": "Der Fischladen",
+          "description": "Ristorante di pesce: fish & chips, salmone e altre preparazioni di pesce e frutti di mare. Sabato 12:00–22:00, cucina fino alle 21:00."
+        },
+        {
+          "name": "Der Hofladen",
+          "description": "Cucina tedesco-austriaca: schnitzel, Kässpätzle, gulasch e alternative vegetariane. Sabato 12:00–22:00, cucina fino alle 21:00."
+        },
+        {
+          "name": "JuJu’s Dumplings",
+          "description": "Ravioli e wonton ispirati alla cucina cinese e asiatica, con ripieni di carne, gamberi, funghi e opzioni vegetali. Sabato 12:00–21:00."
+        },
+        {
+          "name": "Käseinsel",
+          "description": "Banco specializzato in formaggi, con proposte da gastronomia e preparazioni leggere per uno spuntino/pranzo. Sabato 09:00–16:00."
+        },
+        {
+          "name": "Khaugalli",
+          "description": "Mumbai street food: vada pav, samosa, chaat, pani puri e specialità vegetariane. Sabato 12:00–21:30."
+        },
+        {
+          "name": "L’Antica Salumeria del Mercato",
+          "description": "Salumi, carne e specialità da salumeria; adatta soprattutto a uno spuntino o a un acquisto gastronomico. Sabato 08:00–18:00."
+        },
+        {
+          "name": "La Flammerie",
+          "description": "Flammkuchen alsaziani, con varianti classiche, vegetariane e con formaggi o salumi. Sabato dalle 13:00; orario 13:00–20:00 riportato da piattaforma di consegna."
+        },
+        {
+          "name": "Šljiva",
+          "description": "Cucina serba e balcanica: ćevapčići, piatti di carne alla griglia, meze e specialità tradizionali. Sabato dalle 12:00 fino a chiusura."
+        }
+      ]
+    },
+    {
+      "name": "Hoan Kiem",
+      "cuisine": "Ristorante vietnamita · sabato 12:00–22:00",
+      "address": "Jonasstraße 4, 10551 Berlin, Germany",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hoan+Kiem%2C+Jonasstra%C3%9Fe+4%2C+10551+Berlin",
+      "website": "https://hoan-kiem.eatbu.com/?lang=en",
+      "websiteLabel": "Sito e menu del ristorante"
+    }
+  ],
   "mapStops": [
     {
       "id": "futurium",
