@@ -121,10 +121,26 @@ function renderLunchMemo() {
   const list = document.getElementById("lunchOptions");
   if (!section || !list) return;
   const options = currentDayData && Array.isArray(currentDayData.lunchOptions)
-    ? currentDayData.lunchOptions.filter(item => typeof item === "string" && item.trim())
+    ? currentDayData.lunchOptions.filter(item =>
+        (typeof item === "string" && item.trim()) ||
+        (item && typeof item === "object" && item.name)
+      )
     : [];
   list.innerHTML = options.length
-    ? options.map(item => "<li>" + escapeHTML(item) + "</li>").join("")
+    ? options.map(item => {
+        if (typeof item === "string") return "<li>" + escapeHTML(item) + "</li>";
+        const mapsLink = item.mapsUrl
+          ? '<a href="' + escapeHTML(item.mapsUrl) + '" target="_blank" rel="noopener noreferrer">Apri indirizzo in Google Maps</a>'
+          : escapeHTML(item.address || "");
+        const websiteLink = item.website
+          ? '<a href="' + escapeHTML(item.website) + '" target="_blank" rel="noopener noreferrer">Sito web del ristorante</a>'
+          : "";
+        return '<li class="lunch-option"><strong>' + escapeHTML(item.name) + '</strong>' +
+          (item.cuisine ? '<span class="lunch-cuisine"> · ' + escapeHTML(item.cuisine) + '</span>' : '') +
+          (item.address ? '<div>' + mapsLink + '</div>' : '') +
+          (websiteLink ? '<div>' + websiteLink + '</div>' : '') +
+          '</li>';
+      }).join("")
     : "<li>Nessun posto aggiunto per ora.</li>";
   section.hidden = false;
 }
