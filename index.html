@@ -24,12 +24,25 @@
         <a class="drive-folder-link" href="https://drive.google.com/drive/folders/1STKe5b5iaT3ryiBUw2jc5ghfyuB8e_7G?usp=drive_link" target="_blank" rel="noopener noreferrer">
           <span aria-hidden="true">📁</span> Apri la cartella su Google Drive <span aria-hidden="true">↗</span>
         </a>
+        <button type="button" class="secondary-button accommodation-open-button" onclick="openAccommodationPage()">🏠 Informazioni sull'alloggio</button>
         <p class="documents-note">Promemoria: conserva anche le copie cartacee dei documenti e dei biglietti importanti, come backup offline.</p>
       </section>
             <h2>I tuoi itinerari</h2>
       <p>Seleziona la giornata che vuoi esplorare.</p>
       <div id="days" aria-live="polite"></div>
 
+    </section>
+    <section id="accommodationPage" hidden>
+      <button type="button" class="secondary-button" onclick="closeAccommodationPage()">← Torna alla home</button>
+      <h2>Il nostro alloggio a Berlino</h2>
+      <p>Qui trovi la pagina della struttura con le informazioni relative al soggiorno e all'accesso per gli ospiti.</p>
+      <section class="travel-documents accommodation-card">
+        <h3>Pagina della struttura</h3>
+        <a class="drive-folder-link accommodation-link" href="https://gast.staywell24.de/gast/ivan-w5tpr7v7i" target="_blank" rel="noopener noreferrer">
+          <span aria-hidden="true">🏠</span> Apri la pagina dell'alloggio <span aria-hidden="true">↗</span>
+        </a>
+        <p class="documents-note">Il collegamento apre il portale esterno della struttura. Potrebbe essere necessaria una connessione internet.</p>
+      </section>
     </section>
     <section id="dayPage" hidden>
       <button type="button" class="secondary-button" onclick="showHome()">← Tutti gli itinerari</button>
@@ -115,7 +128,7 @@
   </main>
   <footer>BERLIN · La tua guida personale</footer>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-  <script src="js/app.js?v=23"></script>
+  <script src="js/app.js?v=24"></script>
   <script src="js/treasure-hunt.js"></script>
   <script src="js/map.js?v=20"></script>
   <script src="js/audio.js?v=18"></script>
