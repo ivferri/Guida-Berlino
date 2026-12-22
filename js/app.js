@@ -135,8 +135,16 @@ function renderLunchMemo() {
         const websiteLink = item.website
           ? '<a href="' + escapeHTML(item.website) + '" target="_blank" rel="noopener noreferrer">' + escapeHTML(item.websiteLabel || 'Sito web del ristorante') + '</a>'
           : "";
+        const vendorList = Array.isArray(item.vendors) && item.vendors.length
+          ? '<ul class="lunch-vendors">' + item.vendors.map(vendor =>
+              '<li><strong>' + escapeHTML(vendor.name || '') + '</strong>' +
+              (vendor.description ? '<span>' + escapeHTML(vendor.description) + '</span>' : '') +
+              '</li>'
+            ).join('') + '</ul>'
+          : '';
         return '<li class="lunch-option"><strong>' + escapeHTML(item.name) + '</strong>' +
           (item.cuisine ? '<span class="lunch-cuisine"> · ' + escapeHTML(item.cuisine) + '</span>' : '') +
+          (vendorList ? '<div class="lunch-vendor-intro">Esercenti presenti:</div>' + vendorList : '') +
           (item.address ? '<div>' + mapsLink + '</div>' : '') +
           (websiteLink ? '<div>' + websiteLink + '</div>' : '') +
           '</li>';
