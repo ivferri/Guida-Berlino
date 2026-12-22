@@ -302,6 +302,22 @@ async function downloadDayOffline() {
   }
 }
 
+function openAccommodationPage() {
+  stopGPS();
+  stopPOIAudio();
+  document.getElementById('home').hidden = true;
+  document.getElementById('dayPage').hidden = true;
+  document.getElementById('poiPage').hidden = true;
+  document.getElementById('accommodationPage').hidden = false;
+  window.scrollTo(0, 0);
+}
+
+function closeAccommodationPage() {
+  document.getElementById('accommodationPage').hidden = true;
+  document.getElementById('home').hidden = false;
+  window.scrollTo(0, 0);
+}
+
 function showHome() {
   stopGPS();
   stopPOIAudio();
