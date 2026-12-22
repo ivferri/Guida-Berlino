@@ -408,6 +408,27 @@
       "notes": "",
       "period": "afternoon",
       "textFile": "testi/02-gennaio/Oberbaumbruecke.txt"
+    },
+    {
+      "id": "frankfurter-tor-karl-marx-allee",
+      "name": "Frankfurter Tor e Karl-Marx-Allee",
+      "category": "Architettura e urbanistica · Berlino Est",
+      "area": "Friedrichshain",
+      "shortDescription": "",
+      "lat": 52.51581,
+      "lng": 13.45403,
+      "description": "",
+      "audioText": "",
+      "audio": "audio/Frankfurter Tor e Karl Marx Allee.mp3",
+      "audioLanguage": "it-IT",
+      "audioSpeed": 1,
+      "curiosities": "",
+      "childrenCuriosity": "",
+      "childrenText": "",
+      "visitDuration": "",
+      "notes": "",
+      "period": "afternoon",
+      "textFile": "testi/02-gennaio/Frankfurter Tor e Karl Marx Allee.txt"
     }
   ],
   "introductions": [
