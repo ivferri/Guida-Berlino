@@ -160,3 +160,10 @@ footer { text-align: center; padding: 25px; color: var(--muted); font-size: 13px
 }
 .drive-folder-link:hover { filter: brightness(1.08); }
 .documents-note { margin-bottom: 0; font-size: 13px !important; }
+
+
+/* Pagina dedicata alle informazioni dell'alloggio */
+.accommodation-open-button { margin-top: 10px !important; }
+.accommodation-card { margin-top: 18px; }
+.accommodation-card h3 { margin-top: 0; }
+.accommodation-link { margin-top: 4px; }
