@@ -176,3 +176,11 @@ footer { text-align: center; padding: 25px; color: var(--muted); font-size: 13px
 .lunch-option a { display: inline-block; margin-top: 5px; color: var(--teal); font-weight: 600; }
 .lunch-cuisine { color: var(--muted); font-size: 13px; }
 .map-legend-lunch { width: 11px; height: 11px; border-radius: 50%; background: var(--gold); border: 2px solid #fff; box-shadow: 0 0 0 1px var(--gold); }
+
+
+/* Elenco degli esercenti del mercatino nella sezione pranzo */
+.lunch-vendor-intro { margin-top: 9px; font-size: 13px; font-weight: 700; color: var(--navy); }
+.lunch-memo ul.lunch-vendors { list-style: disc; padding-left: 22px; margin: 7px 0 2px; }
+.lunch-vendors li { padding: 5px 0; color: var(--text); font-size: 13px; }
+.lunch-vendors li strong { display: block; font-size: 13px; }
+.lunch-vendors li span { display: block; margin-top: 2px; color: var(--muted); line-height: 1.4; }
