@@ -6,8 +6,8 @@
     {
       "id": 1,
       "date": "02 gennaio",
-      "title": "Mitte e Friedrichshain",
-      "subtitle": "Centro storico e passeggiata esplorativa a Friedrichshain",
+      "title": "Futurium e City West",
+      "subtitle": "Mattina al Futurium e pranzo all’Arminiusmarkthalle; pomeriggio dedicato ai POI della City West",
       "description": "",
       "coverImage": "",
       "dataFile": "data/day-1.json",
@@ -26,8 +26,8 @@
     {
       "id": 3,
       "date": "04 gennaio",
-      "title": "Futurium e City West",
-      "subtitle": "Futurium, Arminiusmarkthalle, Moabit e passeggiata nella City West fino a Savignyplatz",
+      "title": "Mitte e Friedrichshain",
+      "subtitle": "Centro storico e passeggiata esplorativa a Friedrichshain",
       "description": "",
       "coverImage": "",
       "dataFile": "data/day-3.json",
