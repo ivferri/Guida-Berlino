@@ -382,7 +382,53 @@
       "website": "https://www.berlinerweihnachtszeit.de/",
       "websiteLabel": "Sito ufficiale del mercatino",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rathausstra%C3%9Fe+15%2C+10178+Berlin",
-      "cuisine": "Pranzo informale tra le bancarelle · ultimo giorno 3 gennaio 2027, aperto 11:00–20:00; posti a sedere e acqua del rubinetto non garantiti"
+      "cuisine": "Pranzo informale tra le bancarelle · ultimo giorno 3 gennaio 2027. Posti a sedere e acqua del rubinetto non garantiti.",
+      "vendors": [
+        {
+          "name": "LOOK-Catering – Bratenhütte",
+          "description": "Stand dedicato agli arrosti. Tipo di carne, contorni e prezzi non verificati."
+        },
+        {
+          "name": "Walter & Marhold GbR – Raclette",
+          "description": "Raclette su baguette, patate o Spätzle; sono segnalate anche Kässpätzle e fonduta. Prezzi e porzioni non verificati."
+        },
+        {
+          "name": "Wollenschläger, Ronald – specialità da pentola e padella",
+          "description": "Preparazioni calde da pentola e padella; menu specifico e prezzi non reperiti."
+        },
+        {
+          "name": "Titkova, Kristina – cucina russa",
+          "description": "Cucina russa; non è disponibile un menu verificato dello stand."
+        },
+        {
+          "name": "Julio Zavaleta Escobedo – specialità peruviane",
+          "description": "Specialità peruviane; piatti specifici, porzioni e prezzi non verificati."
+        },
+        {
+          "name": "Nia Mondo – Scampipfanne e Reibekuchen",
+          "description": "Padellata di gamberi, Surf ’n’ Turf e frittelle di patate. Prezzi e dimensioni delle porzioni non verificati."
+        },
+        {
+          "name": "Der Thüringer – Thüringer Grill",
+          "description": "Griglia specializzata nella tradizione della Turingia; l'assortimento preciso del banco va verificato sul posto."
+        },
+        {
+          "name": "LOOK – Bauern Grill",
+          "description": "Griglia rustica; menu specifico e prezzi non reperiti."
+        },
+        {
+          "name": "LOOK Catering Event – Jägerhütte",
+          "description": "Stand chiamato Jägerhütte; non è confermato che proponga selvaggina. Menu e prezzi non reperiti."
+        },
+        {
+          "name": "Pinkawa – Brandenburger Grill",
+          "description": "Griglia con specialità brandeburghesi; piatti specifici e prezzi non reperiti."
+        },
+        {
+          "name": "Wollenschläger – Grillhaus",
+          "description": "Stand di carne alla griglia; tipologie di carne, menu e prezzi non reperiti."
+        }
+      ]
     }
   ],
   "mapStops": [
