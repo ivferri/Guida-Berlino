@@ -29,7 +29,7 @@
       "visitDuration": "",
       "notes": "",
       "period": "morning",
-      "textFile": "testi/02-gennaio/Unter den linden.txt"
+      "textFile": "testi/04-gennaio/Unter den linden.txt"
     },
     {
       "id": "friedrichstrasse-unter-den-linden",
@@ -50,7 +50,7 @@
       "visitDuration": "",
       "notes": "",
       "period": "morning",
-      "textFile": "testi/02-gennaio/Friedrichstrasse.txt"
+      "textFile": "testi/04-gennaio/Friedrichstrasse.txt"
     },
     {
       "id": "gendarmenmarkt",
@@ -71,7 +71,7 @@
       "visitDuration": "",
       "notes": "",
       "period": "morning",
-      "textFile": "testi/02-gennaio/Gendarmenmarkt.txt"
+      "textFile": "testi/04-gennaio/Gendarmenmarkt.txt"
     },
     {
       "id": "house-of-democracy-friedrichstrasse",
@@ -92,7 +92,7 @@
       "visitDuration": "",
       "notes": "",
       "period": "morning",
-      "textFile": "testi/02-gennaio/House of democracy.txt"
+      "textFile": "testi/04-gennaio/House of democracy.txt"
     },
     {
       "id": "bebelplatz",
@@ -113,7 +113,7 @@
       "visitDuration": "",
       "notes": "",
       "period": "morning",
-      "textFile": "testi/02-gennaio/Bebelplatz.txt"
+      "textFile": "testi/04-gennaio/Bebelplatz.txt"
     },
     {
       "id": "berlin-state-opera",
@@ -134,7 +134,7 @@
       "visitDuration": "",
       "notes": "",
       "period": "morning",
-      "textFile": "testi/02-gennaio/Berlin state opera.txt"
+      "textFile": "testi/04-gennaio/Berlin state opera.txt"
     },
     {
       "id": "kroneprinzenpalais",
@@ -155,7 +155,7 @@
       "visitDuration": "",
       "notes": "",
       "period": "morning",
-      "textFile": "testi/02-gennaio/Kronprinzenpalais.txt"
+      "textFile": "testi/04-gennaio/Kronprinzenpalais.txt"
     },
     {
       "id": "zeughaus",
@@ -176,7 +176,7 @@
       "visitDuration": "",
       "notes": "",
       "period": "morning",
-      "textFile": "testi/02-gennaio/Zeughaus.txt"
+      "textFile": "testi/04-gennaio/Zeughaus.txt"
     },
     {
       "id": "neue-wache",
@@ -197,7 +197,7 @@
       "visitDuration": "",
       "notes": "",
       "period": "morning",
-      "textFile": "testi/02-gennaio/Neue Wache.txt"
+      "textFile": "testi/04-gennaio/Neue Wache.txt"
     },
     {
       "id": "berliner-dom",
@@ -218,7 +218,7 @@
       "visitDuration": "",
       "notes": "",
       "period": "morning",
-      "textFile": "testi/02-gennaio/Berliner dom.txt"
+      "textFile": "testi/04-gennaio/Berliner dom.txt"
     },
     {
       "id": "schlossplatz",
@@ -239,7 +239,7 @@
       "visitDuration": "",
       "notes": "",
       "period": "morning",
-      "textFile": "testi/02-gennaio/Schlossplatz.txt"
+      "textFile": "testi/04-gennaio/Schlossplatz.txt"
     },
     {
       "id": "burgstrasse-28",
@@ -260,7 +260,7 @@
       "visitDuration": "",
       "notes": "",
       "period": "morning",
-      "textFile": "testi/02-gennaio/Burgstrasse.txt"
+      "textFile": "testi/04-gennaio/Burgstrasse.txt"
     },
     {
       "id": "hackesche-hoefe",
@@ -281,7 +281,7 @@
       "visitDuration": "",
       "notes": "",
       "period": "morning",
-      "textFile": "testi/02-gennaio/Hackesche hoefe.txt"
+      "textFile": "testi/04-gennaio/Hackesche hoefe.txt"
     },
     {
       "id": "haus-schwarzenberg",
@@ -302,7 +302,7 @@
       "visitDuration": "",
       "notes": "",
       "period": "morning",
-      "textFile": "testi/02-gennaio/HAUS SCHWARZENBERG.txt"
+      "textFile": "testi/04-gennaio/HAUS SCHWARZENBERG.txt"
     },
     {
       "id": "boxhagener-platz",
@@ -323,7 +323,7 @@
       "visitDuration": "",
       "notes": "",
       "period": "afternoon",
-      "textFile": "testi/02-gennaio/Boxhagener platz.txt"
+      "textFile": "testi/04-gennaio/Boxhagener platz.txt"
     },
     {
       "id": "kino-intimes",
@@ -344,7 +344,7 @@
       "visitDuration": "",
       "notes": "",
       "period": "afternoon",
-      "textFile": "testi/02-gennaio/Kino intimes.txt"
+      "textFile": "testi/04-gennaio/Kino intimes.txt"
     },
     {
       "id": "krossener-simon-dach",
@@ -365,7 +365,7 @@
       "visitDuration": "",
       "notes": "",
       "period": "afternoon",
-      "textFile": "testi/02-gennaio/Krossener strasse.txt"
+      "textFile": "testi/04-gennaio/Krossener strasse.txt"
     },
     {
       "id": "raw-gelaende",
@@ -386,7 +386,7 @@
       "visitDuration": "",
       "notes": "",
       "period": "afternoon",
-      "textFile": "testi/02-gennaio/Raw gelande.txt"
+      "textFile": "testi/04-gennaio/Raw gelande.txt"
     },
     {
       "id": "oberbaumbruecke",
@@ -407,7 +407,7 @@
       "visitDuration": "",
       "notes": "",
       "period": "afternoon",
-      "textFile": "testi/02-gennaio/Oberbaumbruecke.txt"
+      "textFile": "testi/04-gennaio/Oberbaumbruecke.txt"
     },
     {
       "id": "frankfurter-tor-karl-marx-allee",
@@ -428,7 +428,7 @@
       "visitDuration": "",
       "notes": "",
       "period": "afternoon",
-      "textFile": "testi/02-gennaio/Frankfurter Tor e Karl Marx Allee.txt"
+      "textFile": "testi/04-gennaio/Frankfurter Tor e Karl Marx Allee.txt"
     }
   ],
   "introductions": [

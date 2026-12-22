@@ -29,7 +29,7 @@
       "visitDuration": "",
       "notes": "",
       "period": "afternoon",
-      "textFile": "testi/04-gennaio/Zoo Palast.txt"
+      "textFile": "testi/02-gennaio/Zoo Palast.txt"
     },
     {
       "id": "waldorf-astoria",
@@ -50,7 +50,7 @@
       "visitDuration": "",
       "notes": "",
       "period": "afternoon",
-      "textFile": "testi/04-gennaio/Waldorf Astoria.txt"
+      "textFile": "testi/02-gennaio/Waldorf Astoria.txt"
     },
     {
       "id": "theater-des-westens",
@@ -71,7 +71,7 @@
       "visitDuration": "",
       "notes": "",
       "period": "afternoon",
-      "textFile": "testi/04-gennaio/Theater des Westens.txt"
+      "textFile": "testi/02-gennaio/Theater des Westens.txt"
     },
     {
       "id": "delphi-film-palast",
@@ -92,7 +92,7 @@
       "visitDuration": "",
       "notes": "",
       "period": "afternoon",
-      "textFile": "testi/04-gennaio/Delphi Film Palast.txt"
+      "textFile": "testi/02-gennaio/Delphi Film Palast.txt"
     },
     {
       "id": "savignyplatz",
@@ -113,7 +113,7 @@
       "visitDuration": "",
       "notes": "",
       "period": "afternoon",
-      "textFile": "testi/04-gennaio/Savignyplatz.txt"
+      "textFile": "testi/02-gennaio/Savignyplatz.txt"
     },
     {
       "id": "kurfuerstendamm",
@@ -134,7 +134,7 @@
       "visitDuration": "",
       "notes": "",
       "period": "afternoon",
-      "textFile": "testi/04-gennaio/Kurfürstendamm.txt"
+      "textFile": "testi/02-gennaio/Kurfürstendamm.txt"
     },
     {
       "id": "nelson-theater-astor",
@@ -155,7 +155,7 @@
       "visitDuration": "",
       "notes": "",
       "period": "afternoon",
-      "textFile": "testi/04-gennaio/Nelson Theatre - Ex Astor Kino.txt"
+      "textFile": "testi/02-gennaio/Nelson Theatre - Ex Astor Kino.txt"
     },
     {
       "id": "kgb-meeting-point",
@@ -176,7 +176,7 @@
       "visitDuration": "",
       "notes": "",
       "period": "afternoon",
-      "textFile": "testi/04-gennaio/KGB Meeting Point.txt"
+      "textFile": "testi/02-gennaio/KGB Meeting Point.txt"
     },
     {
       "id": "kranzler-eck",
@@ -197,7 +197,7 @@
       "visitDuration": "",
       "notes": "",
       "period": "afternoon",
-      "textFile": "testi/04-gennaio/Kranzler Eck.txt"
+      "textFile": "testi/02-gennaio/Kranzler Eck.txt"
     },
     {
       "id": "europa-center",
@@ -218,7 +218,7 @@
       "visitDuration": "",
       "notes": "",
       "period": "afternoon",
-      "textFile": "testi/04-gennaio/Europa-Center.txt"
+      "textFile": "testi/02-gennaio/Europa-Center.txt"
     },
     {
       "id": "breitscheidplatz",
@@ -239,7 +239,7 @@
       "visitDuration": "",
       "notes": "",
       "period": "afternoon",
-      "textFile": "testi/04-gennaio/Breitscheidplatz.txt"
+      "textFile": "testi/02-gennaio/Breitscheidplatz.txt"
     },
     {
       "id": "bikini-berlin",
@@ -260,7 +260,7 @@
       "visitDuration": "",
       "notes": "",
       "period": "afternoon",
-      "textFile": "testi/04-gennaio/Bikini Berlin.txt"
+      "textFile": "testi/02-gennaio/Bikini Berlin.txt"
     },
     {
       "id": "kaiser-wilhelm-gedaechtniskirche",
@@ -281,7 +281,7 @@
       "visitDuration": "",
       "notes": "",
       "period": "afternoon",
-      "textFile": "testi/04-gennaio/Gedächtniskirche.txt"
+      "textFile": "testi/02-gennaio/Gedächtniskirche.txt"
     },
     {
       "id": "madonna-stalingrado",
@@ -302,7 +302,7 @@
       "visitDuration": "",
       "notes": "",
       "period": "afternoon",
-      "textFile": "testi/04-gennaio/Madonna di Stalingrado.txt"
+      "textFile": "testi/02-gennaio/Madonna di Stalingrado.txt"
     },
     {
       "id": "kadewe",
@@ -323,7 +323,7 @@
       "visitDuration": "",
       "notes": "",
       "period": "afternoon",
-      "textFile": "testi/04-gennaio/KaDeWe.txt"
+      "textFile": "testi/02-gennaio/KaDeWe.txt"
     }
   ],
   "introductions": [
@@ -331,7 +331,7 @@
       "id": "city-west-intro",
       "title": "Pomeriggio – City West e la storia del Kurfürstendamm",
       "text": "Il pomeriggio di oggi è dedicato alla City West, la parte occidentale di Berlino che durante la divisione della città diventò il centro commerciale, culturale e mondano di Berlino Ovest. La passeggiata ci farà attraversare luoghi legati a epoche diverse. Negli anni Venti il Kurfürstendamm era uno dei simboli della metropoli moderna: cinema, teatri, cabaret, caffè e artisti internazionali contribuivano a fare di Berlino una capitale cosmopolita e all'avanguardia. Oggi, dopo la riunificazione, la City West conserva quell'identità ma convive con nuovi centri urbani. Tra Savignyplatz, il Ku'damm e Breitscheidplatz seguiremo questa trasformazione, osservando come ogni epoca abbia lasciato un segno.",
-      "audio": "audio/Introduzione 4 gennaio.mp3"
+      "audio": "audio/Introduzione 2 gennaio.mp3"
     }
   ],
   "lunchOptions": [],
