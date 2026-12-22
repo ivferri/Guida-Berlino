@@ -334,7 +334,57 @@
       "audio": "audio/Introduzione 3 gennaio.mp3"
     }
   ],
-  "lunchOptions": [],
+  "lunchOptions": [
+    {
+      "id": "schlogls-altberliner",
+      "name": "Schlögl's Altberliner Gaststätte",
+      "address": "Karl-Liebknecht-Straße 9, 10178 Berlin, Germany",
+      "lat": 52.5197,
+      "lng": 13.4076,
+      "website": "https://berliner-essen.de/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Karl-Liebknecht-Stra%C3%9Fe+9%2C+10178+Berlin",
+      "cuisine": "Cucina berlinese · Berliner Mix e piatti misti per 2, adatti da condividere"
+    },
+    {
+      "id": "kin-za",
+      "name": "Kin Za Georgian Restaurant",
+      "address": "Linienstraße 93, 10115 Berlin, Germany",
+      "lat": 52.5295,
+      "lng": 13.3986,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Linienstra%C3%9Fe+93%2C+10115+Berlin",
+      "cuisine": "Georgiana · khachapuri, khinkali e piatti da condividere; lungo il trasferimento con i mezzi"
+    },
+    {
+      "id": "aroy",
+      "name": "Aroy Restaurant",
+      "address": "Elisabeth-Schwarzhaupt-Platz 5, 10115 Berlin, Germany",
+      "lat": 52.5315,
+      "lng": 13.3878,
+      "website": "https://aroy-restaurant.de/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Elisabeth-Schwarzhaupt-Platz+5%2C+10115+Berlin",
+      "cuisine": "Asiatica / thai · curry, wok, noodles e piatti di riso"
+    },
+    {
+      "id": "schnitzelwerke",
+      "name": "Schnitzelwerke",
+      "address": "Vera-Brittain-Ufer, 10178 Berlin, Germany",
+      "lat": 52.5193,
+      "lng": 13.4024,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Schnitzelwerke%2C+Vera-Brittain-Ufer%2C+Berlin",
+      "cuisine": "Tedesca · specialità di schnitzel, anche vegetariane"
+    },
+    {
+      "id": "rotes-rathaus-market",
+      "name": "Mercatino Berliner Weihnachtszeit – Rotes Rathaus",
+      "address": "Rathausstraße 15, 10178 Berlin, Germany",
+      "lat": 52.5186,
+      "lng": 13.4083,
+      "website": "https://www.berlinerweihnachtszeit.de/",
+      "websiteLabel": "Sito ufficiale del mercatino",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rathausstra%C3%9Fe+15%2C+10178+Berlin",
+      "cuisine": "Pranzo informale tra le bancarelle · ultimo giorno 3 gennaio 2027, aperto 11:00–20:00; posti a sedere e acqua del rubinetto non garantiti"
+    }
+  ],
   "mapStops": [
     {
       "id": "ddr-museum",
@@ -347,6 +397,46 @@
       "name": "Mauerpark · tappa senza scheda",
       "lat": 52.5436,
       "lng": 13.4024
+    },
+    {
+      "id": "schlogls-altberliner",
+      "name": "Schlögl's Altberliner Gaststätte",
+      "lat": 52.5197,
+      "lng": 13.4076,
+      "type": "lunch",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Karl-Liebknecht-Stra%C3%9Fe+9%2C+10178+Berlin",
+      "website": "https://berliner-essen.de/",
+      "address": "Karl-Liebknecht-Straße 9, 10178 Berlin, Germany"
+    },
+    {
+      "id": "kin-za",
+      "name": "Kin Za Georgian Restaurant",
+      "lat": 52.5295,
+      "lng": 13.3986,
+      "type": "lunch",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Linienstra%C3%9Fe+93%2C+10115+Berlin",
+      "website": "",
+      "address": "Linienstraße 93, 10115 Berlin, Germany"
+    },
+    {
+      "id": "aroy",
+      "name": "Aroy Restaurant",
+      "lat": 52.5315,
+      "lng": 13.3878,
+      "type": "lunch",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Elisabeth-Schwarzhaupt-Platz+5%2C+10115+Berlin",
+      "website": "https://aroy-restaurant.de/",
+      "address": "Elisabeth-Schwarzhaupt-Platz 5, 10115 Berlin, Germany"
+    },
+    {
+      "id": "schnitzelwerke",
+      "name": "Schnitzelwerke",
+      "lat": 52.5193,
+      "lng": 13.4024,
+      "type": "lunch",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Schnitzelwerke%2C+Vera-Brittain-Ufer%2C+Berlin",
+      "website": "",
+      "address": "Vera-Brittain-Ufer, 10178 Berlin, Germany"
     }
   ]
 }
