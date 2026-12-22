@@ -133,7 +133,7 @@ function renderLunchMemo() {
           ? '<a href="' + escapeHTML(item.mapsUrl) + '" target="_blank" rel="noopener noreferrer">Apri indirizzo in Google Maps</a>'
           : escapeHTML(item.address || "");
         const websiteLink = item.website
-          ? '<a href="' + escapeHTML(item.website) + '" target="_blank" rel="noopener noreferrer">Sito web del ristorante</a>'
+          ? '<a href="' + escapeHTML(item.website) + '" target="_blank" rel="noopener noreferrer">' + escapeHTML(item.websiteLabel || 'Sito web del ristorante') + '</a>'
           : "";
         return '<li class="lunch-option"><strong>' + escapeHTML(item.name) + '</strong>' +
           (item.cuisine ? '<span class="lunch-cuisine"> · ' + escapeHTML(item.cuisine) + '</span>' : '') +
