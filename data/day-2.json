@@ -429,6 +429,61 @@
           "description": "Stand di carne alla griglia; tipologie di carne, menu e prezzi non reperiti."
         }
       ]
+    },
+    {
+      "id": "rotes-rathaus-vendor-1",
+      "name": "Mercatino · LOOK-Catering – Bratenhütte",
+      "cuisine": "Stand dedicato agli arrosti. Tipo di carne, contorni e prezzi non verificati."
+    },
+    {
+      "id": "rotes-rathaus-vendor-2",
+      "name": "Mercatino · Walter & Marhold GbR – Raclette",
+      "cuisine": "Raclette su baguette, patate o Spätzle; sono segnalate anche Kässpätzle e fonduta. Prezzi e porzioni non verificati."
+    },
+    {
+      "id": "rotes-rathaus-vendor-3",
+      "name": "Mercatino · Wollenschläger, Ronald – specialità da pentola e padella",
+      "cuisine": "Preparazioni calde da pentola e padella; menu specifico e prezzi non reperiti."
+    },
+    {
+      "id": "rotes-rathaus-vendor-4",
+      "name": "Mercatino · Titkova, Kristina – cucina russa",
+      "cuisine": "Cucina russa; non è disponibile un menu verificato dello stand."
+    },
+    {
+      "id": "rotes-rathaus-vendor-5",
+      "name": "Mercatino · Julio Zavaleta Escobedo – specialità peruviane",
+      "cuisine": "Specialità peruviane; piatti specifici, porzioni e prezzi non verificati."
+    },
+    {
+      "id": "rotes-rathaus-vendor-6",
+      "name": "Mercatino · Nia Mondo – Scampipfanne e Reibekuchen",
+      "cuisine": "Padellata di gamberi, Surf ’n’ Turf e frittelle di patate. Prezzi e dimensioni delle porzioni non verificati."
+    },
+    {
+      "id": "rotes-rathaus-vendor-7",
+      "name": "Mercatino · Der Thüringer – Thüringer Grill",
+      "cuisine": "Griglia specializzata nella tradizione della Turingia; l'assortimento preciso del banco va verificato sul posto."
+    },
+    {
+      "id": "rotes-rathaus-vendor-8",
+      "name": "Mercatino · LOOK – Bauern Grill",
+      "cuisine": "Griglia rustica; menu specifico e prezzi non reperiti."
+    },
+    {
+      "id": "rotes-rathaus-vendor-9",
+      "name": "Mercatino · LOOK Catering Event – Jägerhütte",
+      "cuisine": "Stand chiamato Jägerhütte; non è confermato che proponga selvaggina. Menu e prezzi non reperiti."
+    },
+    {
+      "id": "rotes-rathaus-vendor-10",
+      "name": "Mercatino · Pinkawa – Brandenburger Grill",
+      "cuisine": "Griglia con specialità brandeburghesi; piatti specifici e prezzi non reperiti."
+    },
+    {
+      "id": "rotes-rathaus-vendor-11",
+      "name": "Mercatino · Wollenschläger – Grillhaus",
+      "cuisine": "Stand di carne alla griglia; tipologie di carne, menu e prezzi non reperiti."
     }
   ],
   "mapStops": [
