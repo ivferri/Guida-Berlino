@@ -300,28 +300,76 @@
   ],
   "lunchOptions": [
     {
-      "name": "Rivan Restaurant",
-      "cuisine": "Kreuzberg · Levantino, mezze, griglia e piatti di riso. Pranzo feriale speciale segnalato a €12,90 a persona (da riconfermare); menu à la carte sensibilmente più caro. Stima per 3: €45–60 con bevande, se il menu pranzo è disponibile. Ristorante con servizio al tavolo. Leitungswasser: non verificata.",
-      "address": "Kottbusser Straße 1, 10999 Berlin, Germany",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rivan+Restaurant%2C+Kottbusser+Stra%C3%9Fe+1%2C+10999+Berlin"
+      "name": "Lezzet Dünyası",
+      "cuisine": "Kreuzberg · Cucina anatolica casalinga: stufati, melanzane ripiene, pollo, legumi, manti e zuppe. Menu online circa €11,90–16,90; stima per 3 €43–50. Piatti cotti e scelta vegetariana; adatto ai bambini. Ristorante informale con posti a sedere. Martedì 7:00–23:00 indicato. Leitungswasser non verificata.",
+      "address": "Kottbusser Damm 22, 10967 Berlin, Germany",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lezzet%20D%C3%BCnyas%C4%B1%2C%20Kottbusser%20Damm%2022%2C%2010967%20Berlin%2C%20Germany"
     },
     {
-      "name": "Hana's Craft by the hummusapiens",
-      "cuisine": "Kreuzberg · Libanese, hummus, mezze, pollo, verdure e piatti da condividere. Prezzi menu online: mezze mix €18,50; versione per 2 €33,50. Stima per 3: €45–60 con bevande. Informale, raccolto; segnalato pagamento in contanti. Leitungswasser: non verificata.",
-      "address": "Reichenberger Straße 27, 10999 Berlin, Germany",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hana%27s+Craft%2C+Reichenberger+Stra%C3%9Fe+27%2C+10999+Berlin"
-    },
-    {
-      "name": "Taste of Samarkand",
-      "cuisine": "Kreuzberg · Cucina uzbeka: plov, manti e samsa. Prezzi rilevati: plov €15, manti €14, samsa €6; piatto Samarkand €18. Due piatti Samarkand + insalata circa €42 prima delle bevande; stima per 3 €48–58. Piatti sostanziosi e condivisibili. Martedì 12:00–22:00. Leitungswasser: non verificata.",
-      "address": "Oranienstraße 187, 10999 Berlin, Germany",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Taste+of+Samarkand%2C+Oranienstra%C3%9Fe+187%2C+10999+Berlin"
+      "name": "Uzun Masa",
+      "cuisine": "Neukölln · Meyhane turca, meze freddi e caldi, börek, menemen e piatti da condividere. Selezione meze per 3–4 indicata a circa €30; con focaccia/piatto caldo stima €40–50. Verificare che la selezione completa sia disponibile a pranzo. Martedì 8:00–22:00 indicato. Leitungswasser non verificata.",
+      "address": "Sanderstraße 1, 12047 Berlin, Germany",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Uzun%20Masa%2C%20Sanderstra%C3%9Fe%201%2C%2012047%20Berlin%2C%20Germany"
     },
     {
       "name": "Weinblatt",
-      "cuisine": "Graefekiez · Cucina mediterranea/turca, meze, hummus, falafel, manti e köfte. Antipasti da €11,90–13,80; piatto Weinblatt €13,80; manti €14,50. Due piatti da condividere circa €25,70; stima per 3 €40–50 con bevande. Locale piccolo; pagamento in contanti segnalato. Leitungswasser: non verificata.",
+      "cuisine": "Graefekiez · Cucina mediterranea/turca, meze, hummus, falafel, manti e köfte. Piatti misti €11,90–13,80; manti €14,50; köfte €18,90. Due piatti misti circa €25,70; stima per 3 €32–40 prima delle bevande. Locale piccolo, contanti segnalati. Martedì 10:30–22:00 indicato. Leitungswasser non verificata.",
       "address": "Dieffenbachstraße 59, 10967 Berlin, Germany",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Weinblatt%2C+Dieffenbachstra%C3%9Fe+59%2C+10967+Berlin"
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Weinblatt%2C%20Dieffenbachstra%C3%9Fe%2059%2C%2010967%20Berlin%2C%20Germany"
+    },
+    {
+      "name": "Taste of Samarkand",
+      "cuisine": "Kreuzberg · Cucina uzbeka: plov, manti, samsa e insalate. Plov €15, manti €14, samsa €6; piatto Samarkand €18 con assaggio di più specialità. Combinazione condivisa per 3 stimata €38–44. Martedì 12:00–22:00. Leitungswasser non verificata.",
+      "address": "Oranienstraße 187, 10999 Berlin, Germany",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Taste%20of%20Samarkand%2C%20Oranienstra%C3%9Fe%20187%2C%2010999%20Berlin%2C%20Germany"
+    },
+    {
+      "name": "Stari Most",
+      "cuisine": "Kreuzberg · Cucina balcanica: ćevapčići, pljeskavica, börek e manti. Pljeskavica €11, börek €6, manti €9; menu ćevapčići €16,85–19,90 con contorni e bevanda. Stima per 3 €35–42. Locale piccolo e informale, meno adatto a un pranzo lungo. Martedì 7:00–21:00 indicato. Leitungswasser non verificata.",
+      "address": "Reichenberger Straße 175, 10999 Berlin, Germany",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Stari%20Most%2C%20Reichenberger%20Stra%C3%9Fe%20175%2C%2010999%20Berlin%2C%20Germany"
+    },
+    {
+      "name": "Rivan Restaurant",
+      "cuisine": "Kreuzberg · Levantino, mezze, griglia, mandi e piatti di riso. Menu pranzo feriale segnalato a €12,90 a persona, da riconfermare; à la carte più caro. Piatti misti condivisibili; stima per 3 €45–60 se vale il menu pranzo. Servizio al tavolo. Leitungswasser non verificata.",
+      "address": "Kottbusser Straße 1, 10999 Berlin, Germany",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rivan%20Restaurant%2C%20Kottbusser%20Stra%C3%9Fe%201%2C%2010999%20Berlin%2C%20Germany"
+    },
+    {
+      "name": "Mihmandar Restaurant",
+      "cuisine": "Kreuzberg · Ristorante turco tradizionale, griglia a carbone, köfte, kebab, pollo e manti. Principali circa €18–22; stima per 3 €45–60 con due piatti e un'aggiunta. Sala e terrazza. Possibili differenze tra prezzi online e in sala. Martedì 10:00–23:00 indicato. Leitungswasser non verificata.",
+      "address": "Kottbusser Damm 31, 10967 Berlin, Germany",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mihmandar%20Restaurant%2C%20Kottbusser%20Damm%2031%2C%2010967%20Berlin%2C%20Germany"
+    },
+    {
+      "name": "Ribisel's Kantine",
+      "cuisine": "Zona Potsdamer Platz · Mensa moderna con cucina tedesca e piatti del giorno. Curry barbabietola €9,90; roulade manzo €14,20; zuppa cipolle €6,90. Stima per 3 €35–50. Si mangia seduti, ma ambiente e servizio da mensa/pausa pranzo. Martedì 10:45–16:00. Leitungswasser non verificata.",
+      "address": "Stresemannstraße 128–130, 10963 Berlin, Germany",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ribisel's%20Kantine%2C%20Stresemannstra%C3%9Fe%20128%E2%80%93130%2C%2010963%20Berlin%2C%20Germany"
+    },
+    {
+      "name": "Hana's Craft by the hummusapiens",
+      "cuisine": "Kreuzberg · Libanese, hummus, mezze, pollo e verdure. Mezze mix €18,50; versione per 2 €33,50; hummus circa €10–13,80. Stima per 3 €42–47. Locale piccolo; contanti segnalati. Martedì 11:30–22:00. Leitungswasser non verificata.",
+      "address": "Reichenberger Straße 27, 10999 Berlin, Germany",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hana's%20Craft%20by%20the%20hummusapiens%2C%20Reichenberger%20Stra%C3%9Fe%2027%2C%2010999%20Berlin%2C%20Germany"
+    },
+    {
+      "name": "Hayatna Est. 2019",
+      "cuisine": "Kreuzberg · Libanese/mediorientale: manakish, falafel, halloumi, makali e piatti vegetariani. Falafel/makali plate circa €12,60; principali €12,60–14,70. Stima per 3 €38–45. Piccolo e informale, anche da asporto; verificare comodità dei posti a sedere. Martedì 9:00–20:00 indicato. Leitungswasser non verificata.",
+      "address": "Kottbusser Damm 20, 10967 Berlin, Germany",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hayatna%20Est.%202019%2C%20Kottbusser%20Damm%2020%2C%2010967%20Berlin%2C%20Germany"
+    },
+    {
+      "name": "Basmah",
+      "cuisine": "Kreuzberg · Cucina sudanese/africana: falafel, halloumi, pollo, köfte e verdure fritte. Piatti €8,50–11,50, spesso con insalata e salse; stima per 3 €30–35. Locale piccolo, tavoli limitati e servizio rapido. Verificare allergeni, in particolare arachidi nelle salse. Martedì 11:30–1:00 indicato. Leitungswasser non verificata.",
+      "address": "Reichenberger Straße 26, 10999 Berlin, Germany",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Basmah%2C%20Reichenberger%20Stra%C3%9Fe%2026%2C%2010999%20Berlin%2C%20Germany"
+    },
+    {
+      "name": "Nara Restaurant",
+      "cuisine": "Neukölln · Palestinese/levantino: shawarma alla brace, musakhan, falafel e halloumi. Musakhan €10,80; falafel/halloumi plate €12; shawarma pollo €14,40–16,80. Condivisione stimata per 3 €35–45. Informale con posti a sedere; deviazione dalla zona Kotti. Martedì dalle 9:00 indicato. Leitungswasser non verificata.",
+      "address": "Sonnenallee 1, 12047 Berlin, Germany",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nara%20Restaurant%2C%20Sonnenallee%201%2C%2012047%20Berlin%2C%20Germany"
     }
   ],
   "mapStops": [
