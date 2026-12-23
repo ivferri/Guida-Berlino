@@ -449,44 +449,49 @@
     {
       "id": "heimwerk",
       "name": "HeimWerk",
-      "address": "Neue Promenade 6, 10178 Berlin",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=HeimWerk%2C%20Neue%20Promenade%206%2C%20Berlin",
-      "cuisine": "Cucina tedesca"
+      "address": "Neue Promenade 6, 10178 Berlin, Germany",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=HeimWerk+Hackescher+Markt%2C+Neue+Promenade+6%2C+Berlin",
+      "cuisine": "Hackescher Markt · Cucina bavarese e sud-tedesca con specialità di schnitzel, anche di pollo, vitello, maiale e varianti vegetariane/vegane, oltre a Käsespätzle e contorni. Menu online: schnitzel da circa €8,50–12 come singola portata, contorni €5–7,50; dal lunedì al venerdì è pubblicizzata una proposta pranzo a €12,50 tra le 11:30 e le 15:00 (da verificare sul menu del giorno). Stima per 3 €40–50 con il pranzo speciale. Grande sala e terrazza, servizio al tavolo e dichiaratamente adatto alle famiglie. Lunedì 9:30–24:00. Leitungswasser: non verificata.",
+      "website": "https://www.heimwerk-restaurant.de/restaurants/berlin-hackescher-markt/"
     },
     {
       "id": "restauration-1840",
       "name": "Restauration 1840",
-      "address": "Am Zwirngraben 8–10, 10178 Berlin",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Restauration%201840%2C%20Am%20Zwirngraben%208-10%2C%20Berlin",
-      "cuisine": "Cucina tedesca / berlinese"
+      "address": "Am Zwirngraben 8–10, 10178 Berlin, Germany",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Restauration+1840%2C+Am+Zwirngraben+8-10%2C+Berlin",
+      "cuisine": "Hackescher Markt · Ristorante tedesco/berlinese tradizionale sotto gli archi della S-Bahn, con interni ampi e grande terrazza. In menu currywurst €14,90, boulette €18,90, Königsberger Klopse €19,90, schnitzel €24,90 e Schweinshaxe €27,90; piatti sostanziosi, ma il conto per 3 può salire a €50–65. Ambiente vivace e centrale, più turistico che raccolto, ma con servizio al tavolo e posti comodi per una famiglia. Lunedì 10:00–23:00. Leitungswasser: non verificata.",
+      "website": "https://www.berlin-1840.de/"
     },
     {
       "id": "prager-hopfenstube",
       "name": "Prager Hopfenstube",
-      "address": "Karl-Marx-Allee 127, 10243 Berlin",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Prager%20Hopfenstube%2C%20Karl-Marx-Allee%20127%2C%20Berlin",
-      "cuisine": "Cucina ceca / boema"
+      "address": "Karl-Marx-Allee 127, 10243 Berlin, Germany",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Prager+Hopfenstube%2C+Karl-Marx-Allee+127%2C+Berlin",
+      "cuisine": "Friedrichshain · Cucina ceca e mitteleuropea da Wirtshaus: piatti robusti, carne, patate, crauti e birre ceche. Una recensione gastronomica del 2025 riportava Würzfleisch €5,60 e Lepenice (Kassler, patate e crauti) €15,90; prezzi da considerare indicativi e da riconfermare. Stima per 3 €40–55. Atmosfera da vecchia birreria di quartiere, informale e seduta, adatta a un pranzo caldo e sostanzioso. Lunedì 11:00–24:00 indicato. Leitungswasser: non verificata."
     },
     {
       "id": "kos-house",
       "name": "Kos House",
-      "address": "Karl-Marx-Allee 129, 10243 Berlin",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kos%20House%2C%20Karl-Marx-Allee%20129%2C%20Berlin",
-      "cuisine": "Greca"
+      "address": "Karl-Marx-Allee 129, 10243 Berlin, Germany",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kos+House%2C+Karl-Marx-Allee+129%2C+Berlin",
+      "cuisine": "Friedrichshain · Taverna greca con meze, gyros, grigliate, pesce e piatti al forno. La Miktos Meses (assortimento caldo e freddo) costa €21; tzatziki €6,90; gyros €19,50–21; piatti di griglia circa €20–26. Due piatti principali o un piatto più meze possono bastare per 2 adulti e bambino; stima per 3 €50–65. Locale con atmosfera da taverna e terrazza coperta, adatto a sedersi con calma e condividere. Lunedì 12:00–24:00. Leitungswasser: non verificata.",
+      "website": "https://www.koshouse-berlin.de/"
     },
     {
       "id": "kalis-deutsche-kueche",
       "name": "Kali’s Deutsche Küche",
-      "address": "Karl-Marx-Allee 68, 10243 Berlin",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kali%27s%20Deutsche%20K%C3%BCche%2C%20Karl-Marx-Allee%2068%2C%20Berlin",
-      "cuisine": "Cucina tedesca"
+      "address": "Karl-Marx-Allee 68, 10243 Berlin, Germany",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kali%27s+Deutsche+K%C3%BCche%2C+Karl-Marx-Allee+68%2C+Berlin",
+      "cuisine": "Friedrichshain · Cucina tedesca casalinga in formato semplice, quasi da mensa/Imbiss, con piatti del giorno, gulasch, schnitzel, pollo in salsa, involtini di cavolo, boulette e currywurst. Menu online: piatti principali circa €9–13, menù con bevanda circa €10–15. Stima per 3 €30–40. Prezzi convenienti e cucina cotta, ma ambiente e servizio sono più da pausa pranzo rapida che da ristorante dove trattenersi a lungo. Lunedì indicato 8:00–18:00 (consegne fino alle 19:00). Leitungswasser: non verificata.",
+      "website": "https://www.kalis-deutsche-kueche-berlin.de/"
     },
     {
       "id": "bbq-kitchen",
       "name": "BBQ Kitchen",
-      "address": "Am Zwirngraben 5, 10178 Berlin",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=BBQ%20Kitchen%2C%20Am%20Zwirngraben%205%2C%20Berlin",
-      "cuisine": "Barbecue"
+      "address": "Am Zwirngraben 5, 10178 Berlin, Germany",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=BBQ+Kitchen%2C+Am+Zwirngraben+5%2C+Berlin",
+      "cuisine": "Hackescher Markt · Barbecue e cucina americana/tedesca: pollo allo spiedo, ribs, burger Angus, ali di pollo, currywurst e Caesar salad. Menu pubblicato: burger circa €12,90–18,85, mezzo pollo con menu circa €18,77, ribs menu €23,30, currywurst €8,45. Stima per 3 €45–60, scegliendo con attenzione; piatti di carne e contorni sono adatti anche a un bambino. Locale informale con posti a sedere, ma formula abbastanza rapida e frequentata; meno indicato se cercate un pranzo tranquillo e lungo. Lunedì 11:00–24:00. Leitungswasser: non verificata.",
+      "website": "https://www.bbq-kitchen.de/"
     }
   ],
   "mapStops": []
