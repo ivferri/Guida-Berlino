@@ -379,5 +379,22 @@
       "lat": 52.4934,
       "lng": 13.4245
     }
+  ],
+  "transportSegments": [
+    {
+      "label": "Andata mattutina",
+      "origin": "Sophienstraße 26, Berlin",
+      "destination": "Reichstag, Platz der Republik 1, 11011 Berlin"
+    },
+    {
+      "label": "Verso il pomeriggio",
+      "origin": "Potsdamer Platz, 10785 Berlin",
+      "destination": "Kottbusser Tor, 10999 Berlin"
+    },
+    {
+      "label": "Rientro serale",
+      "origin": "East Side Gallery, Mühlenstraße 3–100, 10243 Berlin",
+      "destination": "Sophienstraße 26, Berlin"
+    }
   ]
 }
