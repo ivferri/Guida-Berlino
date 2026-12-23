@@ -128,8 +128,9 @@ function renderTransportSegments() {
   container.innerHTML = segments.map((segment, index) => {
     const origin = segment.origin || '';
     const destination = segment.destination || '';
-    const vbbUrl = 'https://www.vbb.de/fahrinfo?start=yes&A=' +
-      encodeURIComponent(origin) + '&Z=' + encodeURIComponent(destination) + '&language=de_DE&';
+    const bvgWebsiteUrl = 'https://www.bvg.de/en/travel-information';
+    const bvgAppUrl = 'intent://#Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;package=de.eos.uptrade.android.fahrinfo.berlin;S.browser_fallback_url=' +
+      encodeURIComponent(bvgWebsiteUrl) + ';end';
     const mapsUrl = 'https://www.google.com/maps/dir/?api=1&origin=' +
       encodeURIComponent(origin) + '&destination=' + encodeURIComponent(destination) +
       '&travelmode=transit';
@@ -139,8 +140,8 @@ function renderTransportSegments() {
       '<div class="transport-endpoints"><div><span>DA</span><strong>' + escapeHTML(origin) +
       '</strong></div><div class="transport-arrow" aria-hidden="true">↓</div><div><span>A</span><strong>' +
       escapeHTML(destination) + '</strong></div></div>' +
-      '<div class="transport-actions"><a class="transport-primary" href="' + escapeHTML(vbbUrl) +
-      '" target="_blank" rel="noopener noreferrer">Apri in BVG / VBB ↗</a>' +
+      '<div class="transport-actions"><a class="transport-primary" href="' + escapeHTML(bvgAppUrl) +
+      '">Apri app BVG Fahrinfo ↗</a>' +
       '<a class="transport-secondary" href="' + escapeHTML(mapsUrl) +
       '" target="_blank" rel="noopener noreferrer">Google Maps ↗</a></div></article>';
   }).join('');
