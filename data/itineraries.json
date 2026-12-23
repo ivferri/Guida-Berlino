@@ -20,7 +20,7 @@
       "subtitle": "DDR Museum, Alexanderplatz, Rotes Rathaus, Marx-Engels-Forum, Memoriale del Muro e Mauerpark",
       "description": "",
       "coverImage": "",
-      "dataFile": "data/day-2.json?v=pranzi-3gen-20261223",
+      "dataFile": "data/day-2.json?v=trasporti-3gen-20261223",
       "enabled": true
     },
     {
@@ -30,7 +30,7 @@
       "subtitle": "Centro storico e passeggiata esplorativa a Friedrichshain",
       "description": "",
       "coverImage": "",
-      "dataFile": "data/day-3.json?v=pranzi-4gen-20261223",
+      "dataFile": "data/day-3.json?v=trasporti-4gen-20261223",
       "enabled": true
     },
     {
@@ -40,7 +40,7 @@
       "subtitle": "Luoghi del potere tedesco, Porta di Brandeburgo, Potsdamer Platz, Kottbusser Tor, SO36 e East Side Gallery",
       "description": "",
       "coverImage": "",
-      "dataFile": "data/day-4.json?v=pranzi-5gen-20261223",
+      "dataFile": "data/day-4.json?v=trasporti-5gen-20261223",
       "enabled": true
     }
   ]
