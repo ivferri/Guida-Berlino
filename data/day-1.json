@@ -407,5 +407,27 @@
       "lat": 52.52783,
       "lng": 13.33859
     }
+  ],
+  "transportSegments": [
+    {
+      "label": "Andata mattutina",
+      "origin": "Sophienstraße 26, Berlin",
+      "destination": "Futurium, Alexanderufer 2, 10117 Berlin"
+    },
+    {
+      "label": "Verso il pranzo",
+      "origin": "Futurium, Alexanderufer 2, 10117 Berlin",
+      "destination": "Arminiusmarkthalle, Arminiusstraße 2–4, 10551 Berlin"
+    },
+    {
+      "label": "Dal pranzo alla City West",
+      "origin": "Arminiusmarkthalle, Arminiusstraße 2–4, 10551 Berlin",
+      "destination": "Zoo Palast, Hardenbergstraße 29A, 10623 Berlin"
+    },
+    {
+      "label": "Rientro serale",
+      "origin": "KaDeWe, Tauentzienstraße 21–24, 10789 Berlin",
+      "destination": "Sophienstraße 26, Berlin"
+    }
   ]
 }
