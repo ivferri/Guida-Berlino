@@ -342,17 +342,18 @@
       "lat": 52.5197,
       "lng": 13.4076,
       "website": "https://berliner-essen.de/",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Karl-Liebknecht-Stra%C3%9Fe+9%2C+10178+Berlin",
-      "cuisine": "Cucina berlinese · Berliner Mix e piatti misti per 2, adatti da condividere"
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Schl%C3%B6gl%27s+Altberliner+Gastst%C3%A4tte%2C+Karl-Liebknecht-Stra%C3%9Fe+9%2C+Berlin",
+      "cuisine": "Mitte · Vera cucina berlinese in una piccola Gaststätte familiare, con circa 40 posti e atmosfera tradizionale. In menu schnitzel €19,50–22,50, Curry-Boulette €17,50, gulasch €19,90 e piatti tipici. Il Berliner Mix per 2 (due piccoli schnitzel, boulette, currywurst e contorni) costa €41,90: porzione da valutare seriamente per 2 adulti + bambino, ma supera quasi da sola il budget. Domenica 12:00–21:00: aperto il 3 gennaio. Servizio al tavolo e ambiente raccolto, adatto a una pausa seduti. Leitungswasser: non verificata."
     },
     {
       "id": "kin-za",
       "name": "Kin Za Georgian Restaurant",
-      "address": "Linienstraße 93, 10115 Berlin, Germany",
+      "address": "Oranienburger Straße 17, 10178 Berlin, Germany",
       "lat": 52.5295,
       "lng": 13.3986,
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Linienstra%C3%9Fe+93%2C+10115+Berlin",
-      "cuisine": "Georgiana · khachapuri, khinkali e piatti da condividere; lungo il trasferimento con i mezzi"
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kin+Za+Georgian+Restaurant%2C+Oranienburger+Stra%C3%9Fe+17%2C+Berlin",
+      "cuisine": "Mitte · Cucina georgiana: khinkali (ravioli ripieni), khachapuri e pane al formaggio, chkmeruli di pollo all'aglio, stufati e piatti da condividere. Il locale ha un'atmosfera vivace e curata, con angolo per bambini e servizio al tavolo. Il sito ufficiale indica l'indirizzo attuale in Oranienburger Straße 17: la vecchia voce di Linienstraße 93 era superata. Prezzi del menu non verificati in modo sufficientemente affidabile; stima prudenziale per 3 €45–60. Domenica indicata 10:00–22:30. Leitungswasser: non verificata.",
+      "website": "https://kinza.metro.bar/?lang=en"
     },
     {
       "id": "aroy",
@@ -361,8 +362,8 @@
       "lat": 52.5315,
       "lng": 13.3878,
       "website": "https://aroy-restaurant.de/",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Elisabeth-Schwarzhaupt-Platz+5%2C+10115+Berlin",
-      "cuisine": "Asiatica / thai · curry, wok, noodles e piatti di riso"
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Aroy+Restaurant%2C+Elisabeth-Schwarzhaupt-Platz+5%2C+Berlin",
+      "cuisine": "Mitte · Cucina thai e fusion asiatica: curry al latte di cocco, wok, noodles, riso, tofu e piatti di carne o pesce. Menu online: curry e verdure con riso da €13,90; piatti vegani €11,90–14,90; alcuni piatti di manzo €16,90–19,50. Stima per 3 €42–55, secondo le scelte. Ristorante moderno con sala e tavoli esterni, servizio al tavolo; scelta adatta anche a chi preferisce piatti cotti, ma alcune proposte sono piccanti. Domenica 12:00–23:00. Leitungswasser: non verificata."
     },
     {
       "id": "schnitzelwerke",
@@ -371,7 +372,7 @@
       "lat": 52.5193,
       "lng": 13.4024,
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Schnitzelwerke%2C+Vera-Brittain-Ufer%2C+Berlin",
-      "cuisine": "Tedesca · specialità di schnitzel, anche vegetariane"
+      "cuisine": "Mitte · Ristorante tedesco specializzato in schnitzel, con alternative vegetariane e posizione sullo Spreeufer, di fronte al Berliner Dom. È una soluzione pratica se si resta nella zona di Alexanderplatz/Museumsinsel; ambiente da ristorante informale, con posti a sedere. Menu e prezzi aggiornati non reperiti con sufficiente certezza: stima prudenziale per 3 €40–55. Domenica 11:30–22:00. Leitungswasser: non verificata."
     },
     {
       "id": "rotes-rathaus-market",
@@ -381,48 +382,48 @@
       "lng": 13.4083,
       "website": "https://www.berlinerweihnachtszeit.de/",
       "websiteLabel": "Sito ufficiale del mercatino",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rathausstra%C3%9Fe+15%2C+10178+Berlin",
-      "cuisine": "Pranzo informale tra le bancarelle · ultimo giorno 3 gennaio 2027. Posti a sedere e acqua del rubinetto non garantiti.",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Berliner+Weihnachtszeit+Rotes+Rathaus%2C+Rathausstra%C3%9Fe+15%2C+Berlin",
+      "cuisine": "Mitte · Berliner Weihnachtszeit, mercato natalizio tra il Rotes Rathaus e la Marienkirche. Domenica 3 gennaio è l'ultimo giorno: apertura 11:00–20:00. È una soluzione molto comoda per il pranzo dopo Alexanderplatz, ma resta un pranzo tra bancarelle: tavoli, posti riparati, prezzi e porzioni dipendono dal singolo stand e non sono garantiti. Gli 11 esercenti selezionati sotto coprono arrosti, raclette, cucina russa e peruviana, gamberi e Reibekuchen, griglie tedesche e specialità da pentola. Budget per 3 non quantificabile senza scegliere i piatti; Leitungswasser e servizio al tavolo non garantiti.",
       "vendors": [
         {
           "name": "LOOK-Catering – Bratenhütte",
-          "description": "Stand dedicato agli arrosti. Tipo di carne, contorni e prezzi non verificati."
+          "description": "Banco di arrosti caldi: può essere una scelta sostanziosa da pasto, ma tagli, contorni, porzioni e prezzi non risultano pubblicati."
         },
         {
           "name": "Walter & Marhold GbR – Raclette",
-          "description": "Raclette su baguette, patate o Spätzle; sono segnalate anche Kässpätzle e fonduta. Prezzi e porzioni non verificati."
+          "description": "Raclette servita su baguette, patate o Spätzle; risultano anche Kässpätzle e fonduta. È una delle proposte più adatte a un pranzo caldo, ma prezzi e dimensioni delle porzioni vanno verificati sul posto."
         },
         {
           "name": "Wollenschläger, Ronald – specialità da pentola e padella",
-          "description": "Preparazioni calde da pentola e padella; menu specifico e prezzi non reperiti."
+          "description": "Preparazioni calde da pentola e padella, potenzialmente adatte a un pasto completo; non è disponibile un menu dettagliato verificato."
         },
         {
           "name": "Titkova, Kristina – cucina russa",
-          "description": "Cucina russa; non è disponibile un menu verificato dello stand."
+          "description": "Stand di cucina russa; piatti specifici, porzioni e prezzi non sono stati reperiti in un menu attendibile."
         },
         {
           "name": "Julio Zavaleta Escobedo – specialità peruviane",
-          "description": "Specialità peruviane; piatti specifici, porzioni e prezzi non verificati."
+          "description": "Proposta peruviana, interessante per variare rispetto alle griglie tedesche; non sono verificati i piatti precisi né i prezzi."
         },
         {
           "name": "Nia Mondo – Scampipfanne e Reibekuchen",
-          "description": "Padellata di gamberi, Surf ’n’ Turf e frittelle di patate. Prezzi e dimensioni delle porzioni non verificati."
+          "description": "Padellata di gamberi, Surf ’n’ Turf e frittelle di patate. Offre sia una proposta di pesce sia una specialità tedesca, ma prezzi e porzioni non sono verificati."
         },
         {
           "name": "Der Thüringer – Thüringer Grill",
-          "description": "Griglia specializzata nella tradizione della Turingia; l'assortimento preciso del banco va verificato sul posto."
+          "description": "Griglia della tradizione della Turingia, con specialità di salsiccia e carne; assortimento preciso da controllare al banco."
         },
         {
           "name": "LOOK – Bauern Grill",
-          "description": "Griglia rustica; menu specifico e prezzi non reperiti."
+          "description": "Stand di griglia rustica; menu e prezzi non reperiti."
         },
         {
           "name": "LOOK Catering Event – Jägerhütte",
-          "description": "Stand chiamato Jägerhütte; non è confermato che proponga selvaggina. Menu e prezzi non reperiti."
+          "description": "Stand chiamato Jägerhütte; il nome non basta a confermare che proponga selvaggina. Menu e prezzi non reperiti."
         },
         {
           "name": "Pinkawa – Brandenburger Grill",
-          "description": "Griglia con specialità brandeburghesi; piatti specifici e prezzi non reperiti."
+          "description": "Griglia con specialità del Brandeburgo; piatti specifici e prezzi non reperiti."
         },
         {
           "name": "Wollenschläger – Grillhaus",
@@ -453,16 +454,6 @@
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Karl-Liebknecht-Stra%C3%9Fe+9%2C+10178+Berlin",
       "website": "https://berliner-essen.de/",
       "address": "Karl-Liebknecht-Straße 9, 10178 Berlin, Germany"
-    },
-    {
-      "id": "kin-za",
-      "name": "Kin Za Georgian Restaurant",
-      "lat": 52.5295,
-      "lng": 13.3986,
-      "type": "lunch",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Linienstra%C3%9Fe+93%2C+10115+Berlin",
-      "website": "",
-      "address": "Linienstraße 93, 10115 Berlin, Germany"
     },
     {
       "id": "aroy",
