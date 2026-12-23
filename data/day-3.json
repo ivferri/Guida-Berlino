@@ -494,5 +494,22 @@
       "website": "https://www.bbq-kitchen.de/"
     }
   ],
-  "mapStops": []
+  "mapStops": [],
+  "transportSegments": [
+    {
+      "label": "Andata mattutina",
+      "origin": "Sophienstraße 26, Berlin",
+      "destination": "Bebelplatz, Unter den Linden, 10117 Berlin"
+    },
+    {
+      "label": "Verso il pomeriggio",
+      "origin": "Hackesche Höfe, Rosenthaler Straße 40–41, 10178 Berlin",
+      "destination": "Boxhagener Platz, 10245 Berlin"
+    },
+    {
+      "label": "Rientro serale",
+      "origin": "Frankfurter Tor, 10243 Berlin",
+      "destination": "Sophienstraße 26, Berlin"
+    }
+  ]
 }
