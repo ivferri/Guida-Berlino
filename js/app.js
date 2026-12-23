@@ -62,6 +62,7 @@ async function openDay(id) {
     document.getElementById('gpsStatus').textContent = 'GPS non attivo';
     document.getElementById('offlineStatus').textContent = 'Scarica testi e audioguide per consultarli senza connessione.';
     renderDayIntroductions();
+    renderTransportSegments();
     renderLunchMemo();
     renderPOIs();
     const treasurePanel = document.getElementById('treasureHuntPanel');
@@ -115,6 +116,35 @@ function playDayIntroduction(index) {
 function pauseDayIntroduction() { if (window.BerlinAudio) window.BerlinAudio.pauseText(); }
 function resumeDayIntroduction() { if (window.BerlinAudio) window.BerlinAudio.resumeText(); }
 function stopDayIntroduction() { if (window.BerlinAudio) window.BerlinAudio.stop(); }
+
+function renderTransportSegments() {
+  const section = document.getElementById('transportSection');
+  const container = document.getElementById('transportList');
+  const segments = currentDayData && Array.isArray(currentDayData.transportSegments)
+    ? currentDayData.transportSegments
+    : [];
+  if (!section || !container) return;
+  section.hidden = segments.length === 0;
+  container.innerHTML = segments.map((segment, index) => {
+    const origin = segment.origin || '';
+    const destination = segment.destination || '';
+    const vbbUrl = 'https://www.vbb.de/fahrinfo?start=yes&A=' +
+      encodeURIComponent(origin) + '&Z=' + encodeURIComponent(destination) + '&language=de_DE&';
+    const mapsUrl = 'https://www.google.com/maps/dir/?api=1&origin=' +
+      encodeURIComponent(origin) + '&destination=' + encodeURIComponent(destination) +
+      '&travelmode=transit';
+    return '<article class="transport-card">' +
+      '<div class="transport-card-heading"><span class="transport-step">' + (index + 1) + '</span>' +
+      '<strong>' + escapeHTML(segment.label || 'Spostamento') + '</strong></div>' +
+      '<div class="transport-endpoints"><div><span>DA</span><strong>' + escapeHTML(origin) +
+      '</strong></div><div class="transport-arrow" aria-hidden="true">↓</div><div><span>A</span><strong>' +
+      escapeHTML(destination) + '</strong></div></div>' +
+      '<div class="transport-actions"><a class="transport-primary" href="' + escapeHTML(vbbUrl) +
+      '" target="_blank" rel="noopener noreferrer">Apri in BVG / VBB ↗</a>' +
+      '<a class="transport-secondary" href="' + escapeHTML(mapsUrl) +
+      '" target="_blank" rel="noopener noreferrer">Google Maps ↗</a></div></article>';
+  }).join('');
+}
 
 function renderLunchMemo() {
   const section = document.getElementById("lunchMemo");
