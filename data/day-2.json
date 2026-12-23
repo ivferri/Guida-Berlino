@@ -475,5 +475,22 @@
       "website": "",
       "address": "Vera-Brittain-Ufer, 10178 Berlin, Germany"
     }
+  ],
+  "transportSegments": [
+    {
+      "label": "Andata mattutina",
+      "origin": "Sophienstraße 26, Berlin",
+      "destination": "Alexanderplatz / Weltzeituhr, 10178 Berlin"
+    },
+    {
+      "label": "Verso il pomeriggio",
+      "origin": "Alexanderplatz, 10178 Berlin",
+      "destination": "Gedenkstätte Berliner Mauer – Besucherzentrum, Bernauer Straße 119, 13355 Berlin"
+    },
+    {
+      "label": "Rientro serale",
+      "origin": "Mauerpark, Bernauer Straße 63–64, 13355 Berlin",
+      "destination": "Sophienstraße 26, Berlin"
+    }
   ]
 }
