@@ -210,3 +210,6 @@ footer { text-align: center; padding: 25px; color: var(--muted); font-size: 13px
 .useful-numbers li { padding: 7px 0; border-top: 1px solid var(--border); line-height: 1.45; }
 .useful-numbers li:first-child { border-top: 0; }
 .useful-numbers strong { display: inline-block; min-width: 105px; color: var(--navy); font-size: 17px; }
+
+.useful-numbers a { color: var(--teal); text-decoration: none; }
+.useful-numbers a:focus, .useful-numbers a:hover { text-decoration: underline; }
