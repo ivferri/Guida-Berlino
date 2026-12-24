@@ -215,7 +215,5 @@ footer { text-align: center; padding: 25px; color: var(--muted); font-size: 13px
 .useful-numbers a:focus, .useful-numbers a:hover { text-decoration: underline; }
 
 
-/* Traccia schematica facoltativa tra i POI */
-.map-route-note { margin: -3px 0 10px; color: var(--muted); font-size: 12px; line-height: 1.4; }
-
-.map-route-select { display: block; width: 100%; max-width: 360px; margin: 6px 0 8px; padding: 10px 12px; border: 1px solid var(--border); border-radius: 9px; background: #fff; color: var(--text); font: inherit; }
+/* Traccia schematica tra i POI */
+.map-route-note { margin: 0 0 10px; color: var(--muted); font-size: 12px; line-height: 1.4; }
