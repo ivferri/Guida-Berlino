@@ -213,3 +213,7 @@ footer { text-align: center; padding: 25px; color: var(--muted); font-size: 13px
 
 .useful-numbers a { color: var(--teal); text-decoration: none; }
 .useful-numbers a:focus, .useful-numbers a:hover { text-decoration: underline; }
+
+
+/* Traccia schematica facoltativa tra i POI */
+.map-route-note { margin: -3px 0 10px; color: var(--muted); font-size: 12px; line-height: 1.4; }
