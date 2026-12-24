@@ -242,27 +242,6 @@
       "textFile": "testi/04-gennaio/Schlossplatz.txt"
     },
     {
-      "id": "burgstrasse-28",
-      "name": "Burgstraße 28 – ex Judenreferat della Gestapo e Schutzhaftgefängnis",
-      "category": "Luogo della memoria",
-      "area": "Mitte – Centro storico",
-      "shortDescription": "",
-      "lat": 52.52111,
-      "lng": 13.40222,
-      "description": "",
-      "audioText": "",
-      "audio": "audio/Burgstrasse.mp3",
-      "audioLanguage": "it-IT",
-      "audioSpeed": 1,
-      "curiosities": "",
-      "childrenCuriosity": "",
-      "childrenText": "",
-      "visitDuration": "",
-      "notes": "",
-      "period": "morning",
-      "textFile": "testi/04-gennaio/Burgstrasse.txt"
-    },
-    {
       "id": "hackesche-hoefe",
       "name": "Hackesche Höfe",
       "category": "Complesso storico di cortili",
@@ -494,7 +473,68 @@
       "website": "https://www.bbq-kitchen.de/"
     }
   ],
-  "mapStops": [],
+  "mapStops": [
+    {
+      "id": "heimwerk",
+      "name": "HeimWerk",
+      "address": "Neue Promenade 6, 10178 Berlin",
+      "lat": 52.5234,
+      "lng": 13.4026,
+      "type": "lunch",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=HeimWerk+Hackescher+Markt%2C+Neue+Promenade+6%2C+Berlin",
+      "website": "https://www.heimwerk-restaurant.de/restaurants/berlin-hackescher-markt/"
+    },
+    {
+      "id": "restauration-1840",
+      "name": "Restauration 1840",
+      "address": "Am Zwirngraben 8–10, 10178 Berlin",
+      "lat": 52.5204,
+      "lng": 13.409,
+      "type": "lunch",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Restauration+1840%2C+Am+Zwirngraben+8-10%2C+Berlin",
+      "website": "https://www.berlin-1840.de/"
+    },
+    {
+      "id": "prager-hopfenstube",
+      "name": "Prager Hopfenstube",
+      "address": "Karl-Marx-Allee 127, 10243 Berlin",
+      "lat": 52.5158,
+      "lng": 13.445,
+      "type": "lunch",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Prager+Hopfenstube%2C+Karl-Marx-Allee+127%2C+Berlin",
+      "website": ""
+    },
+    {
+      "id": "kos-house",
+      "name": "Kos House",
+      "address": "Karl-Marx-Allee 129, 10243 Berlin",
+      "lat": 52.5158,
+      "lng": 13.4453,
+      "type": "lunch",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kos+House%2C+Karl-Marx-Allee+129%2C+Berlin",
+      "website": "https://www.koshouse-berlin.de/"
+    },
+    {
+      "id": "kalis-deutsche-kueche",
+      "name": "Kali’s Deutsche Küche",
+      "address": "Karl-Marx-Allee 68, 10243 Berlin",
+      "lat": 52.5173,
+      "lng": 13.429,
+      "type": "lunch",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kali%27s+Deutsche+K%C3%BCche%2C+Karl-Marx-Allee+68%2C+Berlin",
+      "website": "https://www.kalis-deutsche-kueche-berlin.de/"
+    },
+    {
+      "id": "bbq-kitchen",
+      "name": "BBQ Kitchen",
+      "address": "Am Zwirngraben 5, 10178 Berlin",
+      "lat": 52.5205,
+      "lng": 13.4087,
+      "type": "lunch",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=BBQ+Kitchen%2C+Am+Zwirngraben+5%2C+Berlin",
+      "website": "https://www.bbq-kitchen.de/"
+    }
+  ],
   "transportSegments": [
     {
       "label": "Andata mattutina",
