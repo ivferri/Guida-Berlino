@@ -94,6 +94,8 @@
       </section>
       <h3>Mappa dell'itinerario</h3>
       <div class="map-legend"><span class="map-legend-poi"></span> POI itinerario <span class="map-legend-lunch"></span> Ristorante <span class="map-legend-market"></span> Mercato / mercatino <span class="map-legend-stop"></span> Altra tappa</div>
+      <label class="map-layer-toggle"><input type="checkbox" id="showItineraryRoute" checked> Mostra traccia schematica tra i POI</label>
+      <p class="map-route-note">Linea indicativa nell'ordine di visita: non rappresenta un percorso pedonale preciso.</p>
       <div id="map" role="application" aria-label="Mappa dell'itinerario"></div>
       <div class="gps-controls">
         <button type="button" onclick="startGPS()">📍 Attiva GPS</button>
@@ -143,7 +145,7 @@
   <footer>BERLIN · La tua guida personale</footer>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="js/app.js?v=38"></script>
-  <script src="js/map.js?v=23"></script>
+  <script src="js/map.js?v=24"></script>
   <script src="js/audio.js?v=19"></script>
   <script src="js/navigation.js"></script>
   <script>
