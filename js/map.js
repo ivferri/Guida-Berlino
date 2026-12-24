@@ -1,6 +1,7 @@
 let map = null;
 let poiMarkers = [];
 let mapStopMarkers = [];
+let itineraryRouteLine = null;
 let userMarker = null;
 let gpsCircle = null;
 let gpsWatchId = null;
@@ -24,6 +25,8 @@ function initializeMap(pois = [], mapSettings = {}, mapStops = []) {
   }
   poiMarkers.forEach(marker => map.removeLayer(marker));
   mapStopMarkers.forEach(marker => map.removeLayer(marker));
+  if (itineraryRouteLine) map.removeLayer(itineraryRouteLine);
+  itineraryRouteLine = null;
   poiMarkers = [];
   mapStopMarkers = [];
   const validPOIs = [];
@@ -44,6 +47,39 @@ function initializeMap(pois = [], mapSettings = {}, mapStops = []) {
     });
     poiMarkers.push(marker);
   });
+
+  const routeToggle = document.getElementById('showItineraryRoute');
+  if (validPOIs.length > 1 && routeToggle && routeToggle.checked) {
+    itineraryRouteLine = L.polyline(validPOIs, {
+      color: '#b58a52',
+      weight: 3,
+      opacity: 0.78,
+      dashArray: '7 9',
+      lineCap: 'round',
+      lineJoin: 'round'
+    }).addTo(map);
+    itineraryRouteLine.bringToBack();
+  }
+  if (routeToggle) {
+    routeToggle.onchange = () => {
+      if (!map) return;
+      if (itineraryRouteLine) {
+        map.removeLayer(itineraryRouteLine);
+        itineraryRouteLine = null;
+      }
+      if (routeToggle.checked && validPOIs.length > 1) {
+        itineraryRouteLine = L.polyline(validPOIs, {
+          color: '#b58a52',
+          weight: 3,
+          opacity: 0.78,
+          dashArray: '7 9',
+          lineCap: 'round',
+          lineJoin: 'round'
+        }).addTo(map);
+        itineraryRouteLine.bringToBack();
+      }
+    };
+  }
 
   const validMapStops = [];
   (Array.isArray(mapStops) ? mapStops : []).forEach(stop => {
