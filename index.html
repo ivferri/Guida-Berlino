@@ -27,6 +27,29 @@
         <button type="button" class="secondary-button accommodation-open-button" onclick="openAccommodationPage()">🏠 Informazioni sull'alloggio</button>
         <p class="documents-note">Promemoria: conserva anche le copie cartacee dei documenti e dei biglietti importanti, come backup offline.</p>
       </section>
+      <section class="travel-documents" aria-labelledby="airportTransfersTitle">
+        <h2 id="airportTransfersTitle">Trasferimenti aeroportuali</h2>
+        <p><strong>1 gennaio · Arrivo</strong><br>DA: Flughafen Berlin Brandenburg (BER), Terminal 1/2<br>A: Sophienstraße 26, Berlin (alloggio, zona Rummelsburg)</p>
+        <p><strong>6 gennaio · Partenza</strong><br>DA: Sophienstraße 26, Berlin (alloggio, zona Rummelsburg)<br>A: Flughafen Berlin Brandenburg (BER), Terminal 1/2</p>
+        <p class="documents-note">Inserisci manualmente partenza e arrivo in BVG Fahrinfo il giorno del trasferimento: controlla orari, lavori e terminal del volo.</p>
+      </section>
+      <section class="travel-documents" aria-labelledby="waterMapTitle">
+        <h2 id="waterMapTitle">Acqua potabile gratuita</h2>
+        <p>Per gennaio, privilegia i punti Refill (negozi, bar e locali che riempiono gratuitamente la borraccia). Le fontanelle pubbliche Berliner Wasserbetriebe sono stagionali e in inverno normalmente non sono attive.</p>
+        <a class="drive-folder-link" href="https://www.kartevonmorgen.org/m/main?c=52.5156,13.3518&amp;z=12.00" target="_blank" rel="noopener noreferrer">Apri la mappa Refill Berlin ↗</a>
+        <a class="drive-folder-link" href="https://www.bwb.de/de/trinkbrunnen.php" target="_blank" rel="noopener noreferrer">Mappa ufficiale delle fontanelle ↗</a>
+      </section>
+      <section class="travel-documents" aria-labelledby="usefulNumbersTitle">
+        <h2 id="usefulNumbersTitle">Numeri utili a Berlino</h2>
+        <ul class="useful-numbers">
+          <li><strong>112</strong> · Emergenza sanitaria, ambulanza e vigili del fuoco</li>
+          <li><strong>110</strong> · Polizia (emergenze e pericolo immediato)</li>
+          <li><strong>116 117</strong> · Guardia medica / assistenza sanitaria non urgente fuori orario</li>
+          <li><strong>030 19240</strong> · Centro antiveleni (Giftnotruf)</li>
+          <li><strong>030 89004 333</strong> · Emergenza odontoiatrica</li>
+        </ul>
+        <p class="documents-note">In caso di emergenza indica chiaramente indirizzo e luogo in cui ti trovi. Il 112 è il numero europeo di emergenza.</p>
+      </section>
             <h2>I tuoi itinerari</h2>
       <p>Seleziona la giornata che vuoi esplorare.</p>
       <div id="days" aria-live="polite"></div>
@@ -68,19 +91,8 @@
         <button type="button" id="downloadDayButton" onclick="downloadDayOffline()">⬇ Scarica contenuti per uso offline</button>
         <p id="offlineStatus" aria-live="polite">Contenuti non ancora scaricati.</p>
       </section>
-      <section class="treasure-entry">
-        <h3>🏆 Caccia al tesoro</h3>
-        <p>Missioni facoltative da completare durante la visita, nell'ordine che preferisci.</p>
-        <button type="button" onclick="toggleTreasureHunt()">Apri la caccia al tesoro</button>
-      </section>
-      <section id="treasureHuntPanel" hidden>
-        <h3 id="treasureHuntTitle">Caccia al tesoro</h3>
-        <p id="treasureHuntSummary" aria-live="polite"></p>
-        <div id="treasureChallengeList"></div>
-        <button type="button" class="secondary-button" onclick="toggleTreasureHunt()">Chiudi la caccia</button>
-      </section>
       <h3>Mappa dell'itinerario</h3>
-      <div class="map-legend"><span class="map-legend-poi"></span> POI itinerario <span class="map-legend-lunch"></span> Ristorante per il pranzo <span class="map-legend-stop"></span> Tappa senza scheda <span class="map-legend-treasure">?</span> Prove caccia al tesoro</div>
+      <div class="map-legend"><span class="map-legend-poi"></span> POI itinerario <span class="map-legend-lunch"></span> Ristorante <span class="map-legend-market"></span> Mercato / mercatino <span class="map-legend-stop"></span> Altra tappa</div>
       <div id="map" role="application" aria-label="Mappa dell'itinerario"></div>
       <div class="gps-controls">
         <button type="button" onclick="startGPS()">📍 Attiva GPS</button>
@@ -112,10 +124,6 @@
         <h3>Informazioni e note</h3>
         <p id="poiNotes"></p>
       </section>
-      <section id="poiTreasureSection" class="poi-info-section" hidden>
-        <h3>Caccia al tesoro</h3>
-        <div id="poiTreasureLinks"></div>
-      </section>
       <section class="audio-panel">
         <h3>Audioguida</h3>
           <button type="button" onclick="playPOIRecording()" id="playRecordingButton" hidden>▶ Ascolta la registrazione</button>
@@ -133,9 +141,8 @@
   </main>
   <footer>BERLIN · La tua guida personale</footer>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-  <script src="js/app.js?v=36"></script>
-  <script src="js/treasure-hunt.js"></script>
-  <script src="js/map.js?v=22"></script>
+  <script src="js/app.js?v=37"></script>
+  <script src="js/map.js?v=23"></script>
   <script src="js/audio.js?v=18"></script>
   <script src="js/navigation.js"></script>
   <script>
