@@ -2,6 +2,7 @@ let map = null;
 let poiMarkers = [];
 let mapStopMarkers = [];
 let itineraryRouteLine = null;
+let itineraryRouteRequestId = 0;
 let userMarker = null;
 let gpsCircle = null;
 let gpsWatchId = null;
@@ -48,37 +49,37 @@ function initializeMap(pois = [], mapSettings = {}, mapStops = []) {
     poiMarkers.push(marker);
   });
 
-  const routeToggle = document.getElementById('showItineraryRoute');
-  if (validPOIs.length > 1 && routeToggle && routeToggle.checked) {
-    itineraryRouteLine = L.polyline(validPOIs, {
-      color: '#b58a52',
-      weight: 3,
-      opacity: 0.78,
-      dashArray: '7 9',
-      lineCap: 'round',
-      lineJoin: 'round'
-    }).addTo(map);
-    itineraryRouteLine.bringToBack();
-  }
-  if (routeToggle) {
-    routeToggle.onchange = () => {
-      if (!map) return;
+  const routeMode = document.getElementById('itineraryRouteMode');
+  const routeStatus = document.getElementById('itineraryRouteStatus');
+  const routeRequestId = ++itineraryRouteRequestId;
+  if (routeMode) {
+    routeMode.onchange = () => {
+      const mode = routeMode.value;
+      itineraryRouteRequestId++;
       if (itineraryRouteLine) {
         map.removeLayer(itineraryRouteLine);
         itineraryRouteLine = null;
       }
-      if (routeToggle.checked && validPOIs.length > 1) {
+      if (routeStatus) routeStatus.textContent = '';
+      if (mode === 'schematic' && validPOIs.length > 1) {
         itineraryRouteLine = L.polyline(validPOIs, {
-          color: '#b58a52',
-          weight: 3,
-          opacity: 0.78,
-          dashArray: '7 9',
-          lineCap: 'round',
-          lineJoin: 'round'
+          color: '#b58a52', weight: 3, opacity: 0.78,
+          dashArray: '7 9', lineCap: 'round', lineJoin: 'round'
         }).addTo(map);
         itineraryRouteLine.bringToBack();
+      } else if (mode === 'streets' && validPOIs.length > 1) {
+        drawPedestrianRoute(validPOIs, routeStatus);
       }
     };
+    if (routeMode.value === 'schematic' && validPOIs.length > 1) {
+      itineraryRouteLine = L.polyline(validPOIs, {
+        color: '#b58a52', weight: 3, opacity: 0.78,
+        dashArray: '7 9', lineCap: 'round', lineJoin: 'round'
+      }).addTo(map);
+      itineraryRouteLine.bringToBack();
+    } else if (routeMode.value === 'streets' && validPOIs.length > 1) {
+      drawPedestrianRoute(validPOIs, routeStatus, routeRequestId);
+    }
   }
 
   const validMapStops = [];
@@ -127,6 +128,97 @@ function initializeMap(pois = [], mapSettings = {}, mapStops = []) {
   const treasureToggle = document.getElementById('showTreasureMarkers');
   if (treasureToggle) treasureToggle.checked = treasureMarkersVisible;
   refreshMapSize();
+}
+
+
+function decodeValhallaPolyline(encoded) {
+  let index = 0, lat = 0, lng = 0;
+  const points = [];
+  while (index < encoded.length) {
+    let result = 0, shift = 0, byte;
+    do {
+      byte = encoded.charCodeAt(index++) - 63;
+      result |= (byte & 0x1f) << shift;
+      shift += 5;
+    } while (byte >= 0x20 && index < encoded.length);
+    lat += (result & 1) ? ~(result >> 1) : (result >> 1);
+
+    result = 0; shift = 0;
+    do {
+      byte = encoded.charCodeAt(index++) - 63;
+      result |= (byte & 0x1f) << shift;
+      shift += 5;
+    } while (byte >= 0x20 && index < encoded.length);
+    lng += (result & 1) ? ~(result >> 1) : (result >> 1);
+    points.push([lat / 1e6, lng / 1e6]);
+  }
+  return points;
+}
+
+async function drawPedestrianRoute(points, statusElement, requestId = itineraryRouteRequestId) {
+  if (!map || points.length < 2) return;
+  if (statusElement) statusElement.textContent = 'Calcolo del percorso pedonale…';
+  const locations = [];
+  points.forEach(point => {
+    const previous = locations[locations.length - 1];
+    if (!previous || Math.abs(previous.lat - point[0]) > 0.000001 ||
+        Math.abs(previous.lon - point[1]) > 0.000001) {
+      locations.push({ lat: point[0], lon: point[1], type: 'break' });
+    }
+  });
+  if (locations.length < 2) {
+    if (statusElement) statusElement.textContent = 'Non ci sono abbastanza tappe distinte per calcolare il percorso.';
+    return;
+  }
+  try {
+    const response = await fetch('https://valhalla1.openstreetmap.de/route', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'X-Client-Id': 'Guida-Berlino'
+      },
+      body: JSON.stringify({
+        locations,
+        costing: 'pedestrian',
+        costing_options: { pedestrian: { walking_speed: 3.5 } },
+        units: 'kilometers',
+        shape_format: 'polyline6',
+        directions_options: { units: 'kilometers' }
+      })
+    });
+    if (!response.ok) throw new Error('Servizio di calcolo non disponibile (' + response.status + ').');
+    const data = await response.json();
+    if (requestId !== itineraryRouteRequestId || !map) return;
+    if (data.error || !data.trip || !Array.isArray(data.trip.legs)) {
+      throw new Error(data.error || 'Il servizio non ha restituito un percorso valido.');
+    }
+    const routePoints = [];
+    data.trip.legs.forEach(leg => {
+      const legPoints = typeof leg.shape === 'string' ? decodeValhallaPolyline(leg.shape) : [];
+      legPoints.forEach(point => {
+        const previous = routePoints[routePoints.length - 1];
+        if (!previous || Math.abs(previous[0] - point[0]) > 0.000001 ||
+            Math.abs(previous[1] - point[1]) > 0.000001) routePoints.push(point);
+      });
+    });
+    if (routePoints.length < 2) throw new Error('Il percorso restituito è incompleto.');
+    if (requestId !== itineraryRouteRequestId || !map) return;
+    if (itineraryRouteLine) map.removeLayer(itineraryRouteLine);
+    itineraryRouteLine = L.polyline(routePoints, {
+      color: '#2879e0',
+      weight: 4,
+      opacity: 0.88,
+      lineCap: 'round',
+      lineJoin: 'round'
+    }).addTo(map);
+    itineraryRouteLine.bringToBack();
+    if (statusElement) statusElement.textContent = 'Percorso pedonale indicativo calcolato su OpenStreetMap.';
+  } catch (error) {
+    if (requestId !== itineraryRouteRequestId) return;
+    if (statusElement) statusElement.textContent =
+      'Non è stato possibile calcolare la traccia stradale. ' +
+      'Puoi tornare alla versione schematica. (' + error.message + ')';
+  }
 }
 
 function refreshMapSize() {
