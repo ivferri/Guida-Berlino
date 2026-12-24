@@ -186,8 +186,17 @@ async function drawPedestrianRoute(points, statusElement, requestId = itineraryR
         directions_options: { units: 'kilometers' }
       })
     });
-    if (!response.ok) throw new Error('Servizio di calcolo non disponibile (' + response.status + ').');
-    const data = await response.json();
+    const responseText = await response.text();
+    let data = null;
+    try { data = responseText ? JSON.parse(responseText) : null; } catch (_) {}
+    if (!response.ok) {
+      const detail = data && (data.error || data.message)
+        ? (data.error || data.message)
+        : responseText.slice(0, 240);
+      const errorCode = data && data.error_code ? ' · codice ' + data.error_code : '';
+      throw new Error('HTTP ' + response.status + errorCode + (detail ? ': ' + detail : ''));
+    }
+    if (!data) throw new Error('Il servizio ha restituito una risposta vuota o non valida.');
     if (requestId !== itineraryRouteRequestId || !map) return;
     if (data.error || !data.trip || !Array.isArray(data.trip.legs)) {
       throw new Error(data.error || 'Il servizio non ha restituito un percorso valido.');
