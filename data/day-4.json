@@ -375,9 +375,12 @@
   "mapStops": [
     {
       "id": "maybachufer",
-      "name": "Maybachufer · mercato turco / tappa senza scheda",
+      "name": "Maybachufer – mercato turco",
       "lat": 52.4934,
-      "lng": 13.4245
+      "lng": 13.4245,
+      "type": "market",
+      "address": "Maybachufer, 12047 Berlin",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Maybachufer+Market%2C+Berlin"
     },
     {
       "id": "lezzet-dunyasi",
