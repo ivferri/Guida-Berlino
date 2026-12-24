@@ -57,22 +57,23 @@ function initializeMap(pois = [], mapSettings = {}, mapStops = []) {
 
     validMapStops.push([lat, lng]);
     const isLunch = stop.type === 'lunch';
+    const isMarket = stop.type === 'market';
     const marker = L.circleMarker([lat, lng], {
-      radius: isLunch ? 9 : 7,
+      radius: isLunch ? 9 : (isMarket ? 10 : 7),
       color: '#ffffff',
       weight: 2,
-      fillColor: isLunch ? '#b58a52' : '#64748b',
+      fillColor: isLunch ? '#b58a52' : (isMarket ? '#2f806d' : '#64748b'),
       fillOpacity: 1
     }).addTo(map);
     marker.bindTooltip(escapeHTML(stop.name || 'Tappa senza scheda'));
-    if (isLunch) {
+    if (isLunch || isMarket) {
       const mapsLink = stop.mapsUrl
         ? '<a href="' + escapeHTML(stop.mapsUrl) + '" target="_blank" rel="noopener noreferrer">Apri in Google Maps</a>'
         : '';
       const websiteLink = stop.website
         ? '<br><a href="' + escapeHTML(stop.website) + '" target="_blank" rel="noopener noreferrer">Sito del ristorante</a>'
         : '';
-      marker.bindPopup('<strong>' + escapeHTML(stop.name || 'Ristorante') + '</strong><br>' +
+      marker.bindPopup('<strong>' + escapeHTML(stop.name || (isMarket ? 'Mercato' : 'Ristorante')) + '</strong><br>' +
         escapeHTML(stop.address || '') + '<br>' + mapsLink + websiteLink);
     }
     mapStopMarkers.push(marker);
