@@ -405,7 +405,18 @@
       "id": "arminiusmarkthalle",
       "name": "Arminiusmarkthalle · tappa senza scheda",
       "lat": 52.52783,
-      "lng": 13.33859
+      "lng": 13.33859,
+      "type": "market"
+    },
+    {
+      "id": "hoan-kiem",
+      "name": "Hoan Kiem",
+      "address": "Jonasstraße 4, 10551 Berlin",
+      "lat": 52.528,
+      "lng": 13.34,
+      "type": "lunch",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hoan+Kiem%2C+Jonasstra%C3%9Fe+4%2C+Berlin",
+      "website": ""
     }
   ],
   "transportSegments": [
