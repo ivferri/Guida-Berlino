@@ -448,32 +448,52 @@
     {
       "id": "schlogls-altberliner",
       "name": "Schlögl's Altberliner Gaststätte",
+      "address": "Karl-Liebknecht-Straße 9, 10178 Berlin",
       "lat": 52.5197,
       "lng": 13.4076,
       "type": "lunch",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Karl-Liebknecht-Stra%C3%9Fe+9%2C+10178+Berlin",
-      "website": "https://berliner-essen.de/",
-      "address": "Karl-Liebknecht-Straße 9, 10178 Berlin, Germany"
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Schl%C3%B6gl%27s+Altberliner+Gastst%C3%A4tte%2C+Karl-Liebknecht-Stra%C3%9Fe+9%2C+Berlin",
+      "website": "https://berliner-essen.de/"
+    },
+    {
+      "id": "kin-za",
+      "name": "Kin Za Georgian Restaurant",
+      "address": "Oranienburger Straße 17, 10178 Berlin",
+      "lat": 52.5254,
+      "lng": 13.3955,
+      "type": "lunch",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kin+Za+Georgian+Restaurant%2C+Oranienburger+Stra%C3%9Fe+17%2C+Berlin",
+      "website": "https://kinza.metro.bar/?lang=en"
     },
     {
       "id": "aroy",
       "name": "Aroy Restaurant",
+      "address": "Elisabeth-Schwarzhaupt-Platz 5, 10115 Berlin",
       "lat": 52.5315,
       "lng": 13.3878,
       "type": "lunch",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Elisabeth-Schwarzhaupt-Platz+5%2C+10115+Berlin",
-      "website": "https://aroy-restaurant.de/",
-      "address": "Elisabeth-Schwarzhaupt-Platz 5, 10115 Berlin, Germany"
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Aroy+Restaurant%2C+Elisabeth-Schwarzhaupt-Platz+5%2C+Berlin",
+      "website": "https://aroy-restaurant.de/"
     },
     {
       "id": "schnitzelwerke",
       "name": "Schnitzelwerke",
+      "address": "Vera-Brittain-Ufer, 10178 Berlin",
       "lat": 52.5193,
       "lng": 13.4024,
       "type": "lunch",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Schnitzelwerke%2C+Vera-Brittain-Ufer%2C+Berlin",
-      "website": "",
-      "address": "Vera-Brittain-Ufer, 10178 Berlin, Germany"
+      "website": ""
+    },
+    {
+      "id": "rotes-rathaus-market",
+      "name": "Berliner Weihnachtszeit – Rotes Rathaus",
+      "address": "Rathausstraße 15, 10178 Berlin",
+      "lat": 52.5186,
+      "lng": 13.4083,
+      "type": "market",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Berliner+Weihnachtszeit+Rotes+Rathaus%2C+Rathausstra%C3%9Fe+15%2C+Berlin",
+      "website": "https://www.berlinerweihnachtszeit.de/"
     }
   ],
   "transportSegments": [
