@@ -239,21 +239,6 @@ function resumePOIAudio() { BerlinAudio.resumeText(); }
 function stopPOIAudio() { BerlinAudio.stop(); }
 
 
-function playTreasureText(challengeId) {
-  if (!currentDay || !challengeId || typeof BerlinAudio === 'undefined') return;
-  loadTreasureHuntData().then(data => {
-    const day = (data.days || []).find(item => Number(item.dayId) === Number(currentDay.id));
-    const challenge = day && (day.challenges || []).find(item => item.id === challengeId);
-    if (!challenge) return;
-    const text = challenge.audioText || [challenge.title, challenge.area, challenge.task]
-      .filter(value => typeof value === 'string' && value.trim()).join('. ');
-    BerlinAudio.readText(text, challenge.audioLanguage || 'it-IT', Number(challenge.audioSpeed ?? 1), 'treasure-audio-status-' + challenge.id);
-  }).catch(error => console.error('Impossibile leggere la prova della caccia al tesoro:', error));
-}
-function pauseTreasureAudio() { BerlinAudio.pauseText(); }
-function resumeTreasureAudio() { BerlinAudio.resumeText(); }
-function stopTreasureAudio() { BerlinAudio.stop(); }
-
 
 // Espone il motore audio anche alle funzioni delle introduzioni.
 window.BerlinAudio = BerlinAudio;
