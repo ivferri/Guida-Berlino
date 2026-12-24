@@ -403,10 +403,13 @@
     },
     {
       "id": "arminiusmarkthalle",
-      "name": "Arminiusmarkthalle · tappa senza scheda",
+      "name": "Arminiusmarkthalle – mercato coperto",
       "lat": 52.52783,
       "lng": 13.33859,
-      "type": "market"
+      "type": "market",
+      "address": "Arminiusstraße 2–4, 10551 Berlin",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Arminiusmarkthalle%2C+Arminiusstra%C3%9Fe+2-4%2C+Berlin",
+      "website": "https://www.markthalleberlin.com/"
     },
     {
       "id": "hoan-kiem",
