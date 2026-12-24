@@ -378,6 +378,126 @@
       "name": "Maybachufer · mercato turco / tappa senza scheda",
       "lat": 52.4934,
       "lng": 13.4245
+    },
+    {
+      "id": "lezzet-dunyasi",
+      "name": "Lezzet Dünyası",
+      "address": "Kottbusser Damm 22, 10967 Berlin",
+      "lat": 52.4934,
+      "lng": 13.4215,
+      "type": "lunch",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lezzet+D%C3%BCnyas%C4%B1%2C+Kottbusser+Damm+22%2C+Berlin",
+      "website": ""
+    },
+    {
+      "id": "uzun-masa",
+      "name": "Uzun Masa",
+      "address": "Sanderstraße 1, 12047 Berlin",
+      "lat": 52.4905,
+      "lng": 13.43,
+      "type": "lunch",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Uzun+Masa%2C+Sanderstra%C3%9Fe+1%2C+Berlin",
+      "website": ""
+    },
+    {
+      "id": "weinblatt",
+      "name": "Weinblatt",
+      "address": "Dieffenbachstraße 59, 10967 Berlin",
+      "lat": 52.491,
+      "lng": 13.419,
+      "type": "lunch",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Weinblatt%2C+Dieffenbachstra%C3%9Fe+59%2C+Berlin",
+      "website": ""
+    },
+    {
+      "id": "taste-of-samarkand",
+      "name": "Taste of Samarkand",
+      "address": "Oranienstraße 187, 10999 Berlin",
+      "lat": 52.5013,
+      "lng": 13.421,
+      "type": "lunch",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Taste+of+Samarkand%2C+Oranienstra%C3%9Fe+187%2C+Berlin",
+      "website": ""
+    },
+    {
+      "id": "stari-most",
+      "name": "Stari Most",
+      "address": "Reichenberger Straße 175, 10999 Berlin",
+      "lat": 52.4994,
+      "lng": 13.424,
+      "type": "lunch",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Stari+Most%2C+Reichenberger+Stra%C3%9Fe+175%2C+Berlin",
+      "website": ""
+    },
+    {
+      "id": "rivan",
+      "name": "Rivan Restaurant",
+      "address": "Kottbusser Straße 1, 10999 Berlin",
+      "lat": 52.5001,
+      "lng": 13.417,
+      "type": "lunch",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rivan+Restaurant%2C+Kottbusser+Stra%C3%9Fe+1%2C+Berlin",
+      "website": ""
+    },
+    {
+      "id": "mihmandar",
+      "name": "Mihmandar Restaurant",
+      "address": "Kottbusser Damm 31, 10967 Berlin",
+      "lat": 52.4927,
+      "lng": 13.421,
+      "type": "lunch",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mihmandar+Restaurant%2C+Kottbusser+Damm+31%2C+Berlin",
+      "website": ""
+    },
+    {
+      "id": "ribisels-kantine",
+      "name": "Ribisel’s Kantine",
+      "address": "Stresemannstraße 128–130, 10963 Berlin",
+      "lat": 52.5037,
+      "lng": 13.381,
+      "type": "lunch",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ribisel%27s+Kantine%2C+Stresemannstra%C3%9Fe+128-130%2C+Berlin",
+      "website": ""
+    },
+    {
+      "id": "hanas-craft",
+      "name": "Hana’s Craft by the hummusapiens",
+      "address": "Reichenberger Straße 27, 10999 Berlin",
+      "lat": 52.5013,
+      "lng": 13.416,
+      "type": "lunch",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hana%27s+Craft%2C+Reichenberger+Stra%C3%9Fe+27%2C+Berlin",
+      "website": ""
+    },
+    {
+      "id": "hayatna",
+      "name": "Hayatna Est. 2019",
+      "address": "Kottbusser Damm 20, 10967 Berlin",
+      "lat": 52.4935,
+      "lng": 13.421,
+      "type": "lunch",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hayatna%2C+Kottbusser+Damm+20%2C+Berlin",
+      "website": ""
+    },
+    {
+      "id": "basmah",
+      "name": "Basmah",
+      "address": "Reichenberger Straße 26, 10999 Berlin",
+      "lat": 52.5013,
+      "lng": 13.4162,
+      "type": "lunch",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Basmah%2C+Reichenberger+Stra%C3%9Fe+26%2C+Berlin",
+      "website": ""
+    },
+    {
+      "id": "nara",
+      "name": "Nara Restaurant",
+      "address": "Sonnenallee 1, 12047 Berlin",
+      "lat": 52.4893,
+      "lng": 13.4294,
+      "type": "lunch",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nara+Restaurant%2C+Sonnenallee+1%2C+Berlin",
+      "website": ""
     }
   ],
   "transportSegments": [
