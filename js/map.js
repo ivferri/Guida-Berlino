@@ -158,6 +158,7 @@ function decodeValhallaPolyline(encoded) {
 async function drawPedestrianRoute(points, statusElement, requestId = itineraryRouteRequestId) {
   if (!map || points.length < 2) return;
   if (statusElement) statusElement.textContent = 'Calcolo del percorso pedonale…';
+
   const locations = [];
   points.forEach(point => {
     const previous = locations[locations.length - 1];
@@ -170,46 +171,64 @@ async function drawPedestrianRoute(points, statusElement, requestId = itineraryR
     if (statusElement) statusElement.textContent = 'Non ci sono abbastanza tappe distinte per calcolare il percorso.';
     return;
   }
+
+  // Il server pubblico Valhalla accetta al massimo 10 posizioni per richiesta.
+  // I segmenti successivi ripartono dall'ultima posizione del segmento precedente.
+  const maxLocationsPerRequest = 10;
+  const locationChunks = [];
+  for (let start = 0; start < locations.length - 1; start += maxLocationsPerRequest - 1) {
+    locationChunks.push(locations.slice(start, Math.min(start + maxLocationsPerRequest, locations.length)));
+  }
+
   try {
-    const response = await fetch('https://valhalla1.openstreetmap.de/route', {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        'X-Client-Id': 'Guida-Berlino'
-      },
-      body: JSON.stringify({
-        locations,
-        costing: 'pedestrian',
-        costing_options: { pedestrian: { walking_speed: 3.5 } },
-        units: 'kilometers',
-        shape_format: 'polyline6',
-        directions_options: { units: 'kilometers' }
-      })
-    });
-    const responseText = await response.text();
-    let data = null;
-    try { data = responseText ? JSON.parse(responseText) : null; } catch (_) {}
-    if (!response.ok) {
-      const detail = data && (data.error || data.message)
-        ? (data.error || data.message)
-        : responseText.slice(0, 240);
-      const errorCode = data && data.error_code ? ' · codice ' + data.error_code : '';
-      throw new Error('HTTP ' + response.status + errorCode + (detail ? ': ' + detail : ''));
-    }
-    if (!data) throw new Error('Il servizio ha restituito una risposta vuota o non valida.');
+    const routeResults = await Promise.all(locationChunks.map(async chunk => {
+      const response = await fetch('https://valhalla1.openstreetmap.de/route', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'X-Client-Id': 'Guida-Berlino'
+        },
+        body: JSON.stringify({
+          locations: chunk,
+          costing: 'pedestrian',
+          costing_options: { pedestrian: { walking_speed: 3.5 } },
+          units: 'kilometers',
+          shape_format: 'polyline6',
+          directions_options: { units: 'kilometers' }
+        })
+      });
+
+      const responseText = await response.text();
+      let data = null;
+      try { data = responseText ? JSON.parse(responseText) : null; } catch (_) {}
+      if (!response.ok) {
+        const detail = data && (data.error || data.message)
+          ? (data.error || data.message)
+          : responseText.slice(0, 240);
+        const errorCode = data && data.error_code ? ' · codice ' + data.error_code : '';
+        throw new Error('HTTP ' + response.status + errorCode + (detail ? ': ' + detail : ''));
+      }
+      if (!data) throw new Error('Il servizio ha restituito una risposta vuota o non valida.');
+      if (data.error || !data.trip || !Array.isArray(data.trip.legs)) {
+        throw new Error(data.error || 'Il servizio non ha restituito un percorso valido.');
+      }
+      return data;
+    }));
+
     if (requestId !== itineraryRouteRequestId || !map) return;
-    if (data.error || !data.trip || !Array.isArray(data.trip.legs)) {
-      throw new Error(data.error || 'Il servizio non ha restituito un percorso valido.');
-    }
+
     const routePoints = [];
-    data.trip.legs.forEach(leg => {
-      const legPoints = typeof leg.shape === 'string' ? decodeValhallaPolyline(leg.shape) : [];
-      legPoints.forEach(point => {
-        const previous = routePoints[routePoints.length - 1];
-        if (!previous || Math.abs(previous[0] - point[0]) > 0.000001 ||
-            Math.abs(previous[1] - point[1]) > 0.000001) routePoints.push(point);
+    routeResults.forEach(data => {
+      data.trip.legs.forEach(leg => {
+        const legPoints = typeof leg.shape === 'string' ? decodeValhallaPolyline(leg.shape) : [];
+        legPoints.forEach(point => {
+          const previous = routePoints[routePoints.length - 1];
+          if (!previous || Math.abs(previous[0] - point[0]) > 0.000001 ||
+              Math.abs(previous[1] - point[1]) > 0.000001) routePoints.push(point);
+        });
       });
     });
+
     if (routePoints.length < 2) throw new Error('Il percorso restituito è incompleto.');
     if (requestId !== itineraryRouteRequestId || !map) return;
     if (itineraryRouteLine) map.removeLayer(itineraryRouteLine);
@@ -221,7 +240,9 @@ async function drawPedestrianRoute(points, statusElement, requestId = itineraryR
       lineJoin: 'round'
     }).addTo(map);
     itineraryRouteLine.bringToBack();
-    if (statusElement) statusElement.textContent = 'Percorso pedonale indicativo calcolato su OpenStreetMap.';
+    if (statusElement) statusElement.textContent =
+      'Percorso pedonale indicativo calcolato su OpenStreetMap' +
+      (locationChunks.length > 1 ? ' · ' + locationChunks.length + ' tratte concatenate.' : '.');
   } catch (error) {
     if (requestId !== itineraryRouteRequestId) return;
     if (statusElement) statusElement.textContent =
