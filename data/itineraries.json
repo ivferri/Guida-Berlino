@@ -10,7 +10,7 @@
       "subtitle": "Mattina al Futurium e pranzo all’Arminiusmarkthalle; pomeriggio dedicato ai POI della City West",
       "description": "",
       "coverImage": "",
-      "dataFile": "data/day-1.json",
+      "dataFile": "data/day-1.json?v=mappa-lunch-20261224-1",
       "enabled": true
     },
     {
@@ -20,7 +20,7 @@
       "subtitle": "DDR Museum, Alexanderplatz, Rotes Rathaus, Marx-Engels-Forum, Memoriale del Muro e Mauerpark",
       "description": "",
       "coverImage": "",
-      "dataFile": "data/day-2.json?v=trasporti-3gen-DDR-20261223",
+      "dataFile": "data/day-2.json?v=mappa-lunch-20261224-2",
       "enabled": true
     },
     {
@@ -30,7 +30,7 @@
       "subtitle": "Centro storico e passeggiata esplorativa a Friedrichshain",
       "description": "",
       "coverImage": "",
-      "dataFile": "data/day-3.json?v=trasporti-4gen-UUnterdenLinden-20261223",
+      "dataFile": "data/day-3.json?v=mappa-lunch-20261224-3",
       "enabled": true
     },
     {
@@ -40,7 +40,7 @@
       "subtitle": "Luoghi del potere tedesco, Porta di Brandeburgo, Potsdamer Platz, Kottbusser Tor, SO36 e East Side Gallery",
       "description": "",
       "coverImage": "",
-      "dataFile": "data/day-4.json?v=trasporti-5gen-UBundestag-20261223",
+      "dataFile": "data/day-4.json?v=mappa-lunch-20261224-4",
       "enabled": true
     }
   ]
